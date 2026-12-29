@@ -154,8 +154,8 @@ class BotRoutingTests(unittest.IsolatedAsyncioTestCase):
         message = make_message("Wie bekomme ich Sonnenaufgang in GW2?")
         await bot.on_message(message)
         reply = message.reply.await_args.args[0]
-        self.assertIn("\\n", reply)
-        self.assertNotIn("\\\\n", reply)
+        self.assertIn("\n", reply)
+        self.assertNotIn("\\n", reply)
         await bot.close()
 
     async def test_repeated_ready_event_is_safe_after_reconnect(self):
