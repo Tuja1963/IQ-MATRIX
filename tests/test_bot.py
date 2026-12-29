@@ -126,7 +126,6 @@ class BotRoutingTests(unittest.IsolatedAsyncioTestCase):
 
     async def test_repeated_ready_event_is_safe_after_reconnect(self):
         bot = self.make_bot()
-        bot.user = SimpleNamespace(__str__=lambda self: "IQ MATRIX")
         # on_ready can fire again after reconnect; it must not create/reset
         # state or schedule duplicate background work.
         await bot.on_ready()
