@@ -26,7 +26,6 @@
       "guildwars2"
     ],
     "keywords": [
-      "waffe finden",
       "gegenstand suchen",
       "item suchen",
       "waffenwerte"
@@ -103,9 +102,6 @@
     "keywords": [
       "tierzucht",
       "tiere",
-      "kühe",
-      "schafe",
-      "hühner",
       "fütterung",
       "tierhaltung",
       "tiere halten",
@@ -235,8 +231,7 @@
       "bauplan exfil",
       "bauplan sichern",
       "schematic exfil",
-      "bauplan verloren",
-      "schematic"
+      "bauplan verloren"
     ],
     "answer": "Wichtig bei MW3 Zombies: Einen gefundenen Bauplan musst du erfolgreich extrahieren. Wenn du während des Einsatzes stirbst, verlierst du ihn und musst ihn erneut finden. Danach kannst du den zugehörigen Gegenstand außerhalb des Einsatzes herstellen.",
     "source": "https://www.callofduty.com/guides/zombies/call-of-duty-guides-modern-warfare-zombies-acquisitions",
