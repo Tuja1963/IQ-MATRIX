@@ -7,6 +7,7 @@ from discord.ext import commands
 from config import load_config
 from database import ContextStore
 from knowledge import detect_game, load_entries, search_knowledge
+from steam_news import fetch_latest_news
 
 logging.basicConfig(level=logging.INFO)
 log = logging.getLogger("iq-matrix")
@@ -37,25 +38,52 @@ class IQMatrixBot(commands.Bot):
         if game is None and previous:
             game = previous["game"]
 
-        match = search_knowledge(content, self.entries, game)
-        if match is None:
-            if previous:
-                previous_entry = next(
-                    (item for item in self.entries if item["id"] == previous["entry_id"]),
-                    None,
-                )
-                if previous_entry:
-                    await message.reply(
-                        f"Wir sind noch bei **{previous_entry['game']}** und deinem letzten Thema. "
-                        "Ich habe deine Nachfrage zugeordnet, aber für den nächsten Schritt brauche "
-                        "ich den konkreten Gegenstand, die Karte oder das Ziel.",
-                        mention_author=False,
-                    )
-                    return
+        if any(term in content.casefold() for term in ("neuigkeiten", "neueste news", "news", "updates", "patchnotes")):
             if game is None:
                 await message.reply(
-                    "Welches Spiel meinst du? Ich unterstütze GTA Online, Cold War, MW3, "
-                    "Battlefield 6, Farming Simulator 25 und Guild Wars 2.",
+                    "Zu welchem Spiel möchtest du die neuesten Meldungen? "
+                    "Nenne mir GTA Online, Cold War, MW3, Battlefield 6, FS25 oder GW2.",
+                    mention_author=False,
+                )
+                return
+            try:
+                items = await fetch_latest_news(game)
+            except Exception:
+                log.exception("Steam-News-Abfrage für %s fehlgeschlagen", game)
+                await message.reply(
+                    f"Die aktuellen Steam-Meldungen für **{game}** sind gerade nicht erreichbar. "
+                    "Ich versuche es später erneut.",
+                    mention_author=False,
+                )
+                return
+            if not items:
+                await message.reply(
+                    f"Ich finde gerade keine aktuellen Steam-Meldungen für **{game}**.",
+                    mention_author=False,
+                )
+                return
+            lines = [f"**Neuigkeiten – {game}**"]
+            for item in items:
+                lines.append(f"• **{item['title']}** ({item['date']})\n{item['url']}")
+            self.context.save(message.channel.id, message.author.id, game, "steam-news")
+            await message.reply("\n".join(lines), mention_author=False)
+            return
+
+        if game is None:
+            await message.reply(
+                "Welches Spiel meinst du? Ich unterstütze GTA Online, Cold War, MW3, "
+                "Battlefield 6, Farming Simulator 25 und Guild Wars 2.",
+                mention_author=False,
+            )
+            return
+
+        match = search_knowledge(content, self.entries, game)
+        if match is None:
+            if previous and previous["game"] == game:
+                await message.reply(
+                    f"Wir sind noch bei **{game}**. Für diese konkrete Frage fehlt mir aber "
+                    "noch ein geprüfter Wissenseintrag. Nenne mir bitte den Gegenstand, die Karte "
+                    "oder das genaue Ziel – ich erfinde dir keinen Fundweg.",
                     mention_author=False,
                 )
             else:
