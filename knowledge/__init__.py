@@ -7,6 +7,21 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
+_STOP_WORDS = {
+    "hallo", "hey", "hi", "bot", "bitte", "ich", "du", "mir", "mich", "mein",
+    "meine", "einen", "eine", "einer", "einem", "der", "die", "das", "den",
+    "dem", "des", "ein", "und", "oder", "wie", "wo", "was", "wer", "wann",
+    "warum", "finde", "finden", "bekomme", "bekommen", "kriege", "krieg",
+    "kann", "kannst", "ist", "sind", "geht", "gehen", "gibt", "es", "zum",
+    "zur", "für", "auf", "in", "im", "am", "an", "mit", "von", "zu", "nach",
+    "noch", "mal", "denn", "das", "dann", "genau", "eigentlich",
+}
+_FOLLOW_UP_PHRASES = (
+    "und wie geht das", "wie geht das", "und dann", "was nun", "wie weiter",
+    "und wie weiter", "was muss ich dann machen", "wie mache ich das",
+    "und wo", "welcher schritt", "was brauche ich dafür",
+)
+
 
 @dataclass(frozen=True)
 class KnowledgeMatch:
@@ -48,20 +63,48 @@ def detect_game(message: str, entries: list[dict[str, Any]]) -> str | None:
     return winners[0] if len(winners) == 1 else None
 
 
+def find_entry(entry_id: str | None, entries: list[dict[str, Any]]) -> dict[str, Any] | None:
+    if not entry_id:
+        return None
+    return next((entry for entry in entries if entry["id"] == entry_id), None)
+
+
+def is_follow_up(message: str) -> bool:
+    text = normalize(message)
+    return any(text == phrase or text.startswith(phrase + " ") for phrase in _FOLLOW_UP_PHRASES)
+
+
 def search_knowledge(message: str, entries: list[dict[str, Any]], game: str | None = None) -> KnowledgeMatch | None:
     text = normalize(message)
-    words = set(text.split())
-    best: KnowledgeMatch | None = None
+    words = {word for word in text.split() if word not in _STOP_WORDS and len(word) > 2}
+    if not words:
+        return None
+
+    ranked: list[KnowledgeMatch] = []
     for entry in entries:
         if game and entry["game"] != game:
             continue
         score = 0
         for keyword in entry.get("keywords", []):
             normalized = normalize(keyword)
-            if normalized and normalized in text:
-                score += 4 + len(normalized.split())
+            if not normalized:
+                continue
+            if f" {normalized} " in f" {text} ":
+                score += 8 + 3 * len(normalized.split())
             else:
-                score += sum(1 for word in normalized.split() if len(word) > 2 and word in words)
-        if score and (best is None or score > best.score):
-            best = KnowledgeMatch(entry=entry, score=score)
-    return best
+                keyword_words = {word for word in normalized.split() if word not in _STOP_WORDS and len(word) > 2}
+                overlap = words & keyword_words
+                if overlap:
+                    score += 2 * len(overlap)
+        if score:
+            ranked.append(KnowledgeMatch(entry=entry, score=score))
+
+    if not ranked:
+        return None
+    ranked.sort(key=lambda match: match.score, reverse=True)
+    if len(ranked) > 1 and ranked[0].score == ranked[1].score:
+        return None
+    # A single weak word match is not enough to pretend we understood a question.
+    if ranked[0].score < 4:
+        return None
+    return ranked[0]
