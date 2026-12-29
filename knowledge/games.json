@@ -197,9 +197,9 @@
       "raygun bekommen",
       "die maschine"
     ],
-    "answer": "In Die Maschine ist die Ray Gun eine zufällige mögliche Belohnung aus der Mystery Box. Du kannst es auch mit dem Coffin-Dance-Easter-Egg versuchen; ein Fund ist aber nicht garantiert.",
-    "source": "https://www.gamesatlas.com/cod-black-ops-cold-war/weapons/ray-gun",
-    "source_type": "Community-Spielguide"
+    "answer": "In Cold War Zombies kannst du die Ray Gun mit etwas Glück aus der Mystery Box ziehen. Die Box gibt zufällige Waffen aus; die Ray Gun ist ein seltener möglicher Fund.",
+    "source": "https://www.treyarch.com/game-intel/2020/10/Black_Ops_Cold_War_Zombies_Gameplay_Guide",
+    "source_type": "Offizieller Treyarch-Leitfaden"
   },
   {
     "id": "cold-war-mauer",
@@ -279,8 +279,8 @@
       "heilen",
       "munition versorgen"
     ],
-    "answer": "Die Support-Klasse ist die richtige Wahl, wenn du deinem Trupp helfen möchtest: Sie kann Kameraden schneller wiederbeleben, versorgt das Team mit Munition und unterstützt mit defensiven Hilfsmitteln. Der Combat-Medic-Pfad verbessert unter anderem das Ziehen und Wiederbeleben gefallener Teammitglieder.",
-    "source": "https://www.ea.com/games/battlefield/battlefield-6/news/support-class",
+    "answer": "Die Support-Klasse versorgt deinen Trupp mit medizinischer Hilfe und Nachschub. Du kannst Teammitglieder wiederbeleben; der Combat-Medic-Pfad verbessert das schnellere Heranziehen und Wiederbeleben gefallener Verbündeter.",
+    "source": "https://help.ea.com/en/articles/battlefield/battlefield-6/class-guide/",
     "source_type": "Offizieller EA-Klassenleitfaden"
   },
   {
@@ -301,7 +301,7 @@
       "welche klasse"
     ],
     "answer": "Battlefield 6 hat vier Klassen mit unterschiedlichen Aufgaben. Wenn du gern wiederbelebst und versorgst, nimm Support; für andere Spielweisen kann ich dir die passende Klasse nennen. Was spielst du am liebsten?",
-    "source": "https://www.ea.com/games/battlefield/battlefield-6/news/support-class",
+    "source": "https://help.ea.com/en/articles/battlefield/battlefield-6/class-guide/",
     "source_type": "Offizieller EA-Klassenleitfaden"
   },
   {
