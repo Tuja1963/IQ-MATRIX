@@ -462,5 +462,125 @@
     "answer": "Recon ist die Aufklärungsklasse in Battlefield 6. Sie kann gegnerische Positionen mit Aufklärungswerkzeugen wie Drohnen aufdecken und das Team beim gezielten Vorgehen unterstützen. Sie eignet sich für Spieler, die Informationen sammeln und Ziele aus der Distanz beobachten möchten.",
     "source": "https://www.ea.com/games/battlefield/battlefield-6/features/classes",
     "source_type": "Offizielle EA-Klassenübersicht"
+  },
+  {
+    "id": "cold-war-upgrades",
+    "game": "Call of Duty: Black Ops Cold War",
+    "aliases": [
+      "cold war",
+      "black ops cold war",
+      "bo cold war",
+      "cod cold war"
+    ],
+    "keywords": [
+      "aetherium kristalle",
+      "fähigkeiten verbessern",
+      "perk verbessern",
+      "field upgrade verbessern",
+      "waffenklasse verbessern",
+      "zombies upgrades"
+    ],
+    "answer": "In Cold War Zombies verbesserst du Waffenklassen, Perks, Field Upgrades und Munitionsmods dauerhaft über die Fertigkeiten-Menüs. Dafür brauchst du Aetherium-Kristalle, die du durch Meilensteine in Zombies-Runden erhältst. Für den Einstieg lohnen sich zuerst Überlebens-Perks wie Jugger-Nog und Quick Revive.",
+    "source": "https://www.callofduty.com/blog/2021/07/black-ops-cold-war-zombies-mauer-der-toten-tips",
+    "source_type": "Offizieller Call-of-Duty-Leitfaden"
+  },
+  {
+    "id": "mw3-contracts",
+    "game": "Call of Duty: Modern Warfare III",
+    "aliases": [
+      "mw3",
+      "modern warfare 3",
+      "modern warfare iii",
+      "cod mw3"
+    ],
+    "keywords": [
+      "verträge zombies",
+      "contracts",
+      "essence verdienen",
+      "auftrag zombies",
+      "outlast vertrag",
+      "spore control"
+    ],
+    "answer": "In MW3 Zombies bringen dir Verträge Essence, die du unter anderem für Wall-Buy-Waffen, Pack-a-Punch, Perks und die Mystery Box brauchst. Auf der Karte findest du verschiedene Vertragsarten, etwa Spore Control, Outlast, Escort oder Deliver Cargo. Pro Trupp kann immer nur ein Vertrag gleichzeitig aktiv sein.",
+    "source": "https://www.callofduty.com/guides/training/call-of-duty-modern-warfare-iii-play-guides-training-zombies",
+    "source_type": "Offizieller Activision-Spielguide"
+  },
+  {
+    "id": "gw2-mastery",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "meisterschaften",
+      "mastery punkte",
+      "mastery trainieren",
+      "gleiten freischalten",
+      "accountweite freischaltungen"
+    ],
+    "answer": "Meisterschaften sind accountweite PvE-Fortschritte für Stufe-80-Charaktere. Du sammelst Meisterschaftspunkte durch bestimmte Herausforderungen und gibst sie in der Heldenübersicht für Trainingsfortschritt aus. Die freigeschalteten Fähigkeiten gelten anschließend für alle Charaktere deines Accounts; welche Meisterschaften verfügbar sind, hängt auch von deinen Erweiterungen und Story-Fortschritten ab.",
+    "source": "https://wiki.guildwars2.com/wiki/Mastery",
+    "source_type": "Guild-Wars-2-Wiki"
+  },
+  {
+    "id": "fs25-production-chains",
+    "game": "Farming Simulator 25",
+    "aliases": [
+      "fs25",
+      "ls25",
+      "farming simulator 25",
+      "landwirtschafts simulator 25"
+    ],
+    "keywords": [
+      "produktionsketten",
+      "sägewerk bretter",
+      "holz bretter möbel",
+      "erzeugnisse weiterverarbeiten",
+      "fabrik produktion"
+    ],
+    "answer": "In FS25 kannst du Ernten und Rohstoffe in Fabriken weiterverarbeiten, statt sie direkt zu verkaufen. Ein Beispiel: Das Sägewerk macht aus angelieferten Baumstämmen Bretter; die Schreinerei kann daraus Möbel herstellen. Eigene Produktionsstätten kaufst oder platzierst du über das Baumenü, sofern du das nötige Geld hast.",
+    "source": "https://manuals.giants-software.com/Farming_Simulator_25/Basegame/lang/en/FS25-manual_EN.pdf#page=18",
+    "source_type": "Offizielles GIANTS-Handbuch"
+  },
+  {
+    "id": "gta-bunker",
+    "game": "GTA Online",
+    "aliases": [
+      "gta online",
+      "gtao",
+      "gta 5 online",
+      "gta v online"
+    ],
+    "keywords": [
+      "bunker kaufen",
+      "waffenschmuggel",
+      "bunker vorräte",
+      "bunker personal zuweisen",
+      "bunker produktion"
+    ],
+    "answer": "Den Bunker kaufst du über Maze Bank Foreclosures. Er dient als Basis für den Waffenschmuggel: Am Computer im Bunker verwaltest du Vorräte und Verkäufe über Disruption Logistics und kannst Personalaufgaben sowie Verbesserungen festlegen. Upgrades können Produktion und Sicherheit verbessern.",
+    "source": "https://www.rockstargames.com/gta-online/guides/k329",
+    "source_type": "Offizieller Rockstar-Leitfaden"
+  },
+  {
+    "id": "bf6-assault",
+    "game": "Battlefield 6",
+    "aliases": [
+      "battlefield 6",
+      "bf6",
+      "battlefield six"
+    ],
+    "keywords": [
+      "assault klasse",
+      "sturmklasse",
+      "adrenalininjektor",
+      "squad beacon",
+      "extra primärwaffe"
+    ],
+    "answer": "Assault ist in Battlefield 6 auf den Vorstoß und das Durchbrechen gegnerischer Linien ausgelegt. Die Klasse setzt auf erhöhte Beweglichkeit, kann eine zusätzliche Primärwaffe mitführen und nutzt unter anderem den Adrenalininjektor. Ein Squad Beacon kann außerdem einen günstigen Wiedereinstiegspunkt für dein Team schaffen.",
+    "source": "https://www.ea.com/games/battlefield/battlefield-6/features/classes",
+    "source_type": "Offizielle EA-Klassenübersicht"
   }
 ]
