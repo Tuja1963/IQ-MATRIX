@@ -106,7 +106,10 @@
       "kühe",
       "schafe",
       "hühner",
-      "fütterung"
+      "fütterung",
+      "tierhaltung",
+      "tiere halten",
+      "tierstall"
     ],
     "answer": "Die Tierhaltung in FS25 unterscheidet sich je nach Tierart: Futter, Wasser beziehungsweise Einstreu und Platzangebot bestimmen die Versorgung. Welche Tiere möchtest du halten?",
     "source": "https://manuals.giants-software.com/Farming_Simulator_25/Basegame/lang/en/FS25-manual_EN.pdf#page=14",
@@ -258,27 +261,6 @@
     "answer": "MW3 Zombies unterscheidet zwischen Acquisitions (einmalig nutzbaren Gegenständen) und Schematics. Schematics erlauben dir, bestimmte Acquisitions außerhalb eines Einsatzes herzustellen. Für die Herstellung musst du den jeweiligen Bauplan erfolgreich extrahieren.",
     "source": "https://www.callofduty.com/guides/zombies/call-of-duty-guides-modern-warfare-zombies-acquisitions",
     "source_type": "Offizieller Activision-Leitfaden"
-  },
-  {
-    "id": "bf6-support-class",
-    "game": "Battlefield 6",
-    "aliases": [
-      "battlefield 6",
-      "bf6",
-      "battlefield six"
-    ],
-    "keywords": [
-      "sanitäter",
-      "support",
-      "medic",
-      "wiederbeleben",
-      "wiederbelebung",
-      "heilen",
-      "munition versorgen"
-    ],
-    "answer": "Die Support-Klasse versorgt deinen Trupp mit medizinischer Hilfe und Nachschub. Du kannst Teammitglieder wiederbeleben; der Combat-Medic-Pfad verbessert das schnellere Heranziehen und Wiederbeleben gefallener Verbündeter.",
-    "source": "https://help.ea.com/en/articles/battlefield/battlefield-6/class-guide/",
-    "source_type": "Offizieller EA-Klassenleitfaden"
   },
   {
     "id": "bf6-classes",
