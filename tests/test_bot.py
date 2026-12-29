@@ -124,6 +124,40 @@ class BotRoutingTests(unittest.IsolatedAsyncioTestCase):
         self.assertFalse(bot.context.saved)
         await bot.close()
 
+
+    async def test_database_read_failure_does_not_block_known_answer(self):
+        class BrokenReadContext(FakeContext):
+            def get(self, channel_id, user_id):
+                raise OSError("database unavailable")
+
+        bot = self.make_bot(BrokenReadContext())
+        message = make_message("Wie bekomme ich Sonnenaufgang in GW2?")
+        await bot.on_message(message)
+        message.reply.assert_awaited_once()
+        self.assertIn("Guild Wars 2", message.reply.await_args.args[0])
+        await bot.close()
+
+    async def test_database_write_failure_does_not_block_known_answer(self):
+        class BrokenWriteContext(FakeContext):
+            def save(self, channel_id, user_id, game, entry_id):
+                raise OSError("database is read-only")
+
+        bot = self.make_bot(BrokenWriteContext())
+        message = make_message("Wie bekomme ich Sonnenaufgang in GW2?")
+        await bot.on_message(message)
+        message.reply.assert_awaited_once()
+        self.assertIn("Quelle", message.reply.await_args.args[0])
+        await bot.close()
+
+    async def test_reply_uses_real_line_breaks(self):
+        bot = self.make_bot()
+        message = make_message("Wie bekomme ich Sonnenaufgang in GW2?")
+        await bot.on_message(message)
+        reply = message.reply.await_args.args[0]
+        self.assertIn("\\n", reply)
+        self.assertNotIn("\\\\n", reply)
+        await bot.close()
+
     async def test_repeated_ready_event_is_safe_after_reconnect(self):
         bot = self.make_bot()
         # on_ready can fire again after reconnect; it must not create/reset
