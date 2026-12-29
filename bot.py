@@ -6,6 +6,7 @@ from discord.ext import commands
 
 from config import load_config
 from database import ContextStore
+from gw2_items import DEFAULT_INDEX, fetch_item_details, format_item_results, load_item_index, search_items
 from knowledge import detect_game, find_entry, format_follow_up, is_follow_up, load_entries, search_knowledge
 from steam_news import fetch_latest_news
 
@@ -20,6 +21,7 @@ class IQMatrixBot(commands.Bot):
         super().__init__(command_prefix="!", intents=intents)
         self.knowledge_channel_id = channel_id
         self.entries = load_entries()
+        self.gw2_items = load_item_index()
         self.context = ContextStore(database_path)
 
     async def safe_reply(self, message: discord.Message, content: str, **kwargs) -> bool:
@@ -109,6 +111,35 @@ class IQMatrixBot(commands.Bot):
                 mention_author=False,
             )
             return
+
+        if game == "Guild Wars 2" and self.gw2_items:
+            item_query = content
+            for prefix in ("wie finde ich ", "wo finde ich ", "suche nach ", "suche ", "finde "):
+                if item_query.casefold().startswith(prefix):
+                    item_query = item_query[len(prefix):].strip(" ?!.")
+                    break
+            generic_queries = {"eine waffe", "waffe", "gegenstand", "item", "eine item", "einen gegenstand"}
+            if item_query.casefold() not in generic_queries:
+                matches = search_items(item_query, self.gw2_items)
+                if matches:
+                    try:
+                        details = await fetch_item_details([int(item["id"]) for item in matches], lang="de")
+                        if details:
+                            await self.safe_reply(
+                                message, format_item_results(details, lang="de"),
+                                mention_author=False,
+                                allowed_mentions=discord.AllowedMentions.none(),
+                            )
+                            self.context.save(message.channel.id, message.author.id, game, "gw2-item-search")
+                            return
+                    except Exception:
+                        log.exception("GW2-Gegenstandssuche fehlgeschlagen.")
+                        await self.safe_reply(
+                            message,
+                            "Die Live-Abfrage der GW2-Gegenstandsdaten ist gerade nicht erreichbar. Versuch es bitte später erneut.",
+                            mention_author=False,
+                        )
+                        return
 
         if previous and previous["game"] == game and is_follow_up(content):
             previous_entry = find_entry(previous.get("entry_id"), self.entries)
