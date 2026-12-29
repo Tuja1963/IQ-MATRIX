@@ -78,7 +78,7 @@ def format_follow_up(entry: dict[str, Any]) -> str:
     """Keep the topic in context without repeating the previous answer."""
     topic = entry["id"].replace("-", " ")
     return (
-        f"Wir waren gerade bei **{entry['game']}** – Thema: **{topic}**.\\n"
+        f"Wir waren gerade bei **{entry['game']}** – Thema: **{topic}**.\n"
         "Was möchtest du dazu als Nächstes wissen? Zum Beispiel die Zutaten, "
         "den genauen Fundort oder die Voraussetzungen."
     )
