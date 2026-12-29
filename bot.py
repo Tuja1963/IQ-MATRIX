@@ -6,7 +6,7 @@ from discord.ext import commands
 
 from config import load_config
 from database import ContextStore
-from gw2_items import DEFAULT_INDEX, fetch_item_details, format_item_results, load_item_index, search_items
+from gw2_items import fetch_item_details, format_item_results, load_item_index, search_items, extract_item_query
 from knowledge import detect_game, find_entry, format_follow_up, is_follow_up, load_entries, search_knowledge
 from steam_news import fetch_latest_news
 
@@ -113,11 +113,7 @@ class IQMatrixBot(commands.Bot):
             return
 
         if game == "Guild Wars 2" and self.gw2_items:
-            item_query = content
-            for prefix in ("wie finde ich ", "wo finde ich ", "suche nach ", "suche ", "finde "):
-                if item_query.casefold().startswith(prefix):
-                    item_query = item_query[len(prefix):].strip(" ?!.")
-                    break
+            item_query = extract_item_query(content)
             generic_queries = {"eine waffe", "waffe", "gegenstand", "item", "eine item", "einen gegenstand"}
             if item_query.casefold() not in generic_queries:
                 matches = search_items(item_query, self.gw2_items)
