@@ -25,7 +25,7 @@ class IQMatrixBot(commands.Bot):
     async def safe_reply(self, message: discord.Message, content: str, **kwargs) -> bool:
         """Send a reply without letting missing permissions break message handling."""
         try:
-            await self.safe_reply(message, content, **kwargs)
+            await message.reply(content, **kwargs)
             return True
         except discord.Forbidden:
             log.error("Keine Berechtigung zum Antworten in Kanal %s.", message.channel.id)
