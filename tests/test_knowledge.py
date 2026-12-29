@@ -2,7 +2,7 @@ import json
 import unittest
 from pathlib import Path
 
-from knowledge import detect_game, load_entries, search_knowledge
+from knowledge import detect_game, format_follow_up, load_entries, search_knowledge
 from steam_news import clean_blurb, parse_news
 
 
@@ -82,6 +82,20 @@ class KnowledgeTests(unittest.TestCase):
                 match = search_knowledge(question, entries, game)
                 self.assertIsNotNone(match)
                 self.assertEqual(match.entry["id"], expected_id)
+
+    def test_follow_up_keeps_topic_without_repeating_answer(self):
+        entry = {"id": "gw2-sunrise", "game": "Guild Wars 2", "answer": "Lange vorige Antwort"}
+        reply = format_follow_up(entry)
+        self.assertIn("Guild Wars 2", reply)
+        self.assertIn("gw2 sunrise", reply)
+        self.assertNotIn("Lange vorige Antwort", reply)
+
+    def test_mw3_schematic_entry_uses_specific_official_guide(self):
+        entry = next(item for item in load_entries() if item["id"] == "mw3-schematic-exfil")
+        self.assertEqual(
+            entry["source"],
+            "https://www.callofduty.com/guides/zombies/call-of-duty-guides-modern-warfare-zombies-acquisitions",
+        )
 
 
 class SteamNewsTests(unittest.TestCase):
