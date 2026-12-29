@@ -22,8 +22,19 @@ class IQMatrixBot(commands.Bot):
         self.entries = load_entries()
         self.context = ContextStore(database_path)
 
+    async def on_connect(self):
+        log.info("IQ MATRIX ist mit Discord verbunden.")
+
     async def on_ready(self):
+        # Discord may dispatch on_ready again after a reconnect. Keep this
+        # handler side-effect free: no background jobs or duplicate tasks here.
         log.info("IQ MATRIX angemeldet als %s", self.user)
+
+    async def on_disconnect(self):
+        log.warning("Verbindung zu Discord unterbrochen; Wiederverbindung läuft.")
+
+    async def on_resumed(self):
+        log.info("Discord-Sitzung erfolgreich fortgesetzt.")
 
     async def on_message(self, message: discord.Message):
         if message.author.bot or message.channel.id != self.knowledge_channel_id:
@@ -64,10 +75,10 @@ class IQMatrixBot(commands.Bot):
                 return
             lines = [f"**Neuigkeiten – {game}**"]
             for item in items:
-                lines.append(f"• **{item['title']}** ({item['date']})\n{item['url']}")
+                lines.append(f"• **{item['title']}** ({item['date']})\\n{item['url']}")
             self.context.save(message.channel.id, message.author.id, game, "steam-news")
             await message.reply(
-                "\n".join(lines),
+                "\\n".join(lines),
                 mention_author=False,
                 allowed_mentions=discord.AllowedMentions.none(),
             )
@@ -85,8 +96,8 @@ class IQMatrixBot(commands.Bot):
             previous_entry = find_entry(previous.get("entry_id"), self.entries)
             if previous_entry:
                 await message.reply(
-                    f"Wir waren gerade bei **{game}** – Thema: {previous_entry['id'].replace('-', ' ')}.\n"
-                    f"{previous_entry['answer']}\n\n"
+                    f"Wir waren gerade bei **{game}** – Thema: {previous_entry['id'].replace('-', ' ')}.\\n"
+                    f"{previous_entry['answer']}\\n\\n"
                     "Für den nächsten Schritt brauche ich noch etwas genauer, was du wissen möchtest. "
                     "Frag zum Beispiel nach den Zutaten, dem Fundort oder den Voraussetzungen.",
                     mention_author=False,
@@ -115,7 +126,7 @@ class IQMatrixBot(commands.Bot):
         self.context.save(message.channel.id, message.author.id, entry["game"], entry["id"])
         source_label = entry.get("source_type", "Quelle")
         await message.reply(
-            f"**{entry['game']}**\n{entry['answer']}\n\n"
+            f"**{entry['game']}**\\n{entry['answer']}\\n\\n"
             f"Quelle ({source_label}): {entry['source']}",
             mention_author=False,
             allowed_mentions=discord.AllowedMentions.none(),
@@ -125,7 +136,8 @@ class IQMatrixBot(commands.Bot):
 def main():
     config = load_config()
     bot = IQMatrixBot(config.knowledge_channel_id, config.database_path)
-    bot.run(config.token)
+    # discord.py reconnects automatically; make the behavior explicit here.
+    bot.run(config.token, reconnect=True)
 
 
 if __name__ == "__main__":
