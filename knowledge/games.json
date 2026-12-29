@@ -31,7 +31,7 @@
       "item suchen",
       "waffenwerte"
     ],
-    "answer": "Für konkrete Gegenstände kann ich die GW2-Daten gezielt nach Name oder Gegenstandstyp durchsuchen. Schreib mir möglichst den Namen oder beschreibe, welche Waffe du suchst.",
+    "answer": "IQ MATRIX durchsucht derzeit seine gepflegten GW2-Wissenseinträge; eine Live-Abfrage der GW2-API ist noch nicht eingebaut. Nenne mir den Gegenstand möglichst genau, dann kann ich prüfen, ob bereits ein passender Eintrag vorhanden ist.",
     "source": "https://wiki.guildwars2.com/wiki/API:Main",
     "source_type": "Community-Wiki (API-Dokumentation)"
   },
@@ -90,9 +90,9 @@
       "heilen",
       "wiederbeleben"
     ],
-    "answer": "Wenn du als Sanitäter spielen willst, liegt der Schwerpunkt auf Wiederbelebung, Versorgung und dem sicheren Unterstützen deines Trupps. Die konkrete Ausrüstung hängt vom Spielmodus und deinem Spielstil ab.",
-    "source": "https://www.ea.com/games/battlefield/battlefield-6",
-    "source_type": "Offizielle Spielseite"
+    "answer": "Die Support-Klasse versorgt deinen Trupp und kann gefallene Teammitglieder schneller wiederbeleben. Dafür stehen die normale Wiederbelebung und der Defibrillator zur Verfügung. Beim Wiederbeleben kannst du Verbündete auch an einen sichereren Ort ziehen – das dauert allerdings länger.",
+    "source": "https://help.ea.com/de/articles/battlefield/battlefield-6/class-guide/",
+    "source_type": "Offizieller EA-Klassenleitfaden"
   },
   {
     "id": "fs25-animal-husbandry",
@@ -301,7 +301,7 @@
       "welche klasse"
     ],
     "answer": "Battlefield 6 hat vier Klassen mit unterschiedlichen Aufgaben. Wenn du gern wiederbelebst und versorgst, nimm Support; für andere Spielweisen kann ich dir die passende Klasse nennen. Was spielst du am liebsten?",
-    "source": "https://help.ea.com/en/articles/battlefield/battlefield-6/class-guide/",
+    "source": "https://help.ea.com/de/articles/battlefield/battlefield-6/class-guide/",
     "source_type": "Offizieller EA-Klassenleitfaden"
   },
   {
