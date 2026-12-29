@@ -1,0 +1,65 @@
+[
+  {
+    "id": "gw2-sunrise",
+    "game": "Guild Wars 2",
+    "aliases": ["gw2", "guild wars 2", "guildwars2"],
+    "keywords": ["sonnenaufgang", "sunrise", "legendäres großschwert", "legendary greatsword"],
+    "answer": "Sonnenaufgang ist ein legendäres Großschwert. Für den genauen Herstellungsweg müssen die benötigten Sammlungen, Materialien und Rezepte geprüft werden; ich möchte dir hier keine ungesicherten Schritte nennen.",
+    "source": "https://wiki.guildwars2.com/wiki/Sunrise",
+    "source_type": "Community-Wiki"
+  },
+  {
+    "id": "gw2-api",
+    "game": "Guild Wars 2",
+    "aliases": ["gw2", "guild wars 2", "guildwars2"],
+    "keywords": ["waffe finden", "gegenstand suchen", "item suchen", "waffenwerte"],
+    "answer": "Für konkrete Gegenstände kann ich die GW2-Daten gezielt nach Name oder Gegenstandstyp durchsuchen. Schreib mir möglichst den Namen oder beschreibe, welche Waffe du suchst.",
+    "source": "https://wiki.guildwars2.com/wiki/API:Main",
+    "source_type": "Offizielle API-Dokumentation"
+  },
+  {
+    "id": "cold-war-zombies",
+    "game": "Call of Duty: Black Ops Cold War",
+    "aliases": ["cold war", "black ops cold war", "bo cold war", "cod cold war"],
+    "keywords": ["zombies", "zombiemodus", "ray gun", "raygun", "waffe freischalten"],
+    "answer": "In Cold War gibt es mehrere Zombies-Karten und unterschiedliche Wege zu Spezialwaffen. Welche Karte spielst du gerade – Die Maschine, Firebase Z, Mauer der Toten oder Forsaken?",
+    "source": "https://www.callofduty.com/blog/2021/07/black-ops-cold-war-zombies-mauer-der-toten-tips",
+    "source_type": "Offizieller Activision-Leitfaden"
+  },
+  {
+    "id": "mw3-zombies",
+    "game": "Call of Duty: Modern Warfare III",
+    "aliases": ["mw3", "modern warfare 3", "modern warfare iii", "cod mw3"],
+    "keywords": ["zombies", "zombiemodus", "bauplan", "baupläne", "schematic"],
+    "answer": "In MW3 Zombies hängt der Fundort eines Bauplans vom jeweiligen Gegenstand ab. Nenne mir den Bauplan, dann kann ich den passenden bekannten Fundweg zuordnen.",
+    "source": "https://www.callofduty.com/guides/training/call-of-duty-modern-warfare-iii-play-guides-training-zombies",
+    "source_type": "Offizieller Activision-Leitfaden"
+  },
+  {
+    "id": "battlefield6-medic",
+    "game": "Battlefield 6",
+    "aliases": ["battlefield 6", "bf6", "battlefield six"],
+    "keywords": ["sanitäter", "medic", "klasse", "heilen", "wiederbeleben"],
+    "answer": "Wenn du als Sanitäter spielen willst, liegt der Schwerpunkt auf Wiederbelebung, Versorgung und dem sicheren Unterstützen deines Trupps. Die konkrete Ausrüstung hängt vom Spielmodus und deinem Spielstil ab.",
+    "source": "https://www.ea.com/games/battlefield/battlefield-6",
+    "source_type": "Offizielle Spielseite"
+  },
+  {
+    "id": "fs25-animal-husbandry",
+    "game": "Farming Simulator 25",
+    "aliases": ["fs25", "ls25", "farming simulator 25", "landwirtschafts simulator 25"],
+    "keywords": ["tierzucht", "tiere", "kühe", "schafe", "hühner", "fütterung"],
+    "answer": "Die Tierhaltung in FS25 unterscheidet sich je nach Tierart: Futter, Wasser beziehungsweise Einstreu und Platzangebot bestimmen die Versorgung. Welche Tiere möchtest du halten?",
+    "source": "https://www.farming-simulator.com/academy.php",
+    "source_type": "Offizielle GIANTS Academy"
+  },
+  {
+    "id": "gta-online-terrorbyte",
+    "game": "GTA Online",
+    "aliases": ["gta online", "gtao", "gta 5 online", "gta v online"],
+    "keywords": ["terrorbyte", "terror byte", "fahrzeug finden", "fahrzeug kaufen"],
+    "answer": "Den Terrorbyte kannst du über Warstock Cache & Carry kaufen. Für die Nutzung und die Spezialwerkstätten gelten zusätzliche Voraussetzungen; prüfe vor dem Kauf die aktuellen Angaben im Spiel.",
+    "source": "https://www.rockstargames.com/gta-online",
+    "source_type": "Offizielle Rockstar-Spielseite"
+  }
+]
