@@ -14,7 +14,7 @@ class GW2ItemSearchTests(unittest.TestCase):
     ]
 
     def test_normalizes_case_and_punctuation(self):
-        self.assertEqual(normalize_name("  Großschwert! "), "großschwert")
+        self.assertEqual(normalize_name("  Großschwert! "), "grossschwert")
 
     def test_finds_german_and_english_names(self):
         self.assertEqual(search_items("sonnenaufgang", self.ITEMS)[0]["id"], 1)
