@@ -66,7 +66,7 @@ class IQMatrixBot(commands.Bot):
 
         if any(term in content.casefold() for term in ("neuigkeiten", "neueste news", "news", "updates", "patchnotes")):
             if game is None:
-                await message.reply(
+                await self.safe_reply(message, 
                     "Zu welchem Spiel möchtest du die neuesten Meldungen? "
                     "Nenne mir GTA Online, Cold War, MW3, Battlefield 6, FS25 oder GW2.",
                     mention_author=False,
@@ -76,14 +76,14 @@ class IQMatrixBot(commands.Bot):
                 items = await fetch_latest_news(game)
             except Exception:
                 log.exception("Steam-News-Abfrage für %s fehlgeschlagen", game)
-                await message.reply(
+                await self.safe_reply(message, 
                     f"Die aktuellen Steam-Meldungen für **{game}** sind gerade nicht erreichbar. "
                     "Ich versuche es später erneut.",
                     mention_author=False,
                 )
                 return
             if not items:
-                await message.reply(
+                await self.safe_reply(message, 
                     f"Ich finde gerade keine aktuellen Steam-Meldungen für **{game}**.",
                     mention_author=False,
                 )
@@ -95,7 +95,7 @@ class IQMatrixBot(commands.Bot):
                 self.context.save(message.channel.id, message.author.id, game, "steam-news")
             except Exception:
                 log.exception("News-Kontext konnte nicht gespeichert werden.")
-            await message.reply(
+            await self.safe_reply(message, 
                 "\n".join(lines),
                 mention_author=False,
                 allowed_mentions=discord.AllowedMentions.none(),
@@ -103,7 +103,7 @@ class IQMatrixBot(commands.Bot):
             return
 
         if game is None:
-            await message.reply(
+            await self.safe_reply(message, 
                 "Welches Spiel meinst du? Ich unterstütze GTA Online, Cold War, MW3, "
                 "Battlefield 6, Farming Simulator 25 und Guild Wars 2.",
                 mention_author=False,
@@ -113,7 +113,7 @@ class IQMatrixBot(commands.Bot):
         if previous and previous["game"] == game and is_follow_up(content):
             previous_entry = find_entry(previous.get("entry_id"), self.entries)
             if previous_entry:
-                await message.reply(
+                await self.safe_reply(message, 
                     f"Wir waren gerade bei **{game}** – Thema: {previous_entry['id'].replace('-', ' ')}.\n"
                     f"{previous_entry['answer']}\n\n"
                     "Für den nächsten Schritt brauche ich noch etwas genauer, was du wissen möchtest. "
@@ -126,14 +126,14 @@ class IQMatrixBot(commands.Bot):
         match = search_knowledge(content, self.entries, game)
         if match is None:
             if previous and previous["game"] == game:
-                await message.reply(
+                await self.safe_reply(message, 
                     f"Wir sind noch bei **{game}**. Für diese konkrete Frage fehlt mir aber "
                     "noch ein geprüfter Wissenseintrag. Nenne mir bitte den Gegenstand, die Karte "
                     "oder das genaue Ziel – ich erfinde dir keinen Fundweg.",
                     mention_author=False,
                 )
             else:
-                await message.reply(
+                await self.safe_reply(message, 
                     f"Ich habe dazu noch keinen geprüften Eintrag für **{game}**. "
                     "Nenn mir bitte den Gegenstand, die Karte oder das konkrete Problem etwas genauer.",
                     mention_author=False,
@@ -146,7 +146,7 @@ class IQMatrixBot(commands.Bot):
         except Exception:
             log.exception("Wissenskontext konnte nicht gespeichert werden.")
         source_label = entry.get("source_type", "Quelle")
-        await message.reply(
+        await self.safe_reply(message, 
             f"**{entry['game']}**\n{entry['answer']}\n\n"
             f"Quelle ({source_label}): {entry['source']}",
             mention_author=False,
