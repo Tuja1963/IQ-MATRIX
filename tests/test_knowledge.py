@@ -89,6 +89,7 @@ class KnowledgeTests(unittest.TestCase):
         self.assertIn("Guild Wars 2", reply)
         self.assertIn("gw2 sunrise", reply)
         self.assertNotIn("Lange vorige Antwort", reply)
+        self.assertIn("\\n", reply)
 
     def test_mw3_schematic_entry_uses_specific_official_guide(self):
         entry = next(item for item in load_entries() if item["id"] == "mw3-schematic-exfil")
