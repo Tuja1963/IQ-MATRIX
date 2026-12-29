@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from gw2_items import format_item_results, load_item_index, normalize_name, search_items
+from gw2_items import extract_item_query, format_item_results, load_item_index, normalize_name, search_items
 
 
 class GW2ItemSearchTests(unittest.TestCase):
@@ -19,6 +19,11 @@ class GW2ItemSearchTests(unittest.TestCase):
     def test_finds_german_and_english_names(self):
         self.assertEqual(search_items("sonnenaufgang", self.ITEMS)[0]["id"], 1)
         self.assertEqual(search_items("Sunrise", self.ITEMS)[0]["id"], 1)
+
+    def test_extracts_german_and_english_search_phrases(self):
+        self.assertEqual(extract_item_query("Wie finde ich Sonnenaufgang?"), "Sonnenaufgang")
+        self.assertEqual(extract_item_query("How do I find Sunrise?"), "Sunrise")
+        self.assertEqual(extract_item_query("Suche nach Großschwert in GW2"), "Großschwert")
 
     def test_exact_match_ranks_above_partial_match(self):
         self.assertEqual(search_items("Sonnenaufgang", self.ITEMS)[0]["id"], 1)
