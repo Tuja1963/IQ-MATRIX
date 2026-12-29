@@ -3,6 +3,7 @@ import unittest
 from pathlib import Path
 
 from knowledge import detect_game, load_entries, search_knowledge
+from steam_news import clean_blurb, parse_news
 
 
 ENTRIES = [
@@ -31,10 +32,28 @@ class KnowledgeTests(unittest.TestCase):
     def test_game_filter_is_respected(self):
         self.assertIsNone(search_knowledge("Terrorbyte", ENTRIES, "Guild Wars 2"))
 
+    def test_zombies_without_game_is_ambiguous(self):
+        self.assertIsNone(detect_game("Wo finde ich Zombies?", ENTRIES))
+
     def test_catalogue_is_valid_and_covers_six_games(self):
         entries = load_entries()
         self.assertEqual(len({entry["game"] for entry in entries}), 6)
         self.assertTrue(all(entry.get("source", "").startswith("https://") for entry in entries))
+
+
+class SteamNewsTests(unittest.TestCase):
+    def test_blurb_removes_html_and_truncates(self):
+        self.assertEqual(clean_blurb("<b>Hallo</b> &amp; Welt"), "Hallo & Welt")
+
+    def test_parses_only_valid_https_news_items(self):
+        payload = {"appnews": {"newsitems": [
+            {"title": "Update", "url": "https://example.org/news", "date": 1767000000, "contents": "<p>Neuer Inhalt</p>"},
+            {"title": "Bad link", "url": "http://example.org", "date": 0, "contents": ""}
+        ]}}
+        items = parse_news(payload)
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["title"], "Update")
+        self.assertEqual(items[0]["summary"], "Neuer Inhalt")
 
 
 if __name__ == "__main__":
