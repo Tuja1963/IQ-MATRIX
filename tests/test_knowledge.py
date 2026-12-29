@@ -87,6 +87,8 @@ class KnowledgeTests(unittest.TestCase):
             ("Wie trainiere ich Pferde?", "Farming Simulator 25", "fs25-horses"),
             ("Welche Aufgaben hat der Engineer?", "Battlefield 6", "bf6-engineer"),
             ("Was macht Recon in BF6?", "Battlefield 6", "bf6-recon"),
+            ("Wie kann ich Teamkameraden wiederbeleben?", "Battlefield 6", "battlefield6-medic"),
+            ("Wie funktioniert Tierhaltung?", "Farming Simulator 25", "fs25-animal-husbandry"),
             ("Wie verbessere ich Perks in Cold War Zombies?", "Call of Duty: Black Ops Cold War", "cold-war-upgrades"),
             ("Wie verdiene ich Essence durch Verträge in MW3 Zombies?", "Call of Duty: Modern Warfare III", "mw3-contracts"),
             ("Wie funktionieren Meisterschaften in GW2?", "Guild Wars 2", "gw2-mastery"),
