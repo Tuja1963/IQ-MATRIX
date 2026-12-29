@@ -66,7 +66,11 @@ class IQMatrixBot(commands.Bot):
             for item in items:
                 lines.append(f"• **{item['title']}** ({item['date']})\n{item['url']}")
             self.context.save(message.channel.id, message.author.id, game, "steam-news")
-            await message.reply("\n".join(lines), mention_author=False)
+            await message.reply(
+                "\n".join(lines),
+                mention_author=False,
+                allowed_mentions=discord.AllowedMentions.none(),
+            )
             return
 
         if game is None:
