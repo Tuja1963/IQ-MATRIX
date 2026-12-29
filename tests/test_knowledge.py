@@ -82,6 +82,11 @@ class KnowledgeTests(unittest.TestCase):
             ("Welche Klasse eignet sich als Sanitäter?", "Battlefield 6", "battlefield6-medic"),
             ("Wie funktioniert die Tierzucht?", "Farming Simulator 25", "fs25-animal-husbandry"),
             ("Wo finde ich den Terrorbyte?", "GTA Online", "gta-online-terrorbyte"),
+            ("Wie funktioniert das Lager im Nachtclub?", "GTA Online", "gta-nightclub-warehouse"),
+            ("Was fressen Schafe und was geben sie?", "Farming Simulator 25", "fs25-sheep"),
+            ("Wie trainiere ich Pferde?", "Farming Simulator 25", "fs25-horses"),
+            ("Welche Aufgaben hat der Engineer?", "Battlefield 6", "bf6-engineer"),
+            ("Was macht Recon in BF6?", "Battlefield 6", "bf6-recon"),
         ]
         for question, game, expected_id in examples:
             with self.subTest(question=question, game=game):
