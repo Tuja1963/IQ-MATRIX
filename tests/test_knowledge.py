@@ -1,6 +1,8 @@
+import json
 import unittest
+from pathlib import Path
 
-from knowledge import detect_game, search_knowledge
+from knowledge import detect_game, load_entries, search_knowledge
 
 
 ENTRIES = [
@@ -28,6 +30,11 @@ class KnowledgeTests(unittest.TestCase):
 
     def test_game_filter_is_respected(self):
         self.assertIsNone(search_knowledge("Terrorbyte", ENTRIES, "Guild Wars 2"))
+
+    def test_catalogue_is_valid_and_covers_six_games(self):
+        entries = load_entries()
+        self.assertEqual(len({entry["game"] for entry in entries}), 6)
+        self.assertTrue(all(entry.get("source", "").startswith("https://") for entry in entries))
 
 
 if __name__ == "__main__":
