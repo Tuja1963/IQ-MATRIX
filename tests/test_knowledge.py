@@ -102,6 +102,20 @@ class KnowledgeTests(unittest.TestCase):
                 self.assertIsNotNone(match)
                 self.assertEqual(match.entry["id"], expected_id)
 
+
+    def test_overlapping_keywords_resolve_to_the_specific_topic(self):
+        entries = load_entries()
+        cases = [
+            ("Waffe finden", "Guild Wars 2", "gw2-weapon-search"),
+            ("Schafe", "Farming Simulator 25", "fs25-sheep"),
+            ("schematic", "Call of Duty: Modern Warfare III", "mw3-zombies"),
+        ]
+        for question, game, expected_id in cases:
+            with self.subTest(question=question):
+                match = search_knowledge(question, entries, game)
+                self.assertIsNotNone(match)
+                self.assertEqual(match.entry["id"], expected_id)
+
     def test_follow_up_keeps_topic_without_repeating_answer(self):
         entry = {"id": "gw2-sunrise", "game": "Guild Wars 2", "answer": "Lange vorige Antwort"}
         reply = format_follow_up(entry)
