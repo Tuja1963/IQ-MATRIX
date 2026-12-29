@@ -47,6 +47,7 @@ async def main():
                 payload = await get_json(session, f"{API}/items", {**params, "lang": language})
                 for item in payload if isinstance(payload, list) else []:
                     localized.setdefault(int(item["id"]), {})[f"name_{language}"] = item.get("name", "")
+                await asyncio.sleep(PAUSE_SECONDS)
             for item_id, names in localized.items():
                 record = records.setdefault(item_id, {"id": item_id})
                 record.update(names)
