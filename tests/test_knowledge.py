@@ -46,6 +46,27 @@ class KnowledgeTests(unittest.TestCase):
         counts = {game: sum(item["game"] == game for item in entries) for game in {e["game"] for e in entries}}
         self.assertTrue(all(count >= 2 for count in counts.values()), counts)
 
+    def test_greeting_and_generic_words_do_not_create_match(self):
+        entries = load_entries()
+        self.assertIsNone(search_knowledge("Hallo Bot, wie finde ich etwas?", entries, "Guild Wars 2"))
+
+    def test_weapon_question_matches_weapon_entry(self):
+        entries = load_entries()
+        match = search_knowledge("Hallo Bot, wie finde ich eine Waffe?", entries, "Guild Wars 2")
+        self.assertIsNotNone(match)
+        self.assertEqual(match.entry["id"], "gw2-weapon-search")
+
+    def test_zombies_question_needs_game_context(self):
+        entries = load_entries()
+        self.assertIsNone(search_knowledge("Wie finde ich Zombies?", entries))
+
+    def test_follow_up_is_recognized(self):
+        from knowledge import find_entry, is_follow_up
+        entries = load_entries()
+        self.assertTrue(is_follow_up("Und wie geht das?"))
+        self.assertFalse(is_follow_up("Wo finde ich Zombies?"))
+        self.assertEqual(find_entry("gw2-sunrise", entries)["id"], "gw2-sunrise")
+
 
 class SteamNewsTests(unittest.TestCase):
     def test_blurb_removes_html_and_truncates(self):
