@@ -85,5 +85,35 @@ class BotRoutingTests(unittest.IsolatedAsyncioTestCase):
         await bot.close()
 
 
+    async def test_news_request_uses_detected_game_and_saves_news_context(self):
+        context = FakeContext()
+        bot = self.make_bot(context)
+        message = make_message("Gibt es Neuigkeiten zu GTA Online?")
+        with patch("bot.fetch_latest_news", new_callable=AsyncMock) as fetch_news:
+            fetch_news.return_value = [{
+                "title": "Neues Update",
+                "url": "https://example.org/news",
+                "date": "29.12.2026",
+                "summary": "Kurzmeldung",
+            }]
+            await bot.on_message(message)
+        fetch_news.assert_awaited_once_with("GTA Online")
+        message.reply.assert_awaited_once()
+        self.assertIn("Neues Update", message.reply.await_args.args[0])
+        self.assertIn("https://example.org/news", message.reply.await_args.args[0])
+        self.assertEqual(context.saved[0][2:], ("GTA Online", "steam-news"))
+        await bot.close()
+
+    async def test_news_request_without_game_asks_for_game(self):
+        bot = self.make_bot()
+        message = make_message("Was gibt es an Neuigkeiten?")
+        with patch("bot.fetch_latest_news", new_callable=AsyncMock) as fetch_news:
+            await bot.on_message(message)
+        fetch_news.assert_not_awaited()
+        message.reply.assert_awaited_once()
+        self.assertIn("Zu welchem Spiel", message.reply.await_args.args[0])
+        await bot.close()
+
+
 if __name__ == "__main__":
     unittest.main()
