@@ -33,12 +33,18 @@ class KnowledgeTests(unittest.TestCase):
         self.assertIsNone(search_knowledge("Terrorbyte", ENTRIES, "Guild Wars 2"))
 
     def test_zombies_without_game_is_ambiguous(self):
-        self.assertIsNone(detect_game("Wo finde ich Zombies?", ENTRIES))
+        entries = load_entries()
+        self.assertIsNone(detect_game("Wo finde ich Zombies?", entries))
 
     def test_catalogue_is_valid_and_covers_six_games(self):
         entries = load_entries()
         self.assertEqual(len({entry["game"] for entry in entries}), 6)
         self.assertTrue(all(entry.get("source", "").startswith("https://") for entry in entries))
+
+    def test_expanded_catalogue_has_at_least_two_entries_per_game(self):
+        entries = load_entries()
+        counts = {game: sum(item["game"] == game for item in entries) for game in {e["game"] for e in entries}}
+        self.assertTrue(all(count >= 2 for count in counts.values()), counts)
 
 
 class SteamNewsTests(unittest.TestCase):
