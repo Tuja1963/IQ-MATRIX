@@ -22,6 +22,17 @@ class IQMatrixBot(commands.Bot):
         self.entries = load_entries()
         self.context = ContextStore(database_path)
 
+    async def safe_reply(self, message: discord.Message, content: str, **kwargs) -> bool:
+        """Send a reply without letting missing permissions break message handling."""
+        try:
+            await self.safe_reply(message, content, **kwargs)
+            return True
+        except discord.Forbidden:
+            log.error("Keine Berechtigung zum Antworten in Kanal %s.", message.channel.id)
+        except discord.HTTPException:
+            log.exception("Discord konnte die Antwort in Kanal %s nicht senden.", message.channel.id)
+        return False
+
     async def on_connect(self):
         log.info("IQ MATRIX ist mit Discord verbunden.")
 
@@ -44,7 +55,11 @@ class IQMatrixBot(commands.Bot):
         if not content:
             return
 
-        previous = self.context.get(message.channel.id, message.author.id)
+        try:
+            previous = self.context.get(message.channel.id, message.author.id)
+        except Exception:
+            log.exception("Kontext konnte nicht aus der Datenbank gelesen werden.")
+            previous = None
         game = detect_game(content, self.entries)
         if game is None and previous:
             game = previous["game"]
@@ -75,10 +90,13 @@ class IQMatrixBot(commands.Bot):
                 return
             lines = [f"**Neuigkeiten – {game}**"]
             for item in items:
-                lines.append(f"• **{item['title']}** ({item['date']})\\n{item['url']}")
-            self.context.save(message.channel.id, message.author.id, game, "steam-news")
+                lines.append(f"• **{item['title']}** ({item['date']})\n{item['url']}")
+            try:
+                self.context.save(message.channel.id, message.author.id, game, "steam-news")
+            except Exception:
+                log.exception("News-Kontext konnte nicht gespeichert werden.")
             await message.reply(
-                "\\n".join(lines),
+                "\n".join(lines),
                 mention_author=False,
                 allowed_mentions=discord.AllowedMentions.none(),
             )
@@ -96,8 +114,8 @@ class IQMatrixBot(commands.Bot):
             previous_entry = find_entry(previous.get("entry_id"), self.entries)
             if previous_entry:
                 await message.reply(
-                    f"Wir waren gerade bei **{game}** – Thema: {previous_entry['id'].replace('-', ' ')}.\\n"
-                    f"{previous_entry['answer']}\\n\\n"
+                    f"Wir waren gerade bei **{game}** – Thema: {previous_entry['id'].replace('-', ' ')}.\n"
+                    f"{previous_entry['answer']}\n\n"
                     "Für den nächsten Schritt brauche ich noch etwas genauer, was du wissen möchtest. "
                     "Frag zum Beispiel nach den Zutaten, dem Fundort oder den Voraussetzungen.",
                     mention_author=False,
@@ -123,10 +141,13 @@ class IQMatrixBot(commands.Bot):
             return
 
         entry = match.entry
-        self.context.save(message.channel.id, message.author.id, entry["game"], entry["id"])
+        try:
+            self.context.save(message.channel.id, message.author.id, entry["game"], entry["id"])
+        except Exception:
+            log.exception("Wissenskontext konnte nicht gespeichert werden.")
         source_label = entry.get("source_type", "Quelle")
         await message.reply(
-            f"**{entry['game']}**\\n{entry['answer']}\\n\\n"
+            f"**{entry['game']}**\n{entry['answer']}\n\n"
             f"Quelle ({source_label}): {entry['source']}",
             mention_author=False,
             allowed_mentions=discord.AllowedMentions.none(),
