@@ -67,6 +67,22 @@ class KnowledgeTests(unittest.TestCase):
         self.assertFalse(is_follow_up("Wo finde ich Zombies?"))
         self.assertEqual(find_entry("gw2-sunrise", entries)["id"], "gw2-sunrise")
 
+    def test_realistic_questions_for_all_supported_games(self):
+        entries = load_entries()
+        examples = [
+            ("Hallo Bot, wie finde ich eine Waffe?", "Guild Wars 2", "gw2-weapon-search"),
+            ("Wie finde ich Zombies?", "Call of Duty: Black Ops Cold War", "cold-war-zombies"),
+            ("Wo finde ich bestimmte Baupläne?", "Call of Duty: Modern Warfare III", "mw3-zombies"),
+            ("Welche Klasse eignet sich als Sanitäter?", "Battlefield 6", "bf6-support-class"),
+            ("Wie funktioniert die Tierzucht?", "Farming Simulator 25", "fs25-animal-husbandry"),
+            ("Wo finde ich den Terrorbyte?", "GTA Online", "gta-online-terrorbyte"),
+        ]
+        for question, game, expected_id in examples:
+            with self.subTest(question=question, game=game):
+                match = search_knowledge(question, entries, game)
+                self.assertIsNotNone(match)
+                self.assertEqual(match.entry["id"], expected_id)
+
 
 class SteamNewsTests(unittest.TestCase):
     def test_blurb_removes_html_and_truncates(self):
