@@ -1,6 +1,11 @@
 name: Refresh GW2 Item Index
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/refresh-gw2-items.yml"
+      - "scripts/refresh_gw2_items.py"
   workflow_dispatch:
   schedule:
     - cron: "23 4 * * 1"
@@ -19,7 +24,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install dependencies
-        run: pip install aiohttp>=3.9,<4.0
+        run: pip install -r requirements.txt
       - name: Refresh German and English item names
         run: python scripts/refresh_gw2_items.py
       - name: Commit updated index
