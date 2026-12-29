@@ -94,7 +94,7 @@ class KnowledgeTests(unittest.TestCase):
         entry = next(item for item in load_entries() if item["id"] == "mw3-schematic-exfil")
         self.assertEqual(
             entry["source"],
-            "https://www.callofduty.com/guides/zombies/call-of-duty-guides-modern-warfare-zombies-acquisitions",
+            "https://www.callofduty.com/guides/training/call-of-duty-modern-warfare-iii-play-guides-training-zombies",
         )
 
 
