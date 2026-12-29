@@ -10,7 +10,7 @@ import aiohttp
 
 
 STEAM_APP_IDS = {
-    "GTA Online": 271590,
+    "GTA Online": 3240220,
     "Call of Duty: Black Ops Cold War": 1985810,
     "Call of Duty: Modern Warfare III": 3595270,
     "Battlefield 6": 2807960,
