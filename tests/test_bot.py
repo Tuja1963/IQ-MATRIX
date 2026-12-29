@@ -84,7 +84,6 @@ class BotRoutingTests(unittest.IsolatedAsyncioTestCase):
         self.assertIn("Welches Spiel meinst du?", message.reply.await_args.args[0])
         await bot.close()
 
-
     async def test_news_request_uses_detected_game_and_saves_news_context(self):
         context = FakeContext()
         bot = self.make_bot(context)
@@ -114,7 +113,6 @@ class BotRoutingTests(unittest.IsolatedAsyncioTestCase):
         self.assertIn("Zu welchem Spiel", message.reply.await_args.args[0])
         await bot.close()
 
-
     async def test_news_request_handles_api_failure_without_crashing(self):
         bot = self.make_bot()
         message = make_message("Gibt es Neuigkeiten zu GTA Online?")
@@ -124,6 +122,22 @@ class BotRoutingTests(unittest.IsolatedAsyncioTestCase):
         message.reply.assert_awaited_once()
         self.assertIn("gerade nicht erreichbar", message.reply.await_args.args[0])
         self.assertFalse(bot.context.saved)
+        await bot.close()
+
+    async def test_repeated_ready_event_is_safe_after_reconnect(self):
+        bot = self.make_bot()
+        bot.user = SimpleNamespace(__str__=lambda self: "IQ MATRIX")
+        # on_ready can fire again after reconnect; it must not create/reset
+        # state or schedule duplicate background work.
+        await bot.on_ready()
+        await bot.on_ready()
+        self.assertIsNotNone(bot.context)
+        await bot.close()
+
+    async def test_resumed_event_is_safe(self):
+        bot = self.make_bot()
+        await bot.on_resumed()
+        self.assertIsNotNone(bot.context)
         await bot.close()
 
 
