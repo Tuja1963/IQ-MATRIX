@@ -35,3 +35,18 @@ Die kuratierten Einträge liegen in `knowledge/games.json`. Jeder Eintrag enthä
 
 ## Datenquellen
 Öffentliche offizielle APIs und News-Feeds werden nur für die jeweils vorgesehenen Zwecke genutzt. Der Bot kopiert keine vollständigen Artikel. Für Spielhilfen werden kurze eigene Zusammenfassungen mit Link zur Originalquelle gepflegt.
+
+## FadeHost-Deployment
+
+- Repository: `Tuja1963/IQ-MATRIX`, Branch: `main`
+- Laufzeit: Python
+- Startbefehl: `python bot.py`
+- Build-Befehl: leer lassen; FadeHost installiert `requirements.txt` automatisch.
+- Umgebungsvariablen:
+  - `DISCORD_TOKEN`: Discord-Bot-Token
+  - `KNOWLEDGE_CHANNEL_ID`: ID von `📚・nexus-knowledge`
+  - `DATABASE_PATH`: `/data/iq_matrix.sqlite3`
+
+Wichtig: Die SQLite-Datenbank muss bei FadeHost unter `/data` liegen. Das Verzeichnis bleibt bei Deploys und Neustarts erhalten; Dateien im App-Verzeichnis können bei einem neuen Deploy ersetzt werden. Der Bot benötigt keinen Web-Port und kann `PORT` ignorieren.
+
+Im Discord Developer Portal muss **Message Content Intent** aktiviert sein. Der Bot braucht im Wissenskanal mindestens die Rechte zum Anzeigen des Kanals, Lesen des Nachrichtenverlaufs und Senden von Nachrichten.
