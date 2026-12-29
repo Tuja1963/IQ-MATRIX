@@ -73,7 +73,7 @@ class KnowledgeTests(unittest.TestCase):
             ("Hallo Bot, wie finde ich eine Waffe?", "Guild Wars 2", "gw2-weapon-search"),
             ("Wie finde ich Zombies?", "Call of Duty: Black Ops Cold War", "cold-war-zombies"),
             ("Wo finde ich bestimmte Baupläne?", "Call of Duty: Modern Warfare III", "mw3-zombies"),
-            ("Welche Klasse eignet sich als Sanitäter?", "Battlefield 6", "bf6-support-class"),
+            ("Welche Klasse eignet sich als Sanitäter?", "Battlefield 6", "battlefield6-medic"),
             ("Wie funktioniert die Tierzucht?", "Farming Simulator 25", "fs25-animal-husbandry"),
             ("Wo finde ich den Terrorbyte?", "GTA Online", "gta-online-terrorbyte"),
         ]
