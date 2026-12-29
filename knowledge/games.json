@@ -2,17 +2,8 @@
   {
     "id": "gw2-sunrise",
     "game": "Guild Wars 2",
-    "aliases": [
-      "gw2",
-      "guild wars 2",
-      "guildwars2"
-    ],
-    "keywords": [
-      "sonnenaufgang",
-      "sunrise",
-      "legendäres großschwert",
-      "legendary greatsword"
-    ],
+    "aliases": ["gw2", "guild wars 2", "guildwars2"],
+    "keywords": ["sonnenaufgang", "sunrise", "legendäres großschwert", "legendary greatsword"],
     "answer": "Sonnenaufgang ist ein legendäres Großschwert. Für den genauen Herstellungsweg müssen die benötigten Sammlungen, Materialien und Rezepte geprüft werden; ich möchte dir hier keine ungesicherten Schritte nennen.",
     "source": "https://wiki.guildwars2.com/wiki/Sunrise",
     "source_type": "Community-Wiki"
@@ -20,17 +11,8 @@
   {
     "id": "gw2-api",
     "game": "Guild Wars 2",
-    "aliases": [
-      "gw2",
-      "guild wars 2",
-      "guildwars2"
-    ],
-    "keywords": [
-      "waffe finden",
-      "gegenstand suchen",
-      "item suchen",
-      "waffenwerte"
-    ],
+    "aliases": ["gw2", "guild wars 2", "guildwars2"],
+    "keywords": ["waffe finden", "gegenstand suchen", "item suchen", "waffenwerte"],
     "answer": "IQ MATRIX durchsucht derzeit seine gepflegten GW2-Wissenseinträge; eine Live-Abfrage der GW2-API ist noch nicht eingebaut. Nenne mir den Gegenstand möglichst genau, dann kann ich prüfen, ob bereits ein passender Eintrag vorhanden ist.",
     "source": "https://wiki.guildwars2.com/wiki/API:Main",
     "source_type": "Community-Wiki (API-Dokumentation)"
@@ -38,36 +20,17 @@
   {
     "id": "cold-war-zombies",
     "game": "Call of Duty: Black Ops Cold War",
-    "aliases": [
-      "cold war",
-      "black ops cold war",
-      "bo cold war",
-      "cod cold war"
-    ],
-    "keywords": [
-      "zombies",
-      "zombiemodus"
-    ],
-    "answer": "In Cold War gibt es mehrere Zombies-Karten und unterschiedliche Wege zu Spezialwaffen. Welche Karte spielst du gerade – Die Maschine, Firebase Z, Mauer der Toten oder Forsaken?",
-    "source": "https://www.callofduty.com/au/en/blog/2021/07/black-ops-cold-war-zombies-mauer-der-toten-tips",
-    "source_type": "Offizieller Activision-Leitfaden"
+    "aliases": ["cold war", "black ops cold war", "bo cold war", "cod cold war"],
+    "keywords": ["zombies", "zombiemodus"],
+    "answer": "In Cold War gibt es mehrere Zombies-Erlebnisse. Welche Karte beziehungsweise welchen Modus spielst du gerade – Die Maschine, Firebase Z, Mauer der Toten oder Outbreak?",
+    "source": "https://www.callofduty.com/uk/en/blog/2021/07/call-of-duty-black-ops-cold-war-zombies-story-so-far",
+    "source_type": "Offizieller Call-of-Duty-Überblick"
   },
   {
     "id": "mw3-zombies",
     "game": "Call of Duty: Modern Warfare III",
-    "aliases": [
-      "mw3",
-      "modern warfare 3",
-      "modern warfare iii",
-      "cod mw3"
-    ],
-    "keywords": [
-      "zombies",
-      "zombiemodus",
-      "bauplan",
-      "baupläne",
-      "schematic"
-    ],
+    "aliases": ["mw3", "modern warfare 3", "modern warfare iii", "cod mw3"],
+    "keywords": ["zombies", "zombiemodus", "bauplan", "baupläne", "schematic"],
     "answer": "In MW3 Zombies hängt der Fundort eines Bauplans vom jeweiligen Gegenstand ab. Nenne mir den Bauplan, dann kann ich den passenden bekannten Fundweg zuordnen.",
     "source": "https://www.callofduty.com/guides/zombies/call-of-duty-guides-modern-warfare-zombies-acquisitions",
     "source_type": "Offizieller Activision-Leitfaden"
@@ -75,18 +38,8 @@
   {
     "id": "battlefield6-medic",
     "game": "Battlefield 6",
-    "aliases": [
-      "battlefield 6",
-      "bf6",
-      "battlefield six"
-    ],
-    "keywords": [
-      "sanitäter",
-      "medic",
-      "klasse",
-      "heilen",
-      "wiederbeleben"
-    ],
+    "aliases": ["battlefield 6", "bf6", "battlefield six"],
+    "keywords": ["sanitäter", "medic", "klasse", "heilen", "wiederbeleben"],
     "answer": "Die Support-Klasse versorgt dein Team mit medizinischer Hilfe und Nachschub. Als Kampfsanitäter ziehst du angeschlagene Teammitglieder schneller aus der Gefahrenzone und belebst sie schneller wieder. Beim Ziehen während der Wiederbelebung dauert der Vorgang allerdings länger.",
     "source": "https://www.ea.com/de/games/battlefield/battlefield-6/news/support-class",
     "source_type": "Offizieller EA-Leitfaden zur Support-Klasse"
@@ -94,20 +47,8 @@
   {
     "id": "fs25-animal-husbandry",
     "game": "Farming Simulator 25",
-    "aliases": [
-      "fs25",
-      "ls25",
-      "farming simulator 25",
-      "landwirtschafts simulator 25"
-    ],
-    "keywords": [
-      "tierzucht",
-      "tiere",
-      "kühe",
-      "schafe",
-      "hühner",
-      "fütterung"
-    ],
+    "aliases": ["fs25", "ls25", "farming simulator 25", "landwirtschafts simulator 25"],
+    "keywords": ["tierzucht", "tiere", "kühe", "schafe", "hühner", "fütterung"],
     "answer": "Die Tierhaltung in FS25 unterscheidet sich je nach Tierart: Futter, Wasser beziehungsweise Einstreu und Platzangebot bestimmen die Versorgung. Welche Tiere möchtest du halten?",
     "source": "https://manuals.giants-software.com/Farming_Simulator_25/Basegame/lang/en/FS25-manual_EN.pdf#page=14",
     "source_type": "Offizielles GIANTS-Handbuch"
@@ -115,18 +56,8 @@
   {
     "id": "gta-online-terrorbyte",
     "game": "GTA Online",
-    "aliases": [
-      "gta online",
-      "gtao",
-      "gta 5 online",
-      "gta v online"
-    ],
-    "keywords": [
-      "terrorbyte",
-      "terror byte",
-      "fahrzeug finden",
-      "fahrzeug kaufen"
-    ],
+    "aliases": ["gta online", "gtao", "gta 5 online", "gta v online"],
+    "keywords": ["terrorbyte", "terror byte", "fahrzeug finden", "fahrzeug kaufen"],
     "answer": "Den Terrorbyte kannst du über Warstock Cache & Carry kaufen. Für die Nutzung und die Spezialwerkstätten gelten zusätzliche Voraussetzungen; prüfe vor dem Kauf die aktuellen Angaben im Spiel.",
     "source": "https://www.rockstargames.com/gta-online/guides/333k",
     "source_type": "Offizielle Rockstar-Spielseite"
@@ -134,20 +65,8 @@
   {
     "id": "gw2-sunrise-recipe",
     "game": "Guild Wars 2",
-    "aliases": [
-      "gw2",
-      "guild wars 2",
-      "guildwars2"
-    ],
-    "keywords": [
-      "sonnenaufgang herstellen",
-      "sonnenaufgang bauen",
-      "sonnenaufgang rezept",
-      "dawn",
-      "gift of sunrise",
-      "gift of mastery",
-      "gift of fortune"
-    ],
+    "aliases": ["gw2", "guild wars 2", "guildwars2"],
+    "keywords": ["sonnenaufgang herstellen", "sonnenaufgang bauen", "sonnenaufgang rezept", "dawn", "gift of sunrise", "gift of mastery", "gift of fortune"],
     "answer": "Für Sonnenaufgang brauchst du in der Mystischen Schmiede vier Bestandteile: Dawn, Gift of Sunrise, Gift of Fortune und Gift of Mastery. Die einzelnen Geschenke bestehen wiederum aus mehreren Materialien und Rezepten. Die Wiki-Seite zeigt die komplette Zutatenkette.",
     "source": "https://wiki.guildwars2.com/wiki/Legendary_Weapon:_Sunrise",
     "source_type": "Community-Wiki"
@@ -155,24 +74,8 @@
   {
     "id": "gw2-weapon-search",
     "game": "Guild Wars 2",
-    "aliases": [
-      "gw2",
-      "guild wars 2",
-      "guildwars2"
-    ],
-    "keywords": [
-      "waffe",
-      "großschwert",
-      "schwert",
-      "bogen",
-      "dolch",
-      "axt",
-      "stab",
-      "pistole",
-      "gewehr",
-      "waffe finden",
-      "waffe suchen"
-    ],
+    "aliases": ["gw2", "guild wars 2", "guildwars2"],
+    "keywords": ["waffe", "großschwert", "schwert", "bogen", "dolch", "axt", "stab", "pistole", "gewehr", "waffe finden", "waffe suchen"],
     "answer": "Welche Waffe suchst du genau – und für welche Klasse? In GW2 hängt die Waffenwahl davon ab, welche Waffen deine Klasse verwenden kann. Mit Klassenname und Waffenart kann ich gezielter helfen.",
     "source": "https://wiki.guildwars2.com/wiki/Weapon",
     "source_type": "Community-Wiki"
@@ -180,20 +83,8 @@
   {
     "id": "cold-war-raygun",
     "game": "Call of Duty: Black Ops Cold War",
-    "aliases": [
-      "cold war",
-      "black ops cold war",
-      "bo cold war",
-      "cod cold war"
-    ],
-    "keywords": [
-      "ray gun",
-      "raygun",
-      "wunderwaffe",
-      "ray gun bekommen",
-      "raygun bekommen",
-      "die maschine"
-    ],
+    "aliases": ["cold war", "black ops cold war", "bo cold war", "cod cold war"],
+    "keywords": ["ray gun", "raygun", "wunderwaffe", "ray gun bekommen", "raygun bekommen", "die maschine"],
     "answer": "In Cold War Zombies kannst du die Ray Gun mit etwas Glück aus der Mystery Box ziehen. Die Box gibt zufällige Waffen aus; die Ray Gun ist ein seltener möglicher Fund.",
     "source": "https://www.callofduty.com/blog/2020/11/Black-Ops-Cold-War-Boot-Camp-30-Tips",
     "source_type": "Offizieller Call-of-Duty-Leitfaden"
@@ -201,19 +92,8 @@
   {
     "id": "cold-war-mauer",
     "game": "Call of Duty: Black Ops Cold War",
-    "aliases": [
-      "cold war",
-      "black ops cold war",
-      "bo cold war",
-      "cod cold war"
-    ],
-    "keywords": [
-      "mauer der toten",
-      "mauer",
-      "zombies karte",
-      "zombiekarte",
-      "crbr s"
-    ],
+    "aliases": ["cold war", "black ops cold war", "bo cold war", "cod cold war"],
+    "keywords": ["mauer der toten", "mauer", "zombies karte", "zombiekarte", "crbr s"],
     "answer": "Mauer der Toten ist eine Zombies-Karte in Cold War. Activision hat dazu einen eigenen Tipps-Leitfaden veröffentlicht. Wenn du eine bestimmte Waffe, ein Easter Egg oder einen Quest-Schritt suchst, sag mir welchen.",
     "source": "https://www.callofduty.com/blog/2021/07/black-ops-cold-war-zombies-mauer-der-toten-tips",
     "source_type": "Offizieller Call-of-Duty-Leitfaden"
@@ -221,20 +101,8 @@
   {
     "id": "mw3-schematic-exfil",
     "game": "Call of Duty: Modern Warfare III",
-    "aliases": [
-      "mw3",
-      "modern warfare 3",
-      "modern warfare iii",
-      "cod mw3"
-    ],
-    "keywords": [
-      "bauplan extrahieren",
-      "bauplan exfil",
-      "bauplan sichern",
-      "schematic exfil",
-      "bauplan verloren",
-      "schematic"
-    ],
+    "aliases": ["mw3", "modern warfare 3", "modern warfare iii", "cod mw3"],
+    "keywords": ["bauplan extrahieren", "bauplan exfil", "bauplan sichern", "schematic exfil", "bauplan verloren", "schematic"],
     "answer": "Wichtig bei MW3 Zombies: Einen gefundenen Bauplan musst du erfolgreich extrahieren. Wenn du während des Einsatzes stirbst, verlierst du ihn und musst ihn erneut finden. Danach kannst du den zugehörigen Gegenstand außerhalb des Einsatzes herstellen.",
     "source": "https://www.callofduty.com/guides/zombies/call-of-duty-guides-modern-warfare-zombies-acquisitions",
     "source_type": "Offizieller Activision-Leitfaden"
@@ -242,19 +110,8 @@
   {
     "id": "mw3-acquisitions",
     "game": "Call of Duty: Modern Warfare III",
-    "aliases": [
-      "mw3",
-      "modern warfare 3",
-      "modern warfare iii",
-      "cod mw3"
-    ],
-    "keywords": [
-      "acquisitions",
-      "verbrauchsgegenstand",
-      "perk cola",
-      "ammo mod",
-      "aetherium kristall"
-    ],
+    "aliases": ["mw3", "modern warfare 3", "modern warfare iii", "cod mw3"],
+    "keywords": ["acquisitions", "verbrauchsgegenstand", "perk cola", "ammo mod", "aetherium kristall"],
     "answer": "MW3 Zombies unterscheidet zwischen Acquisitions (einmalig nutzbaren Gegenständen) und Schematics. Schematics erlauben dir, bestimmte Acquisitions außerhalb eines Einsatzes herzustellen. Für die Herstellung musst du den jeweiligen Bauplan erfolgreich extrahieren.",
     "source": "https://www.callofduty.com/guides/zombies/call-of-duty-guides-modern-warfare-zombies-acquisitions",
     "source_type": "Offizieller Activision-Leitfaden"
@@ -262,20 +119,8 @@
   {
     "id": "bf6-support-class",
     "game": "Battlefield 6",
-    "aliases": [
-      "battlefield 6",
-      "bf6",
-      "battlefield six"
-    ],
-    "keywords": [
-      "sanitäter",
-      "support",
-      "medic",
-      "wiederbeleben",
-      "wiederbelebung",
-      "heilen",
-      "munition versorgen"
-    ],
+    "aliases": ["battlefield 6", "bf6", "battlefield six"],
+    "keywords": ["sanitäter", "support", "medic", "wiederbeleben", "wiederbelebung", "heilen", "munition versorgen"],
     "answer": "Die Support-Klasse versorgt deinen Trupp mit medizinischer Hilfe und Nachschub. Du kannst Teammitglieder wiederbeleben; der Combat-Medic-Pfad verbessert das schnellere Heranziehen und Wiederbeleben gefallener Verbündeter.",
     "source": "https://help.ea.com/en/articles/battlefield/battlefield-6/class-guide/",
     "source_type": "Offizieller EA-Klassenleitfaden"
@@ -283,20 +128,8 @@
   {
     "id": "bf6-classes",
     "game": "Battlefield 6",
-    "aliases": [
-      "battlefield 6",
-      "bf6",
-      "battlefield six"
-    ],
-    "keywords": [
-      "klassen",
-      "klasse wählen",
-      "assault",
-      "engineer",
-      "recon",
-      "support",
-      "welche klasse"
-    ],
+    "aliases": ["battlefield 6", "bf6", "battlefield six"],
+    "keywords": ["klassen", "klasse wählen", "assault", "engineer", "recon", "support", "welche klasse"],
     "answer": "Battlefield 6 hat vier Klassen mit unterschiedlichen Aufgaben. Wenn du gern wiederbelebst und versorgst, nimm Support; für andere Spielweisen kann ich dir die passende Klasse nennen. Was spielst du am liebsten?",
     "source": "https://help.ea.com/en/articles/battlefield/battlefield-6/class-guide/",
     "source_type": "Offizieller EA-Klassenleitfaden"
@@ -304,19 +137,8 @@
   {
     "id": "fs25-chickens",
     "game": "Farming Simulator 25",
-    "aliases": [
-      "fs25",
-      "ls25",
-      "farming simulator 25",
-      "landwirtschafts simulator 25"
-    ],
-    "keywords": [
-      "hühner",
-      "hühner füttern",
-      "hühnerfutter",
-      "eier",
-      "hühnerstall"
-    ],
+    "aliases": ["fs25", "ls25", "farming simulator 25", "landwirtschafts simulator 25"],
+    "keywords": ["hühner", "hühner füttern", "hühnerfutter", "eier", "hühnerstall"],
     "answer": "Hühner fressen in FS25 Weizen, Gerste oder Sorghum. Sie produzieren Eier, die du an der Hühnerweide beziehungsweise am Stall auf Paletten abholen und verkaufen oder weiterverarbeiten kannst.",
     "source": "https://manuals.giants-software.com/Farming_Simulator_25/Basegame/lang/en/FS25-manual_EN.pdf#page=14",
     "source_type": "Offizielles GIANTS-Handbuch"
@@ -324,21 +146,8 @@
   {
     "id": "fs25-cows",
     "game": "Farming Simulator 25",
-    "aliases": [
-      "fs25",
-      "ls25",
-      "farming simulator 25",
-      "landwirtschafts simulator 25"
-    ],
-    "keywords": [
-      "kühe",
-      "kühe füttern",
-      "kuhfutter",
-      "milch",
-      "t m r",
-      "tmr",
-      "silage"
-    ],
+    "aliases": ["fs25", "ls25", "farming simulator 25", "landwirtschafts simulator 25"],
+    "keywords": ["kühe", "kühe füttern", "kuhfutter", "milch", "t m r", "tmr", "silage"],
     "answer": "Kühe können mit Gras, Heu, Silage oder Totalmischration (TMR) gefüttert werden. Mit TMR steigerst du ihre Produktivität. Sie liefern Milch sowie Gülle und Mist.",
     "source": "https://manuals.giants-software.com/Farming_Simulator_25/Basegame/lang/en/FS25-manual_EN.pdf#page=14",
     "source_type": "Offizielles GIANTS-Handbuch"
@@ -346,19 +155,8 @@
   {
     "id": "gta-terrorbyte-requirements",
     "game": "GTA Online",
-    "aliases": [
-      "gta online",
-      "gtao",
-      "gta 5 online",
-      "gta v online"
-    ],
-    "keywords": [
-      "terrorbyte voraussetzung",
-      "terrorbyte kaufen",
-      "nachtclub",
-      "terrorbyte bekommen",
-      "terrorbyte freischalten"
-    ],
+    "aliases": ["gta online", "gtao", "gta 5 online", "gta v online"],
+    "keywords": ["terrorbyte voraussetzung", "terrorbyte kaufen", "nachtclub", "terrorbyte bekommen", "terrorbyte freischalten"],
     "answer": "Für den Terrorbyte brauchst du einen Nachtclub. Kaufen kannst du ihn anschließend bei Warstock Cache & Carry. Anfordern kannst du ihn über den Bereich Services im Interaktionsmenü.",
     "source": "https://www.rockstargames.com/de/gta-online/guides/385k",
     "source_type": "Offizieller Rockstar-Leitfaden"
