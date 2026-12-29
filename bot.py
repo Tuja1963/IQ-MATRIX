@@ -6,7 +6,7 @@ from discord.ext import commands
 
 from config import load_config
 from database import ContextStore
-from knowledge import detect_game, load_entries, search_knowledge
+from knowledge import detect_game, find_entry, is_follow_up, load_entries, search_knowledge
 from steam_news import fetch_latest_news
 
 logging.basicConfig(level=logging.INFO)
@@ -76,6 +76,19 @@ class IQMatrixBot(commands.Bot):
                 mention_author=False,
             )
             return
+
+        if previous and previous["game"] == game and is_follow_up(content):
+            previous_entry = find_entry(previous.get("entry_id"), self.entries)
+            if previous_entry:
+                await message.reply(
+                    f"Wir waren gerade bei **{game}** – Thema: {previous_entry['id'].replace('-', ' ')}.\n"
+                    f"{previous_entry['answer']}\n\n"
+                    "Für den nächsten Schritt brauche ich noch etwas genauer, was du wissen möchtest. "
+                    "Frag zum Beispiel nach den Zutaten, dem Fundort oder den Voraussetzungen.",
+                    mention_author=False,
+                    allowed_mentions=discord.AllowedMentions.none(),
+                )
+                return
 
         match = search_knowledge(content, self.entries, game)
         if match is None:
