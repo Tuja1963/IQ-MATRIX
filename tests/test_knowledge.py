@@ -60,6 +60,12 @@ class KnowledgeTests(unittest.TestCase):
         entries = load_entries()
         self.assertIsNone(search_knowledge("Wie finde ich Zombies?", entries))
 
+    def test_cold_war_ray_gun_question_uses_specific_entry(self):
+        entries = load_entries()
+        match = search_knowledge("Wie bekomme ich die Ray Gun?", entries, "Call of Duty: Black Ops Cold War")
+        self.assertIsNotNone(match)
+        self.assertEqual(match.entry["id"], "cold-war-raygun")
+
     def test_follow_up_is_recognized(self):
         from knowledge import find_entry, is_follow_up
         entries = load_entries()
