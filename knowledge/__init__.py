@@ -74,6 +74,16 @@ def is_follow_up(message: str) -> bool:
     return any(text == phrase or text.startswith(phrase + " ") for phrase in _FOLLOW_UP_PHRASES)
 
 
+def format_follow_up(entry: dict[str, Any]) -> str:
+    """Keep the topic in context without repeating the previous answer."""
+    topic = entry["id"].replace("-", " ")
+    return (
+        f"Wir waren gerade bei **{entry['game']}** – Thema: **{topic}**.\\n"
+        "Was möchtest du dazu als Nächstes wissen? Zum Beispiel die Zutaten, "
+        "den genauen Fundort oder die Voraussetzungen."
+    )
+
+
 def search_knowledge(message: str, entries: list[dict[str, Any]], game: str | None = None) -> KnowledgeMatch | None:
     text = normalize(message)
     words = {word for word in text.split() if word not in _STOP_WORDS and len(word) > 2}
