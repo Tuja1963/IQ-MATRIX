@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 from knowledge import detect_game, format_follow_up, load_entries, search_knowledge
-from steam_news import clean_blurb, parse_news
+from steam_news import STEAM_APP_IDS, clean_blurb, parse_news
 
 
 ENTRIES = [
@@ -105,6 +105,16 @@ class KnowledgeTests(unittest.TestCase):
 
 
 class SteamNewsTests(unittest.TestCase):
+    def test_all_supported_games_have_the_expected_steam_app_ids(self):
+        self.assertEqual(STEAM_APP_IDS, {
+            "GTA Online": 3240220,
+            "Call of Duty: Black Ops Cold War": 1985810,
+            "Call of Duty: Modern Warfare III": 3595270,
+            "Battlefield 6": 2807960,
+            "Farming Simulator 25": 2300320,
+            "Guild Wars 2": 1284210,
+        })
+
     def test_blurb_removes_html_and_truncates(self):
         self.assertEqual(clean_blurb("<b>Hallo</b> &amp; Welt"), "Hallo & Welt")
 
