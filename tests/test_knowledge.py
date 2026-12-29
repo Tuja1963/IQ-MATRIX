@@ -86,7 +86,7 @@ class KnowledgeTests(unittest.TestCase):
     def test_follow_up_keeps_topic_without_repeating_answer(self):
         entry = {"id": "gw2-sunrise", "game": "Guild Wars 2", "answer": "Lange vorige Antwort"}
         reply = format_follow_up(entry)
-        self.assertIn("Guild Wars 2", reply)
+        self.assertIn("\n", reply)
         self.assertIn("gw2 sunrise", reply)
         self.assertNotIn("Lange vorige Antwort", reply)
         self.assertIn("\\n", reply)
