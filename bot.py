@@ -39,6 +39,19 @@ class IQMatrixBot(commands.Bot):
 
         match = search_knowledge(content, self.entries, game)
         if match is None:
+            if previous:
+                previous_entry = next(
+                    (item for item in self.entries if item["id"] == previous["entry_id"]),
+                    None,
+                )
+                if previous_entry:
+                    await message.reply(
+                        f"Wir sind noch bei **{previous_entry['game']}** und deinem letzten Thema. "
+                        "Ich habe deine Nachfrage zugeordnet, aber für den nächsten Schritt brauche "
+                        "ich den konkreten Gegenstand, die Karte oder das Ziel.",
+                        mention_author=False,
+                    )
+                    return
             if game is None:
                 await message.reply(
                     "Welches Spiel meinst du? Ich unterstütze GTA Online, Cold War, MW3, "
