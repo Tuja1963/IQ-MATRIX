@@ -87,6 +87,12 @@ class KnowledgeTests(unittest.TestCase):
             ("Wie trainiere ich Pferde?", "Farming Simulator 25", "fs25-horses"),
             ("Welche Aufgaben hat der Engineer?", "Battlefield 6", "bf6-engineer"),
             ("Was macht Recon in BF6?", "Battlefield 6", "bf6-recon"),
+            ("Wie verbessere ich Perks in Cold War Zombies?", "Call of Duty: Black Ops Cold War", "cold-war-upgrades"),
+            ("Wie verdiene ich Essence durch Verträge in MW3 Zombies?", "Call of Duty: Modern Warfare III", "mw3-contracts"),
+            ("Wie funktionieren Meisterschaften in GW2?", "Guild Wars 2", "gw2-mastery"),
+            ("Wie funktionieren Produktionsketten in FS25?", "Farming Simulator 25", "fs25-production-chains"),
+            ("Wie funktioniert die Produktion im Bunker?", "GTA Online", "gta-bunker"),
+            ("Was macht die Assault-Klasse in BF6?", "Battlefield 6", "bf6-assault"),
         ]
         for question, game, expected_id in examples:
             with self.subTest(question=question, game=game):
