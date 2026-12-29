@@ -115,5 +115,17 @@ class BotRoutingTests(unittest.IsolatedAsyncioTestCase):
         await bot.close()
 
 
+    async def test_news_request_handles_api_failure_without_crashing(self):
+        bot = self.make_bot()
+        message = make_message("Gibt es Neuigkeiten zu GTA Online?")
+        with patch("bot.fetch_latest_news", new_callable=AsyncMock) as fetch_news:
+            fetch_news.side_effect = RuntimeError("temporary API failure")
+            await bot.on_message(message)
+        message.reply.assert_awaited_once()
+        self.assertIn("gerade nicht erreichbar", message.reply.await_args.args[0])
+        self.assertFalse(bot.context.saved)
+        await bot.close()
+
+
 if __name__ == "__main__":
     unittest.main()
