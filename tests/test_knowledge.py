@@ -161,6 +161,10 @@ class KnowledgeTests(unittest.TestCase):
         self.assertIn("Janthir Wilds", answer)
         self.assertIn("Weaponmaster Training", answer)
         self.assertIn("Ungezähmten", answer)
+        self.assertIn("Dolch (Seelenwandler)", answer)
+        self.assertIn("Axt (Haupt- oder Nebenhand)", answer)
+        self.assertIn("Streitkolben in Haupt- und Nebenhand", answer)
+        self.assertIn("Tiefland-Speerausbildung", answer)
         self.assertIn("Druiden", answer)
         self.assertIn("Seelenwandler", answer)
 
