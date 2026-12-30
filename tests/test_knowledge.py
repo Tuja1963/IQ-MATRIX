@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 from knowledge import detect_game, format_follow_up, load_entries, search_knowledge
-from knowledge.sources import get_sources_for_game, load_source_registry
+from knowledge.sources import detect_source_topic, format_source_directory, get_sources_for_game, load_source_registry
 from steam_news import STEAM_APP_IDS, clean_blurb, parse_news
 
 
@@ -38,6 +38,20 @@ class KnowledgeTests(unittest.TestCase):
         sources = get_sources_for_game("Guild Wars 2", topic="gegenstaende")
         self.assertEqual(sources[0]["id"], "gw2-api")
         self.assertIn("gw2-wiki-de", [source["id"] for source in sources])
+
+    def test_source_topic_detects_map_questions(self):
+        self.assertEqual(detect_source_topic("Welche Karten gibt es in GW2?"), "karten")
+
+    def test_source_topic_detects_weapon_questions(self):
+        self.assertEqual(detect_source_topic("Wo finde ich ein Gewehr?"), "waffen")
+
+    def test_source_topic_avoids_ambiguous_questions(self):
+        self.assertIsNone(detect_source_topic("Was soll ich machen?"))
+
+    def test_source_directory_uses_detected_topic(self):
+        response = format_source_directory("Guild Wars 2", topic="karten")
+        self.assertIn("Thema **karten**", response)
+        self.assertIn("gw2-wiki-de", response)
 
     def test_unknown_game_has_no_sources(self):
         self.assertEqual(get_sources_for_game("Nicht unterstütztes Spiel"), [])
