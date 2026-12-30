@@ -73,8 +73,13 @@ class IQMatrixBot(commands.Bot):
             log.exception("Kontext konnte nicht aus der Datenbank gelesen werden.")
             previous = None
         game = detect_game(content, self.entries)
-        if game is None and previous:
+        pending_question = previous.get("pending_question") if previous else None
+        if game is None and previous and previous.get("game"):
             game = previous["game"]
+        elif game and pending_question:
+            # The user answered our "which game?" question. Combine both
+            # messages so the original topic is not lost.
+            content = f"{pending_question} {content}"
 
         if any(term in content.casefold() for term in ("neuigkeiten", "neueste news", "news", "updates", "patchnotes")):
             if game is None:
@@ -115,7 +120,14 @@ class IQMatrixBot(commands.Bot):
             return
 
         if game is None:
-            await self.safe_reply(message, 
+            try:
+                self.context.save(
+                    message.channel.id, message.author.id, None, None,
+                    pending_question=content,
+                )
+            except Exception:
+                log.exception("Rückfrage-Kontext konnte nicht gespeichert werden.")
+            await self.safe_reply(message,
                 "Welches Spiel meinst du? Ich unterstütze GTA Online, Cold War, MW3, "
                 "Battlefield 6, Farming Simulator 25 und Guild Wars 2.",
                 mention_author=False,
@@ -125,11 +137,9 @@ class IQMatrixBot(commands.Bot):
         if previous and previous["game"] == game and is_follow_up(content):
             previous_entry = find_entry(previous.get("entry_id"), self.entries)
             if previous_entry:
-                await self.safe_reply(message, 
-                    f"Wir waren gerade bei **{game}** – Thema: {previous_entry['id'].replace('-', ' ')}.\n"
-                    f"{previous_entry['answer']}\n\n"
-                    "Für den nächsten Schritt brauche ich noch etwas genauer, was du wissen möchtest. "
-                    "Frag zum Beispiel nach den Zutaten, dem Fundort oder den Voraussetzungen.",
+                await self.safe_reply(
+                    message,
+                    format_follow_up(previous_entry),
                     mention_author=False,
                     allowed_mentions=discord.AllowedMentions.none(),
                 )
