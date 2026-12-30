@@ -148,7 +148,7 @@ class BotRoutingTests(unittest.IsolatedAsyncioTestCase):
         message.reply.assert_awaited_once()
         self.assertIn("Neues Update", message.reply.await_args.args[0])
         self.assertIn("https://example.org/news", message.reply.await_args.args[0])
-        self.assertEqual(context.saved[0][2:], ("GTA Online", "steam-news"))
+        self.assertEqual(context.saved[0][2:4], ("GTA Online", "steam-news"))
         await bot.close()
 
     async def test_news_request_without_game_asks_for_game(self):
