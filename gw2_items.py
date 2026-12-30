@@ -42,20 +42,20 @@ def extract_item_query(message: str) -> str:
     """Extract a likely item name from common German and English search phrasing."""
     value = str(message or "").strip().strip("?!.,")
     patterns = (
-        r"^(?:wie\\s+)?finde\\s+ich\\s+(.+)$",
-        r"^(?:wo\\s+)?finde\\s+(.+)$",
-        r"^(?:wie\\s+)?suche\\s+ich\\s+(?:nach\\s+)?(.+)$",
-        r"^suche\\s+(?:nach\\s+)?(.+)$",
-        r"^(?:how\\s+do\\s+i\\s+)?find\\s+(.+)$",
-        r"^(?:how\\s+do\\s+i\\s+)?search\\s+for\\s+(.+)$",
-        r"^look\\s+for\\s+(.+)$",
+        r"^(?:wie\s+)?finde\s+ich\s+(.+)$",
+        r"^(?:wo\s+)?finde\s+(.+)$",
+        r"^(?:wie\s+)?suche\s+ich\s+(?:nach\s+)?(.+)$",
+        r"^suche\s+(?:nach\s+)?(.+)$",
+        r"^(?:how\s+do\s+i\s+)?find\s+(.+)$",
+        r"^(?:how\s+do\s+i\s+)?search\s+for\s+(.+)$",
+        r"^look\s+for\s+(.+)$",
     )
     for pattern in patterns:
         match = re.match(pattern, value, flags=re.IGNORECASE)
         if match:
             value = match.group(1).strip(" ?!.")
             break
-    value = re.sub(r"\\s+(?:in\\s+)?(?:gw2|guild\\s+wars\\s*2)$", "", value, flags=re.IGNORECASE).strip()
+    value = re.sub(r"\s+(?:in\s+)?(?:gw2|guild\s+wars\s*2)$", "", value, flags=re.IGNORECASE).strip()
     return value
 
 
