@@ -4,7 +4,8 @@ from pathlib import Path
 
 from knowledge import detect_game, format_follow_up, load_entries, search_knowledge
 from knowledge.sources import detect_source_topic, format_source_directory, get_sources_for_game, load_source_registry
-from steam_news import STEAM_APP_IDS, clean_blurb, parse_news\nfrom source_research import build_article_url, clean_wiki_text, format_live_results, parse_search_payload
+from steam_news import STEAM_APP_IDS, clean_blurb, parse_news
+from source_research import build_article_url, clean_wiki_text, format_live_results, parse_search_payload
 
 
 ENTRIES = [
@@ -235,7 +236,8 @@ class KnowledgeTests(unittest.TestCase):
     def test_follow_up_keeps_topic_without_repeating_answer(self):
         entry = {"id": "gw2-sunrise", "game": "Guild Wars 2", "answer": "Lange vorige Antwort"}
         reply = format_follow_up(entry)
-        self.assertIn("\n", reply)
+        self.assertIn("
+", reply)
         self.assertIn("gw2 sunrise", reply)
         self.assertNotIn("Lange vorige Antwort", reply)
 
