@@ -56,7 +56,7 @@ class BotRoutingTests(unittest.IsolatedAsyncioTestCase):
         self.assertIn("Guild Wars 2", reply)
         self.assertIn("Quelle", reply)
         self.assertEqual(context.saved[0][2], "Guild Wars 2")
-        self.assertEqual(context.saved[0][3], "gw2-sunrise")
+        self.assertEqual(context.saved[0][3], "gw2-sunrise-recipe")
         await bot.close()
 
     async def test_follow_up_uses_previous_topic(self):
@@ -84,7 +84,7 @@ class BotRoutingTests(unittest.IsolatedAsyncioTestCase):
         item_search.assert_not_called()
         fetch_details.assert_not_awaited()
         message.reply.assert_awaited_once()
-        self.assertIn("legendäres Großschwert", message.reply.await_args.args[0])
+        self.assertIn("vier Bestandteile", message.reply.await_args.args[0])
         await bot.close()
 
     async def test_bare_gw2_name_does_not_trigger_item_search(self):
