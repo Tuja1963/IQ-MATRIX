@@ -34,7 +34,7 @@ def clean_wiki_text(value: str) -> str:
     """Remove HTML markup from MediaWiki snippets and extracts."""
     value = re.sub(r"<[^>]+>", " ", value or "")
     value = html.unescape(value)
-    return re.sub(r"\\s+", " ", value).strip()
+    return re.sub(r"\s+", " ", value).strip()
 
 
 def build_article_url(base: str, title: str) -> str:
