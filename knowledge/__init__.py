@@ -110,12 +110,12 @@ def search_knowledge(message: str, entries: list[dict[str, Any]], game: str | No
                 continue
 
             if f" {normalized} " in f" {text} ":
-                score = 18 + 4 * len(keyword_words)
+                score = 30 + 4 * len(keyword_words) + 2 * len(normalized.split())
             elif keyword_words.issubset(words):
                 # Handles natural word order and inserted game/class names:
                 # "Waffe für den Waldläufer in GW2" still matches the
                 # specific "Waldläufer-Waffe" knowledge, not generic weapons.
-                score = 16 + 4 * len(keyword_words)
+                score = 22 + 4 * len(keyword_words) + 2 * len(normalized.split())
             else:
                 overlap = words & keyword_words
                 if not overlap:
