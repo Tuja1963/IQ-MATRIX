@@ -1,14 +1,16 @@
 """IQ MATRIX Discord bot."""
 import logging
 
-import aiohttp\nimport discord
+import aiohttp
+import discord
 from discord.ext import commands
 
 from config import load_config
 from database import ContextStore
 from gw2_items import fetch_item_details, format_item_results, load_item_index, search_items, extract_item_query
 from knowledge import detect_game, find_entry, format_follow_up, is_follow_up, load_entries, search_knowledge
-from knowledge.sources import detect_source_topic, format_source_directory\nfrom source_research import format_live_results, search_live_sources
+from knowledge.sources import detect_source_topic, format_source_directory
+from source_research import format_live_results, search_live_sources
 from steam_news import fetch_latest_news
 
 logging.basicConfig(level=logging.INFO)
@@ -108,13 +110,15 @@ class IQMatrixBot(commands.Bot):
                 return
             lines = [f"**Neuigkeiten – {game}**"]
             for item in items:
-                lines.append(f"• **{item['title']}** ({item['date']})\n{item['url']}")
+                lines.append(f"• **{item['title']}** ({item['date']})
+{item['url']}")
             try:
                 self.context.save(message.channel.id, message.author.id, game, "steam-news")
             except Exception:
                 log.exception("News-Kontext konnte nicht gespeichert werden.")
             await self.safe_reply(message, 
-                "\n".join(lines),
+                "
+".join(lines),
                 mention_author=False,
                 allowed_mentions=discord.AllowedMentions.none(),
             )
@@ -207,7 +211,9 @@ class IQMatrixBot(commands.Bot):
             else:
                 await self.safe_reply(message, 
                     f"Ich habe dazu noch keinen geprüften Eintrag für **{game}**. "
-                    "Nenn mir bitte den Gegenstand, die Karte oder das konkrete Problem etwas genauer.\n\n"
+                    "Nenn mir bitte den Gegenstand, die Karte oder das konkrete Problem etwas genauer.
+
+"
                     f"{format_source_directory(game, topic=detect_source_topic(content))}",
                     mention_author=False,
                 )
@@ -220,7 +226,10 @@ class IQMatrixBot(commands.Bot):
             log.exception("Wissenskontext konnte nicht gespeichert werden.")
         source_label = entry.get("source_type", "Quelle")
         await self.safe_reply(message, 
-            f"**{entry['game']}**\n{entry['answer']}\n\n"
+            f"**{entry['game']}**
+{entry['answer']}
+
+"
             f"Quelle ({source_label}): {entry['source']}",
             mention_author=False,
             allowed_mentions=discord.AllowedMentions.none(),
