@@ -63,6 +63,18 @@ def detect_game(message: str, entries: list[dict[str, Any]]) -> str | None:
     return winners[0] if len(winners) == 1 else None
 
 
+def is_bare_game_name(message: str, game: str, entries: list[dict[str, Any]]) -> bool:
+    """Return True when the message only names the selected game."""
+    text = normalize(message)
+    aliases = {normalize(game)}
+    aliases.update(
+        normalize(alias)
+        for entry in entries if entry["game"] == game
+        for alias in entry.get("aliases", [])
+    )
+    return text in aliases
+
+
 def find_entry(entry_id: str | None, entries: list[dict[str, Any]]) -> dict[str, Any] | None:
     if not entry_id:
         return None
