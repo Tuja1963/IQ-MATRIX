@@ -1,14 +1,14 @@
 """IQ MATRIX Discord bot."""
 import logging
 
-import discord
+import aiohttp\nimport discord
 from discord.ext import commands
 
 from config import load_config
 from database import ContextStore
 from gw2_items import fetch_item_details, format_item_results, load_item_index, search_items, extract_item_query
 from knowledge import detect_game, find_entry, format_follow_up, is_follow_up, load_entries, search_knowledge
-from knowledge.sources import detect_source_topic, format_source_directory
+from knowledge.sources import detect_source_topic, format_source_directory\nfrom source_research import format_live_results, search_live_sources
 from steam_news import fetch_latest_news
 
 logging.basicConfig(level=logging.INFO)
@@ -179,6 +179,24 @@ class IQMatrixBot(commands.Bot):
                         return
 
         if match is None:
+            try:
+                live_results = await search_live_sources(game, content)
+            except (aiohttp.ClientError, TimeoutError, ValueError):
+                log.exception("Live-Recherche für %s fehlgeschlagen.", game)
+                live_results = []
+            except Exception:
+                log.exception("Unerwarteter Fehler bei der Live-Recherche für %s.", game)
+                live_results = []
+
+            if live_results:
+                await self.safe_reply(
+                    message,
+                    format_live_results(game, live_results),
+                    mention_author=False,
+                    allowed_mentions=discord.AllowedMentions.none(),
+                )
+                return
+
             if previous and previous["game"] == game:
                 await self.safe_reply(message, 
                     f"Wir sind noch bei **{game}**. Für diese konkrete Frage fehlt mir aber "
