@@ -131,6 +131,38 @@ class KnowledgeTests(unittest.TestCase):
         )
 
 
+    def test_gta5_alias_is_detected(self):
+        entries = load_entries()
+        self.assertEqual(detect_game("Kannst du mir GTA5 erklären?", entries), "GTA Online")
+
+    def test_ranger_weapon_question_returns_a_real_answer(self):
+        entries = load_entries()
+        match = search_knowledge(
+            "Welche Waffe kann ich mit dem Waldläufer in Guild Wars 2 nutzen?",
+            entries,
+            "Guild Wars 2",
+        )
+        self.assertIsNotNone(match)
+        self.assertEqual(match.entry["id"], "gw2-weapon-search")
+        self.assertIn("Langbogen", match.entry["answer"])
+        self.assertIn("Großschwert", match.entry["answer"])
+
+    def test_new_knowledge_entries_match_realistic_questions(self):
+        entries = load_entries()
+        cases = [
+            ("Wie fange ich in Cold War Zombies an?", "Call of Duty: Black Ops Cold War", "cold-war-zombies-getting-started"),
+            ("Wie schalte ich einen MW3-Zombies-Bauplan dauerhaft frei?", "Call of Duty: Modern Warfare III", "mw3-zombies-schematic-basics"),
+            ("Wie funktionieren geschlossene Waffen in BF6?", "Battlefield 6", "bf6-weapon-class-rules"),
+            ("Wie ist die Reihenfolge bei der Feldarbeit in FS25?", "Farming Simulator 25", "fs25-fieldwork-basics"),
+            ("Wie funktioniert der Diamond Casino Heist?", "GTA Online", "gta-casino-heist-overview"),
+        ]
+        for question, game, expected_id in cases:
+            with self.subTest(question=question):
+                match = search_knowledge(question, entries, game)
+                self.assertIsNotNone(match)
+                self.assertEqual(match.entry["id"], expected_id)
+
+
 class SteamNewsTests(unittest.TestCase):
     def test_all_supported_games_have_the_expected_steam_app_ids(self):
         self.assertEqual(STEAM_APP_IDS, {
