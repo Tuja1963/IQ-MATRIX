@@ -13,8 +13,13 @@ class FakeContext:
     def get(self, channel_id, user_id):
         return self.value
 
-    def save(self, channel_id, user_id, game, entry_id):
-        self.saved.append((channel_id, user_id, game, entry_id))
+    def save(self, channel_id, user_id, game, entry_id, pending_question=None):
+        self.saved.append((channel_id, user_id, game, entry_id, pending_question))
+        self.value = {
+            "game": game,
+            "entry_id": entry_id,
+            "pending_question": pending_question,
+        }
 
 
 def make_message(content, channel_id=123, author_id=456, author_bot=False):
@@ -59,13 +64,35 @@ class BotRoutingTests(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(context.saved[0][3], "gw2-sunrise-recipe")
         await bot.close()
 
+    async def test_game_clarification_keeps_original_question(self):
+        context = FakeContext()
+        bot = self.make_bot(context)
+        first = make_message("Kannst du mir den Casino Heist erklären?")
+        await bot.on_message(first)
+        first.reply.assert_awaited_once()
+        self.assertEqual(context.saved[-1][2], None)
+        self.assertEqual(context.saved[-1][4], "Kannst du mir den Casino Heist erklären?")
+
+        second = make_message("GTA Online")
+        await bot.on_message(second)
+        second.reply.assert_awaited_once()
+        reply = second.reply.await_args.args[0]
+        self.assertIn("Casino-Heist", reply)
+        self.assertIn("Diamond", reply)
+        self.assertEqual(context.saved[-1][2], "GTA Online")
+        self.assertIsNone(context.saved[-1][4])
+        await bot.close()
+
     async def test_follow_up_uses_previous_topic(self):
         context = FakeContext({"game": "Guild Wars 2", "entry_id": "gw2-sunrise"})
         bot = self.make_bot(context)
         message = make_message("Und wie geht das?")
         await bot.on_message(message)
         message.reply.assert_awaited_once()
-        self.assertIn("gw2 sunrise", message.reply.await_args.args[0].lower())
+        reply = message.reply.await_args.args[0]
+        self.assertIn("guild wars 2", reply.lower())
+        self.assertIn("Was möchtest du dazu als Nächstes wissen?", reply)
+        self.assertNotIn("Die vier Bestandteile", reply)
         await bot.close()
 
     async def test_unknown_question_does_not_invent_answer(self):
