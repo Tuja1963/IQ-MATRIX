@@ -94,7 +94,10 @@ def search_knowledge(message: str, entries: list[dict[str, Any]], game: str | No
     for entry in entries:
         if game and entry["game"] != game:
             continue
-        score = 0
+
+        # Score each keyword independently and keep the strongest signal.
+        # Summing every alias inflated entries that merely had many synonyms.
+        best_score = 0
         for keyword in entry.get("keywords", []):
             normalized = normalize(keyword)
             if not normalized:
@@ -103,26 +106,34 @@ def search_knowledge(message: str, entries: list[dict[str, Any]], game: str | No
                 word for word in normalized.split()
                 if word not in _STOP_WORDS and len(word) > 2
             }
+            if not keyword_words:
+                continue
+
             if f" {normalized} " in f" {text} ":
-                # A complete, specific phrase is stronger evidence than a
-                # loose overlap with a generic word such as "Waffe" or "Klasse".
-                score += 10 + 4 * max(1, len(keyword_words))
+                score = 18 + 4 * len(keyword_words)
+            elif keyword_words.issubset(words):
+                # Handles natural word order and inserted game/class names:
+                # "Waffe für den Waldläufer in GW2" still matches the
+                # specific "Waldläufer-Waffe" knowledge, not generic weapons.
+                score = 16 + 4 * len(keyword_words)
             else:
                 overlap = words & keyword_words
-                if overlap:
-                    # Reward coverage of a multi-word topic, but do not let a
-                    # single shared word outweigh an exact phrase elsewhere.
-                    coverage_bonus = 2 if len(keyword_words) > 1 and len(overlap) == len(keyword_words) else 0
-                    score += 2 * len(overlap) + coverage_bonus
-        if score:
-            ranked.append(KnowledgeMatch(entry=entry, score=score))
+                if not overlap:
+                    continue
+                coverage = len(overlap) / len(keyword_words)
+                score = 4 * len(overlap) + int(4 * coverage)
+
+            best_score = max(best_score, score)
+
+        if best_score:
+            ranked.append(KnowledgeMatch(entry=entry, score=best_score))
 
     if not ranked:
         return None
     ranked.sort(key=lambda match: match.score, reverse=True)
     if len(ranked) > 1 and ranked[0].score == ranked[1].score:
         return None
-    # A single weak word match is not enough to pretend we understood a question.
-    if ranked[0].score < 4:
+    # A weak shared word is not enough to pretend we understood the question.
+    if ranked[0].score < 8:
         return None
     return ranked[0]
