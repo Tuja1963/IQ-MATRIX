@@ -1431,8 +1431,126 @@
       "reitier guild wars 2",
       "mount freischalten gw2"
     ],
-    "answer": "Dein erstes Reittier in Guild Wars 2 ist normalerweise der **Raptor**. Wenn du eine Erweiterung besitzt, schaltest du ihn ab Charakterstufe 10 dauerhaft für deinen Account frei. Mit einem kostenlosen Account gibt es auf Stufe 10 zunächst eine zeitlich begrenzte Raptor-Testversion. Weitere Reittiere bekommst du über bestimmte Erweiterungsinhalte, Geschichten, Erfolge oder Händler – sie sind nicht einfach beim normalen Levelaufstieg erhältlich. Wichtig: Ein Reittier-Skin aus dem Gem Store schaltet das Reittier selbst nicht frei.",
-    "source": "https://wiki.guildwars2.com/wiki/Raptor",
-    "source_type": "Guild Wars 2 Wiki (Community-Wiki; aktuelle Freischaltbedingungen)"
+    "answer": "Den **Raptor** kannst du auf zwei Wegen bekommen: Wenn dein Account eine passende Erweiterung freigeschaltet hat, erhältst du den einfachen Raptor dauerhaft, sobald ein Charakter **Stufe 10** erreicht. Ein kostenloser Free-to-Play-Account bekommt auf Stufe 10 zunächst eine **zehnstündige Testversion**. Für die Raptor-Beherrschung (Mastery) brauchst du **Stufe 80 und Path of Fire**. Der Raptor ist accountweit freigeschaltet und kann danach von deinen Charakteren genutzt werden.",
+    "source": "https://de-forum.guildwars2.com/topic/9083-update-notes-zum-spiel-2-august-2022/",
+    "source_type": "Offizielle ArenaNet-Spielupdate-Notizen (deutsch)"
+  },
+  {
+    "id": "gw2-mounts-overview",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "welche reittiere gibt es in gw2",
+      "alle reittiere guild wars 2",
+      "liste aller mounts",
+      "wie bekomme ich alle reittiere",
+      "gw2 mount übersicht",
+      "welche mounts kann man freischalten"
+    ],
+    "answer": "In Guild Wars 2 gibt es neun grundlegende Reittierarten: **Raptor** (weite Sprünge), **Springer** (hohe Sprünge), **Schweberochen/Skimmer** (Wasser und gefährliches Gelände), **Schakal** (kurze Teleports durch Sandportale), **Greif** (schneller Gleitflug), **Rollkäfer** (sehr hohe Geschwindigkeit), **Kriegsklaue/Warclaw** (WvW und PvE), **Himmelsschuppe/Skyscale** (schwebend fliegen und an Wänden haften) und **Belagerungsschildkröte** (Zweisitzer mit Kanone). Die Freischaltungen verteilen sich auf Path of Fire, Staffel 4 der Lebendigen Welt, End of Dragons und Janthir Wilds. Für einige gibt es alternative Freischaltwege über End of Dragons oder Visions of Eternity. Reittiere werden accountweit freigeschaltet; Skins allein geben dir kein Reittier.",
+    "source": "https://wiki.guildwars2.com/wiki/Mounts",
+    "source_type": "Guild Wars 2 Wiki (Community-Wiki; Übersicht aller Reittiere)"
+  },
+  {
+    "id": "gw2-path-of-fire-mounts",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "wie bekomme ich springer skimmer schakal",
+      "path of fire reittiere freischalten",
+      "wie schalte ich den springer frei",
+      "wie schalte ich den skimmer frei",
+      "wie bekomme ich den schakal",
+      "reittiere path of fire"
+    ],
+    "answer": "Mit **Path of Fire** schaltest du die ersten Wüsten-Reittiere über Story, Herz-Aufgaben und Händler frei: **Raptor** – im ersten Storyabschnitt; mit Erweiterungsaccount ist der Basis-Raptor bereits ab Stufe 10 dauerhaft verfügbar. **Springer** – nach der Raptor-Beherrschung *Canyon Jumping* auf der Hochsprungranch; Kosten: 50 Handelsverträge und 1 Gold. **Skimmer** – auf der Skimmer-Ranch in den Elon-Flusslanden nach der Herz-Aufgabe; Kosten: 50 Handelsverträge und 4 Gold. **Schakal** – in der Djinn-Enklave in der Ödnis, nachdem du die Bewegungs-Beherrschung von Springer oder Skimmer freigeschaltet hast; Kosten: 200 Handelsverträge und 30 Gold. Die Beherrschungen dieser Reittiere trainierst du über die Path-of-Fire-Meisterschaften.",
+    "source": "https://www.guildwars2.com/en/news/introduction-to-mounts-in-guild-wars-2/",
+    "source_type": "Offizieller ArenaNet-Reittierleitfaden"
+  },
+  {
+    "id": "gw2-advanced-mounts",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "wie bekomme ich greif rollkäfer himmelsschuppe",
+      "griffon freischalten",
+      "rollkäfer bekommen",
+      "skyscale freischalten",
+      "fortgeschrittene reittiere gw2",
+      "250 gold greif"
+    ],
+    "answer": "Die aufwendigeren Reittiere haben eigene Sammlungen: **Greif (Griffon)** – erst die Path-of-Fire-Story abschließen, danach die Greif-Sammlungen in den Gebieten der Kristallwüste erledigen; insgesamt kostet die Freischaltung 250 Gold. **Rollkäfer** – benötigt Lebendige Welt Staffel 4, Episode 3 „Lebe wohl, Lich“ (*Long Live the Lich*); die Sammlung beginnt während der Story mit Gorrik. **Himmelsschuppe (Skyscale)** – klassischer Weg über Staffel 4, besonders die Episoden „Ein Stern, der uns den Weg weist“ und „Krieg Ewigkeit“ samt Sammlungen; du brauchst Zugang zu den Staffel-4-Gebieten. Mit **Secrets of the Obscure** gibt es zusätzlich einen alternativen Freischaltweg für die Himmelsschuppe.",
+    "source": "https://www.guildwars2.com/en/news/advanced-mount-collecting-in-guild-wars-2/",
+    "source_type": "Offizieller ArenaNet-Reittierleitfaden"
+  },
+  {
+    "id": "gw2-warclaw-unlock",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "wie bekomme ich die kriegsklaue",
+      "warclaw freischalten",
+      "warclaw in pve bekommen",
+      "janthir wilds reittier kriegsklaue",
+      "kriegsklaue pve freischalten",
+      "warclaw wvw freischaltung"
+    ],
+    "answer": "Die **Kriegsklaue (Warclaw)** hat zwei Freischaltwege. Für **PvE** brauchst du *Janthir Wilds*: Spiele das erste Storykapitel „Unbekanntes Gebiet“ (*Unknown Territory*) und hilf dabei, das Vertrauen der Kriegsklaue zu gewinnen. Für **Welt gegen Welt (WvW)** brauchst du *Path of Fire*, betrittst eine WvW-Karte und gibst einen Welt-Fähigkeitspunkt in die Warclaw-Beherrschung aus. Die PvE-Beherrschungen aus Janthir Wilds und die WvW-Fähigkeiten sind getrennte Fortschrittssysteme.",
+    "source": "https://wiki.guildwars2.com/wiki/Warclaw",
+    "source_type": "Guild Wars 2 Wiki (Community-Wiki; aktuelle PvE- und WvW-Freischaltung)"
+  },
+  {
+    "id": "gw2-siege-turtle-unlock",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "wie bekomme ich die belagerungsschildkröte",
+      "siege turtle freischalten",
+      "schildkröte reittier gw2",
+      "zweier reittier guild wars 2",
+      "turtle egg dragon's end"
+    ],
+    "answer": "Die **Belagerungsschildkröte (Siege Turtle)** ist ein Zweisitzer aus *End of Dragons*: Eine Person steuert, die zweite bedient die Geschütze. Erreiche in Cantha **Drachen-Ende** und erhalte ein Schildkröten-Ei entweder als Belohnung für das erfolgreiche Meta-Event „Die Schlacht um das Jademeer“ oder kaufe es beim Händler für 200 Schriften von Drachen-Ende. Bring das Ei zu **Rota in Arborstein** und schließe anschließend die drei Sammlungen zur Aufzucht, Stärkung und Ausrüstung der Schildkröte ab.",
+    "source": "https://www.guildwars2.com/en/news/movement-masteries-in-guild-wars-2/",
+    "source_type": "Offizieller ArenaNet-Leitfaden zu Beherrschungen und Belagerungsschildkröte"
+  },
+  {
+    "id": "gw2-skimmer-visions-of-eternity",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "skimmer über visions of eternity bekommen",
+      "wavehawk fundamentals",
+      "skimmer visions of eternity freischalten",
+      "neuer skimmer castora freischalten",
+      "skimmer alternative freischaltung"
+    ],
+    "answer": "Mit **Visions of Eternity** kannst du den **Skimmer (auf Castora auch Wavehawk genannt)** alternativ freischalten: Spiele Kapitel 2 der Erweiterungsstory und schließe die Sammlung **Wavehawk Fundamentals** ab. Damit erhältst du das Basis-Reittier und kannst die neuen Castora-Skimmer-Beherrschungen trainieren. Wichtig: Diese Freischaltung öffnet nicht automatisch die ältere Path-of-Fire-Beherrschungslinie des Skimmers; dafür brauchst du weiterhin den Path-of-Fire-Freischaltweg.",
+    "source": "https://www.guildwars2.com/en/news/new-skimmer-updates-splash-onto-the-scene-with-visions-of-eternity/",
+    "source_type": "Offizieller ArenaNet-Artikel zu Visions of Eternity"
   }
 ]
