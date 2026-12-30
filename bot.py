@@ -110,15 +110,13 @@ class IQMatrixBot(commands.Bot):
                 return
             lines = [f"**Neuigkeiten – {game}**"]
             for item in items:
-                lines.append(f"• **{item['title']}** ({item['date']})
-{item['url']}")
+                lines.append(f"• **{item['title']}** ({item['date']})\n{item['url']}")
             try:
                 self.context.save(message.channel.id, message.author.id, game, "steam-news")
             except Exception:
                 log.exception("News-Kontext konnte nicht gespeichert werden.")
             await self.safe_reply(message, 
-                "
-".join(lines),
+                "\n".join(lines),
                 mention_author=False,
                 allowed_mentions=discord.AllowedMentions.none(),
             )
@@ -211,9 +209,7 @@ class IQMatrixBot(commands.Bot):
             else:
                 await self.safe_reply(message, 
                     f"Ich habe dazu noch keinen geprüften Eintrag für **{game}**. "
-                    "Nenn mir bitte den Gegenstand, die Karte oder das konkrete Problem etwas genauer.
-
-"
+                    "Nenn mir bitte den Gegenstand, die Karte oder das konkrete Problem etwas genauer.\n\n"
                     f"{format_source_directory(game, topic=detect_source_topic(content))}",
                     mention_author=False,
                 )
@@ -226,10 +222,7 @@ class IQMatrixBot(commands.Bot):
             log.exception("Wissenskontext konnte nicht gespeichert werden.")
         source_label = entry.get("source_type", "Quelle")
         await self.safe_reply(message, 
-            f"**{entry['game']}**
-{entry['answer']}
-
-"
+            f"**{entry['game']}**\n{entry['answer']}\n\n"
             f"Quelle ({source_label}): {entry['source']}",
             mention_author=False,
             allowed_mentions=discord.AllowedMentions.none(),
