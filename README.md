@@ -30,6 +30,20 @@ Ohne gültige Kanal-ID startet der Bot nicht. Zugangsdaten gehören niemals ins 
 ## Wissenspflege
 Die kuratierten Einträge liegen in `knowledge/games.json`. Jeder Eintrag enthält Spiel, Suchbegriffe, eine kurze Antwort und mindestens eine Quellen-URL. Nur geprüfte Einträge sollen ergänzt werden. Offizielle Informationen und Community-Hinweise müssen klar unterscheidbar bleiben.
 
+## Quellenregeln für IQ MATRIX
+
+Die Wissensdatenbank ist unabhängig von SIGNAL-REPORT. Nachrichtenquellen und GTA-News-Aggregatoren aus SIGNAL-REPORT werden nicht automatisch als Spielhilfe-Quellen übernommen.
+
+Quellenreihenfolge:
+- Guild Wars 2: ArenaNet-Informationen und API-Dokumentation; ergänzend das Guild Wars 2 Wiki für konkrete Spielmechaniken.
+- GTA Online: Rockstar-Guides und Rockstar-Support zuerst; ergänzend klar gekennzeichnete Spiel-Wikis oder Steam Guides, wenn Rockstar eine Mechanik nicht ausreichend dokumentiert.
+- Call of Duty: Black Ops Cold War und Modern Warfare III: offizielle Call-of-Duty-/Activision-Leitfäden zuerst.
+- Battlefield 6: offizielle EA-Leitfäden und Supportartikel.
+- Farming Simulator 25: offizielles GIANTS-Handbuch und GIANTS-Support.
+- Steam Guides und Community-Wikis sind ergänzende Community-Quellen und müssen als solche gekennzeichnet werden.
+
+Jeder Eintrag enthält eine eigene kurze Zusammenfassung und einen direkten Link. Offizielle Aussagen und Community-Hinweise dürfen nicht vermischt werden. Wenn eine Information nicht verlässlich belegt ist, gibt IQ MATRIX keine erfundene Lösung aus.
+ 
 ## Tests
 `python -m unittest discover -s tests -v`
 
