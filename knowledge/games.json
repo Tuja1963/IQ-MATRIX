@@ -1104,7 +1104,13 @@
       "bauplan dauerhaft freischalten",
       "schematic herstellen",
       "bauplan crafting freischalten",
-      "bauplan extrahieren mw3"
+      "bauplan extrahieren mw3",
+      "bauplan dauerhaft",
+      "dauerhaft freischalten",
+      "bauplan freischalten",
+      "wie schalte ich einen bauplan dauerhaft frei",
+      "schematic extrahieren",
+      "schematic dauerhaft freischalten"
     ],
     "answer": "Ein **Schematic (Bauplan)** schaltet die Herstellung des zugehörigen Gegenstands außerhalb eines Einsatzes frei. Dafür musst du den Bauplan erfolgreich extrahieren; ein bloßer Fund während des Einsatzes reicht nicht. Nach dem Herstellen eines Verbrauchsgegenstands läuft eine eigene Abklingzeit, bevor du ihn erneut craften kannst. Acquisitions musst du ebenfalls erfolgreich extrahieren, wenn du sie für einen späteren Einsatz behalten möchtest.",
     "source": "https://www.callofduty.com/guides/zombies/call-of-duty-guides-modern-warfare-zombies-overview-and-lore",
