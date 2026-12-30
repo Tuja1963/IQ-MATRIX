@@ -121,7 +121,7 @@ class BotRoutingTests(unittest.IsolatedAsyncioTestCase):
             await bot.on_message(message)
         item_search.assert_not_called()
         message.reply.assert_awaited_once()
-        self.assertIn("konkrete Problem", message.reply.await_args.args[0])
+        self.assertIn("keinen geprüften Eintrag", message.reply.await_args.args[0])
         await bot.close()
 
     async def test_ambiguous_zombies_question_asks_for_game(self):
