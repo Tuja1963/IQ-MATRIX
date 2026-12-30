@@ -2179,8 +2179,7 @@
     "answer": "Die **Kirin-Spitze (Kirin Peak)** ist in Guild Wars 2 derzeit keine zugängliche Spielkarte. Sie wird in der Cantha-Übersicht ausdrücklich als nicht zugängliche Region geführt. Du kannst sie daher weder über einen Wegpunkt noch über ein Portal, Reittier oder Raptor-Taxi erreichen. Nicht verwechseln: Kirin-Statuen und Kirin-Gegner gibt es an anderen, zugänglichen Orten in Cantha, zum Beispiel im Echowald und in der Provinz Seitung.",
     "source": "https://wiki-de.guildwars2.com/wiki/Cantha",
     "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
-  }
-,
+  },
   {
     "id": "gw2-meta-events-basics",
     "game": "Guild Wars 2",
@@ -2206,5 +2205,31 @@
     "answer": "Ein **Meta-Event** ist eine längere Kette zusammenhängender dynamischer Events auf einer Karte. Die Karte zeigt rechts in der Event-Anzeige, in welcher Phase sich die Kette gerade befindet und welche Teilaufgabe als Nächstes läuft. Orange Event-Markierungen auf der Karte zeigen laufende dynamische Events; manche davon lösen nach Abschluss weitere Aufgaben aus. Wichtig: Nicht jedes Event startet sofort neu – manche Ketten warten auf einen bestimmten Zustand oder eine Auslöseaktion. Wenn du ein bestimmtes Meta suchst, nenne den Kartennamen oder den Boss; dann lässt sich der konkrete Ablauf samt Startbedingungen und Belohnungen erklären.",
     "source": "https://wiki-de.guildwars2.com/wiki/Meta-Event",
     "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "gw2-event-timers",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "event timer",
+      "event-timer",
+      "weltenboss timer",
+      "weltboss timer",
+      "boss timer",
+      "meta event timer",
+      "wann kommt weltboss",
+      "wann startet meta event",
+      "weltboss zeiten",
+      "events planen",
+      "/wiki et",
+      "/wiki de:et"
+    ],
+    "answer": "Wenn du wissen möchtest, wann ein Weltboss oder ein zeitgesteuertes Meta-Event startet, nutze den **Event-Timer**. Im Spiel öffnest du ihn direkt mit **/wiki et** (englische Wiki) oder **/wiki de:Event-Timer** (deutsche Wiki). Der Timer zeigt geplante Startzeiten für wichtige Weltbosse und Meta-Events. Beachte: Die Anzeige arbeitet mit UTC; prüfe bei externen Timern außerdem, ob die Uhrzeit und Zeitzone deines PCs stimmen. Die Zeiten gelten für bereits bestehende Karteninstanzen – wird eine Instanz kurz vorher neu erstellt, kann das Event dort einige Minuten später beginnen. Manche Eventketten sind nicht fest terminiert oder haben kurze Vor-Events. Deshalb lieber etwas früher auf die Karte reisen. Der Timer ist eine Planungshilfe, keine Garantie für den exakten Start auf jeder Instanz.",
+    "source": "https://wiki-de.guildwars2.com/wiki/Event-Timer ; https://timer.silversunshine.net/?lang=de",
+    "source_type": "Guild Wars 2 Wiki (Event-Timer und Ingame-Befehl); Silver Sunshine Weltenboss-Timer (Hinweise zu Instanzen und Uhrzeit)"
   }
 ]
