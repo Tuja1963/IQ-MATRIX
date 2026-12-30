@@ -466,6 +466,24 @@ class KnowledgeTests(unittest.TestCase):
                 self.assertIsNotNone(match)
                 self.assertEqual(match.entry["id"], expected_id)
 
+
+    def test_gw2_map_goal_guides_route_to_practical_events_and_currencies(self):
+        entries = load_entries()
+        cases = [
+            ("Wo farme ich Banditenwappen in GW2?", "gw2-silverwastes-riba"),
+            ("Was bringt die Octovine im Aurischen Becken?", "gw2-auric-basin-octovine"),
+            ("Wo bekomme ich Chak-Eier?", "gw2-tangled-depths-chak-gerent"),
+            ("Wie farme ich in Dragonfall?", "gw2-dragonfall-farm"),
+            ("Was sind Kriegsvorräte in Drizzlewood?", "gw2-drizzlewood-coast-meta"),
+            ("Wo bekomme ich Ewige Eisscherben?", "gw2-bjora-marches-drakkar"),
+            ("Welche Karten eignen sich für aufgestiegenen Schmuck?", "gw2-map-currencies-ascended-trinkets"),
+        ]
+        for question, expected_id in cases:
+            with self.subTest(question=question):
+                match = search_knowledge(question, entries, "Guild Wars 2")
+                self.assertIsNotNone(match)
+                self.assertEqual(match.entry["id"], expected_id)
+
 class SteamNewsTests(unittest.TestCase):
     def test_all_supported_games_have_the_expected_steam_app_ids(self):
         self.assertEqual(STEAM_APP_IDS, {
