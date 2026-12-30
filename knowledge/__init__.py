@@ -110,7 +110,7 @@ def search_knowledge(message: str, entries: list[dict[str, Any]], game: str | No
                 continue
 
             if f" {normalized} " in f" {text} ":
-                score = 30 + 4 * len(keyword_words) + 2 * len(normalized.split())
+                score = 30 + 6 * len(keyword_words)
             elif keyword_words.issubset(words):
                 # Handles natural word order and inserted game/class names:
                 # "Waffe für den Waldläufer in GW2" still matches the
