@@ -77,6 +77,20 @@ class KnowledgeTests(unittest.TestCase):
         entries = load_entries()
         self.assertIsNone(search_knowledge("Wie finde ich Zombies?", entries))
 
+    def test_bare_game_name_does_not_match_unrelated_knowledge(self):
+        entries = load_entries()
+        self.assertIsNone(search_knowledge("Guild Wars 2", entries, "Guild Wars 2"))
+
+    def test_gw2_first_mount_question_matches_raptor_entry(self):
+        entries = load_entries()
+        match = search_knowledge(
+            "Guild Wars 2 wie bekomme ich ein reitier",
+            entries,
+            "Guild Wars 2",
+        )
+        self.assertIsNotNone(match)
+        self.assertEqual(match.entry["id"], "gw2-first-mount-raptor")
+
     def test_cold_war_ray_gun_question_uses_specific_entry(self):
         entries = load_entries()
         match = search_knowledge("Wie bekomme ich die Ray Gun?", entries, "Call of Duty: Black Ops Cold War")
@@ -107,7 +121,7 @@ class KnowledgeTests(unittest.TestCase):
             ("Wie kann ich Teamkameraden wiederbeleben?", "Battlefield 6", "battlefield6-medic"),
             ("Wie funktioniert Tierhaltung?", "Farming Simulator 25", "fs25-animal-husbandry"),
             ("Wie verbessere ich Perks in Cold War Zombies?", "Call of Duty: Black Ops Cold War", "cold-war-upgrades"),
-            ("Wie verdiene ich Essence durch Verträge in MW3 Zombies?", "Call of Duty: Modern Warfare III", "mw3-contracts"),
+            ("Wie verdiene ich Essence durch Verträge in MW3 Zombies?", "Call of Duty: Modern Warfare III", "mw3-zombies-contract-essence"),
             ("Wie funktionieren Meisterschaften in GW2?", "Guild Wars 2", "gw2-mastery"),
             ("Wie funktionieren Produktionsketten in FS25?", "Farming Simulator 25", "fs25-production-chains-basics"),
             ("Wie funktioniert die Produktion im Bunker?", "GTA Online", "gta-bunker"),
