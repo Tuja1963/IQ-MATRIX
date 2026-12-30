@@ -38,7 +38,7 @@ class IQMatrixBot(commands.Bot):
                 chunks.append(remaining)
                 break
 
-            split_at = remaining.rfind("\\n", 0, limit + 1)
+            split_at = remaining.rfind("\n", 0, limit + 1)
             if split_at <= 0:
                 split_at = remaining.rfind(" ", 0, limit + 1)
             if split_at <= 0:
