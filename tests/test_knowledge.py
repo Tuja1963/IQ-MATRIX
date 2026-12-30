@@ -163,6 +163,17 @@ class KnowledgeTests(unittest.TestCase):
                 self.assertEqual(match.entry["id"], expected_id)
 
 
+    def test_specific_mw3_schematic_question_beats_generic_zombies_entry(self):
+        entries = load_entries()
+        match = search_knowledge(
+            "Wie schalte ich einen MW3-Zombies-Bauplan dauerhaft frei?",
+            entries,
+            "Call of Duty: Modern Warfare III",
+        )
+        self.assertIsNotNone(match)
+        self.assertEqual(match.entry["id"], "mw3-zombies-schematic-basics")
+
+
 class SteamNewsTests(unittest.TestCase):
     def test_all_supported_games_have_the_expected_steam_app_ids(self):
         self.assertEqual(STEAM_APP_IDS, {
