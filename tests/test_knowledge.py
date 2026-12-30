@@ -109,7 +109,7 @@ class KnowledgeTests(unittest.TestCase):
             ("Wie verbessere ich Perks in Cold War Zombies?", "Call of Duty: Black Ops Cold War", "cold-war-upgrades"),
             ("Wie verdiene ich Essence durch Verträge in MW3 Zombies?", "Call of Duty: Modern Warfare III", "mw3-contracts"),
             ("Wie funktionieren Meisterschaften in GW2?", "Guild Wars 2", "gw2-mastery"),
-            ("Wie funktionieren Produktionsketten in FS25?", "Farming Simulator 25", "fs25-production-chains"),
+            ("Wie funktionieren Produktionsketten in FS25?", "Farming Simulator 25", "fs25-production-chains-basics"),
             ("Wie funktioniert die Produktion im Bunker?", "GTA Online", "gta-bunker"),
             ("Was macht die Assault-Klasse in BF6?", "Battlefield 6", "bf6-assault"),
         ]
