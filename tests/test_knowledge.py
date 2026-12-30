@@ -153,6 +153,17 @@ class KnowledgeTests(unittest.TestCase):
         self.assertEqual(detect_game("Kannst du mir GTA5 erklären?", entries), "GTA Online")
 
 
+
+    def test_casino_heist_prerequisite_question_has_one_clear_match(self):
+        entries = load_entries()
+        match = search_knowledge(
+            "Welche Voraussetzung brauche ich für den Casino Heist?",
+            entries,
+            "GTA Online",
+        )
+        self.assertIsNotNone(match)
+        self.assertEqual(match.entry["id"], "gta-online-diamond-casino-heist-start")
+
     def test_ranger_answer_explains_expansion_weapon_unlocks(self):
         entries = load_entries()
         entry = next(item for item in entries if item["id"] == "gw2-ranger-weapons-and-pet")
