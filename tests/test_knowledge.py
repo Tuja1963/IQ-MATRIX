@@ -152,6 +152,18 @@ class KnowledgeTests(unittest.TestCase):
         entries = load_entries()
         self.assertEqual(detect_game("Kannst du mir GTA5 erklären?", entries), "GTA Online")
 
+
+    def test_ranger_answer_explains_expansion_weapon_unlocks(self):
+        entries = load_entries()
+        entry = next(item for item in entries if item["id"] == "gw2-ranger-weapons-and-pet")
+        answer = entry["answer"]
+        self.assertIn("Expanded Weapon Proficiency", answer)
+        self.assertIn("Janthir Wilds", answer)
+        self.assertIn("Weaponmaster Training", answer)
+        self.assertIn("Ungezähmten", answer)
+        self.assertIn("Druiden", answer)
+        self.assertIn("Seelenwandler", answer)
+
     def test_ranger_weapon_question_returns_a_real_answer(self):
         entries = load_entries()
         match = search_knowledge(
