@@ -3,6 +3,7 @@ import unittest
 from pathlib import Path
 
 from knowledge import detect_game, format_follow_up, load_entries, search_knowledge
+from knowledge.sources import get_sources_for_game, load_source_registry
 from steam_news import STEAM_APP_IDS, clean_blurb, parse_news
 
 
@@ -15,6 +16,32 @@ ENTRIES = [
 
 
 class KnowledgeTests(unittest.TestCase):
+
+    def test_source_registry_covers_all_six_games(self):
+        registry = load_source_registry()
+        self.assertEqual(len(registry), 6)
+        self.assertEqual(set(registry), {
+            "Guild Wars 2", "GTA Online",
+            "Call of Duty: Black Ops Cold War",
+            "Call of Duty: Modern Warfare III",
+            "Battlefield 6", "Farming Simulator 25",
+        })
+
+    def test_official_sources_are_prioritized(self):
+        registry = load_source_registry()
+        for game, sources in registry.items():
+            with self.subTest(game=game):
+                self.assertEqual(sources, sorted(sources, key=lambda item: item["priority"]))
+                self.assertTrue(sources[0]["type"].startswith("official"))
+
+    def test_topic_routing_prefers_matching_sources(self):
+        sources = get_sources_for_game("Guild Wars 2", topic="gegenstaende")
+        self.assertEqual(sources[0]["id"], "gw2-api")
+        self.assertIn("gw2-wiki-de", [source["id"] for source in sources])
+
+    def test_unknown_game_has_no_sources(self):
+        self.assertEqual(get_sources_for_game("Nicht unterstütztes Spiel"), [])
+
     def test_detects_game_alias(self):
         self.assertEqual(detect_game("In GW2 suche ich eine Waffe", ENTRIES), "Guild Wars 2")
 
