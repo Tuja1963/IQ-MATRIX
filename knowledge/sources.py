@@ -70,12 +70,38 @@ def get_sources_for_game(
     return matched + unmatched
 
 
-def format_source_directory(game: str, limit: int = 3) -> str:
-    """Format source links for an honest 'not yet in the knowledge base' response."""
-    sources = get_sources_for_game(game)[:limit]
+_TOPIC_HINTS = {
+    "karten": ("karte", "karten", "gebiet", "gebiete", "map", "maps", "region"),
+    "klassen": ("klasse", "klassen", "profession", "beruf", "spezialisierung"),
+    "waffen": ("waffe", "waffen", "gewehr", "pistole", "bogen", "schwert"),
+    "gegenstaende": ("gegenstand", "gegenstände", "item", "items", "ausrüstung", "ruestung"),
+    "fundorte": ("fundort", "fundorte", "finden", "wo bekomme", "wo finde"),
+    "events": ("event", "events", "meta", "weltboss", "weltbosse"),
+    "freischaltungen": ("freischalten", "freischaltung", "unlock", "voraussetzung"),
+    "haendler": ("händler", "haendler", "vendor", "verkäufer", "verkaeufer"),
+    "maschinen": ("maschine", "maschinen", "traktor", "gerät", "geräte"),
+    "zombies": ("zombies", "wunderwaffe", "schematic", "schema", "bauplan"),
+    "heists": ("heist", "raubüberfall", "raubueberfall"),
+}
+
+
+def detect_source_topic(message: str) -> str | None:
+    """Infer a broad research topic from ordinary player wording."""
+    text = message.casefold()
+    matches = [
+        topic for topic, hints in _TOPIC_HINTS.items()
+        if any(hint in text for hint in hints)
+    ]
+    return matches[0] if len(matches) == 1 else None
+
+
+def format_source_directory(game: str, limit: int = 3, topic: str | None = None) -> str:
+    """Format relevant source links without claiming a live search was performed."""
+    sources = get_sources_for_game(game, topic=topic)[:limit]
     if not sources:
         return ""
-    lines = ["**Geprüfte Anlaufstellen für die Recherche:**"]
+    topic_label = f" zum Thema **{topic}**" if topic else ""
+    lines = [f"**Geprüfte Anlaufstellen für die Recherche{topic_label}:**"]
     for source in sources:
         label = "Offiziell" if source["type"].startswith("official") else "Community"
         lines.append(f"• [{label}] {source['label']}: {source['url']}")
