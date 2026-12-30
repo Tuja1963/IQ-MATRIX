@@ -100,7 +100,10 @@ class BotRoutingTests(unittest.IsolatedAsyncioTestCase):
         message = make_message("Wie besiege ich den geheimen Endboss in GW2?")
         await bot.on_message(message)
         message.reply.assert_awaited_once()
-        self.assertIn("keinen geprüften Eintrag", message.reply.await_args.args[0])
+        reply = message.reply.await_args.args[0]
+        self.assertIn("keinen geprüften Eintrag", reply)
+        self.assertIn("Guild Wars 2 Wiki", reply)
+        self.assertIn("noch keine Live-Suche", reply)
         await bot.close()
 
     async def test_curated_gw2_knowledge_precedes_item_search(self):
