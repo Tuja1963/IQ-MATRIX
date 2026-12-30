@@ -189,7 +189,7 @@ class IQMatrixBot(commands.Bot):
             else:
                 await self.safe_reply(message, 
                     f"Ich habe dazu noch keinen geprüften Eintrag für **{game}**. "
-                    "Nenn mir bitte den Gegenstand, die Karte oder das konkrete Problem etwas genauer.\\n\\n"
+                    "Nenn mir bitte den Gegenstand, die Karte oder das konkrete Problem etwas genauer.\n\n"
                     f"{format_source_directory(game)}",
                     mention_author=False,
                 )
