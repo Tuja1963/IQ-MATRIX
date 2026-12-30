@@ -41,6 +41,23 @@ class KnowledgeTests(unittest.TestCase):
         self.assertEqual(len({entry["game"] for entry in entries}), 6)
         self.assertTrue(all(entry.get("source", "").startswith("https://") for entry in entries))
 
+
+    def test_gta_entries_use_gta_specific_source_urls(self):
+        entries = load_entries()
+        gta_entries = [entry for entry in entries if entry["game"] == "GTA Online"]
+        for entry in gta_entries:
+            with self.subTest(entry=entry["id"]):
+                self.assertNotIn("/reddeadonline/", entry["source"])
+        expected_sources = {
+            "gta-online-basics": "https://www.rockstargames.com/de/gta-online/guides/7772",
+            "gta-online-private-session": "https://support.rockstargames.com/articles/31APtkE7eAcCvMko89u0Hl/accessing-a-new-invite-only-session",
+            "gta-online-diamond-casino-heist-start": "https://support.rockstargames.com/articles/4OEcGkGmIzcLWeuIAjkgiJ/gtav-title-update-1-49-notes-ps4-xbox-one-pc",
+            "gta-online-cayo-perico-start": "https://support.rockstargames.com/articles/40DXx9Wwayl0N9Hzk8x1hS/gtav-title-update-1-52-notes-ps4-xbox-one-pc",
+        }
+        for entry_id, source in expected_sources.items():
+            entry = next(item for item in gta_entries if item["id"] == entry_id)
+            self.assertEqual(entry["source"], source)
+
     def test_expanded_catalogue_has_at_least_two_entries_per_game(self):
         entries = load_entries()
         counts = {game: sum(item["game"] == game for item in entries) for game in {e["game"] for e in entries}}
