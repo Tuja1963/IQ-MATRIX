@@ -99,13 +99,21 @@ def search_knowledge(message: str, entries: list[dict[str, Any]], game: str | No
             normalized = normalize(keyword)
             if not normalized:
                 continue
+            keyword_words = {
+                word for word in normalized.split()
+                if word not in _STOP_WORDS and len(word) > 2
+            }
             if f" {normalized} " in f" {text} ":
-                score += 8 + 3 * len(normalized.split())
+                # A complete, specific phrase is stronger evidence than a
+                # loose overlap with a generic word such as "Waffe" or "Klasse".
+                score += 10 + 4 * max(1, len(keyword_words))
             else:
-                keyword_words = {word for word in normalized.split() if word not in _STOP_WORDS and len(word) > 2}
                 overlap = words & keyword_words
                 if overlap:
-                    score += 2 * len(overlap)
+                    # Reward coverage of a multi-word topic, but do not let a
+                    # single shared word outweigh an exact phrase elsewhere.
+                    coverage_bonus = 2 if len(keyword_words) > 1 and len(overlap) == len(keyword_words) else 0
+                    score += 2 * len(overlap) + coverage_bonus
         if score:
             ranked.append(KnowledgeMatch(entry=entry, score=score))
 
