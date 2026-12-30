@@ -170,24 +170,13 @@
     "keywords": [
       "waffe",
       "waffen",
-      "waldläufer",
-      "ranger",
-      "waldläufer waffen",
-      "waffen für waldläufer",
-      "waffen für ranger",
-      "welche waffe kann der waldläufer nutzen",
-      "welche waffen kann ich mit dem waldläufer nutzen",
-      "ranger weapon",
-      "langbogen",
-      "kurzbogen",
-      "großschwert",
-      "axt",
-      "schwert",
-      "dolch",
-      "kriegshorn",
-      "fackel"
+      "waffe finden",
+      "waffe suchen",
+      "waffenart",
+      "waffentyp",
+      "gegenstand waffe"
     ],
-    "answer": "Der Waldläufer kann bereits ohne Elite-Spezialisierung **Langbogen, Kurzbogen, Großschwert, Schwert und Axt** nutzen. Als Nebenhand kommen außerdem Axt, Dolch, Fackel und Kriegshorn infrage. Weitere Waffen hängen von Freischaltungen ab: **Dolch als Haupthand** gehört zum Seelenwandler, **Hammer** zum Ungezähmten, **Stab** zum Druiden; mit passenden Erweiterungsfreischaltungen kommen unter anderem Streitkolben und Speer hinzu. Welche Kombination sinnvoll ist, hängt davon ab, ob du auf Distanz, im Nahkampf oder unterstützend spielen möchtest.",
+    "answer": "Welche Waffenart oder welchen konkreten Gegenstand suchst du? In Guild Wars 2 bestimmen Profession und freigeschaltete Spezialisierungen, welche Waffen du ausrüsten kannst. Wenn du mir deine Profession nennst, kann ich dir die passende Auswahl nennen.",
     "source": "https://wiki.guildwars2.com/wiki/Ranger",
     "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
   },
@@ -834,13 +823,17 @@
       "waldläufer waffen",
       "ranger waffen",
       "welche waffen waldläufer",
-      "waldläufer pet",
-      "ranger begleiter",
-      "waffen für ranger"
+      "waffen für waldläufer",
+      "waffen für ranger",
+      "welche waffe kann ich mit dem waldläufer nutzen",
+      "welche waffen kann ich mit dem waldläufer nutzen",
+      "waldläufer langbogen kurzbogen",
+      "ranger langbogen",
+      "ranger großschwert"
     ],
-    "answer": "Der Waldläufer kämpft mit einem Tiergefährten, den du im Kampf wechseln kannst. Zu seinen Waffenoptionen gehören unter anderem Langbogen und Kurzbogen für Distanzkampf sowie Großschwert und Schwert für den Nahkampf. Axt, Dolch, Fackel und Kriegshorn können je nach Hand und Freischaltung ergänzt werden. Elite-Spezialisierungen und Erweiterungsfreischaltungen erweitern die Auswahl, etwa Stab beim Druiden oder Hammer beim Ungezähmten. Welche Kombination sinnvoll ist, hängt davon ab, ob du Schaden auf Distanz, Nahkampf, Zustände oder Unterstützung spielen möchtest.",
+    "answer": "Der Waldläufer kann ohne Elite-Spezialisierung **Langbogen, Kurzbogen, Großschwert, Schwert und Axt** nutzen. Als Nebenhand stehen außerdem Axt, Dolch, Fackel und Kriegshorn zur Verfügung. Weitere Waffen benötigen bestimmte Freischaltungen: **Dolch als Haupthand** gehört zum Seelenwandler, **Hammer** zum Ungezähmten und **Stab** zum Druiden; Streitkolben und Speer hängen von zusätzlichen Erweiterungsfreischaltungen ab. Der Langbogen ist die klassische Wahl für große Reichweite, der Kurzbogen für bewegliches Kämpfen mit Zuständen. Dein Tiergefährte ist die Klassenmechanik und kann im Kampf gewechselt werden.",
     "source": "https://wiki.guildwars2.com/wiki/Ranger",
-    "source_type": "Guild-Wars-2-Wiki"
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
   },
   {
     "id": "cold-war-zombies-progression",
@@ -1076,26 +1069,6 @@
     "answer": "Produktionsketten verwandeln Rohstoffe in höher verarbeitete Waren. Ein Sägewerk macht aus angelieferten Baumstämmen beispielsweise Bretter; eine Schreinerei kann daraus Möbel herstellen. Du kannst vorhandene Produktionsstätten nutzen oder eigene Fabriken über das Baumenü errichten, sofern du das nötige Geld und Land hast. Prüfe in der Produktionsübersicht, welche Rohstoffe eine Fabrik benötigt und welche Waren sie ausgibt.",
     "source": "https://manuals.giants-software.com/Farming_Simulator_25/Basegame/lang/en/FS25-manual_EN.pdf#page=18",
     "source_type": "Offizielles GIANTS-Handbuch"
-  },
-  {
-    "id": "gw2-ranger-weapons",
-    "game": "Guild Wars 2",
-    "aliases": [
-      "gw2",
-      "guild wars 2",
-      "guildwars2"
-    ],
-    "keywords": [
-      "waldläufer waffen",
-      "ranger waffen",
-      "waffen waldläufer gw2",
-      "welche waffen hat der ranger",
-      "ranger langbogen kurzbogen",
-      "waldläufer langbogen"
-    ],
-    "answer": "Der Waldläufer ist besonders vielseitig: Der **Langbogen** eignet sich für große Reichweite, der **Kurzbogen** für bewegliches Kämpfen mit Zuständen und das **Großschwert** für den Nahkampf. Schwert und Axt sind ebenfalls Grundwaffen; Dolch, Stab, Hammer, Streitkolben und Speer setzen je nach Waffe eine Elite-Spezialisierung, Erweiterung oder zusätzliche Freischaltung voraus. Die Waffe verändert die ersten fünf Fertigkeiten deiner Fertigkeitenleiste.",
-    "source": "https://wiki.guildwars2.com/wiki/Ranger",
-    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
   },
   {
     "id": "cold-war-zombies-getting-started",
