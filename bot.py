@@ -8,7 +8,7 @@ from config import load_config
 from database import ContextStore
 from gw2_items import fetch_item_details, format_item_results, load_item_index, search_items, extract_item_query
 from knowledge import detect_game, find_entry, format_follow_up, is_follow_up, load_entries, search_knowledge
-from knowledge.sources import format_source_directory
+from knowledge.sources import detect_source_topic, format_source_directory
 from steam_news import fetch_latest_news
 
 logging.basicConfig(level=logging.INFO)
@@ -190,7 +190,7 @@ class IQMatrixBot(commands.Bot):
                 await self.safe_reply(message, 
                     f"Ich habe dazu noch keinen geprüften Eintrag für **{game}**. "
                     "Nenn mir bitte den Gegenstand, die Karte oder das konkrete Problem etwas genauer.\n\n"
-                    f"{format_source_directory(game)}",
+                    f"{format_source_directory(game, topic=detect_source_topic(content))}",
                     mention_author=False,
                 )
             return
