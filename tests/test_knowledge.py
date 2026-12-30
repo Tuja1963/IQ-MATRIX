@@ -285,6 +285,31 @@ class KnowledgeTests(unittest.TestCase):
         self.assertIn("Pionier", match.entry["answer"])
 
 
+    def test_cold_war_campaign_question_uses_campaign_entry(self):
+        entries = load_entries()
+        match = search_knowledge(
+            "Wie ändere ich den Schwierigkeitsgrad in der Cold War Kampagne?",
+            entries,
+            "Call of Duty: Black Ops Cold War",
+        )
+        self.assertIsNotNone(match)
+        self.assertEqual(match.entry["id"], "cold-war-campaign-basics")
+        self.assertIn("Pausenmenü", match.entry["answer"])
+        self.assertIn("Nowhere Left to Run", match.entry["answer"])
+
+    def test_mw3_open_combat_question_uses_campaign_entry(self):
+        entries = load_entries()
+        match = search_knowledge(
+            "Wie funktionieren die Open Combat Missions in MW3?",
+            entries,
+            "Call of Duty: Modern Warfare III",
+        )
+        self.assertIsNotNone(match)
+        self.assertEqual(match.entry["id"], "mw3-campaign-open-combat")
+        self.assertIn("mehrere Wege", match.entry["answer"])
+        self.assertIn("Ausrüstung", match.entry["answer"])
+
+
     def test_common_follow_up_phrasings_route_to_specific_entries(self):
         entries = load_entries()
         cases = [
