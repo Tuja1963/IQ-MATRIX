@@ -503,28 +503,6 @@
     "source_type": "Guild-Wars-2-Wiki"
   },
   {
-    "id": "fs25-production-chains",
-    "game": "Farming Simulator 25",
-    "aliases": [
-      "fs25",
-      "ls25",
-      "farming simulator 25",
-      "landwirtschafts simulator 25"
-    ],
-    "keywords": [
-      "produktionsketten",
-      "sägewerk bretter",
-      "holz bretter möbel",
-      "erzeugnisse weiterverarbeiten",
-      "fabrik produktion",
-      "wie funktionieren produktionsketten in fs25",
-      "produktionsketten im farming simulator 25"
-    ],
-    "answer": "In FS25 kannst du Ernten und Rohstoffe in Fabriken weiterverarbeiten, statt sie direkt zu verkaufen. Ein Beispiel: Das Sägewerk macht aus angelieferten Baumstämmen Bretter; die Schreinerei kann daraus Möbel herstellen. Eigene Produktionsstätten kaufst oder platzierst du über das Baumenü, sofern du das nötige Geld hast.",
-    "source": "https://manuals.giants-software.com/Farming_Simulator_25/Basegame/lang/en/FS25-manual_EN.pdf#page=18",
-    "source_type": "Offizielles GIANTS-Handbuch"
-  },
-  {
     "id": "gta-bunker",
     "game": "GTA Online",
     "aliases": [
@@ -982,26 +960,6 @@
     "source_type": "Offizielles GIANTS-Handbuch"
   },
   {
-    "id": "fs25-field-work",
-    "game": "Farming Simulator 25",
-    "aliases": [
-      "fs25",
-      "ls25",
-      "farming simulator 25",
-      "landwirtschafts simulator 25"
-    ],
-    "keywords": [
-      "feld bearbeiten",
-      "ackerbau ablauf",
-      "säen düngen ernten",
-      "feldarbeit reihenfolge",
-      "unkraut steine kalk pflügen"
-    ],
-    "answer": "Bei der Feldarbeit in FS25 richten sich die Arbeitsschritte nach Feldzustand und Fruchtart. Prüfe zuerst die Feldinformationen und den Aussaatkalender. Je nach Bedarf folgen Bodenbearbeitung, Säen oder Pflanzen, Düngen und Unkrautbekämpfung. Ernte mit einem passenden Mähdrescher und Schneidwerk und transportiere die Ernte anschließend zum Verkauf, Lager oder einer Produktionsstätte. Nicht jedes Feld benötigt vor jeder Aussaat alle Arbeitsschritte.",
-    "source": "https://manuals.giants-software.com/Farming_Simulator_25/Basegame/lang/en/FS25-manual_EN.pdf#page=11",
-    "source_type": "Offizielles GIANTS-Handbuch"
-  },
-  {
     "id": "fs25-production-chains-basics",
     "game": "Farming Simulator 25",
     "aliases": [
@@ -1015,7 +973,14 @@
       "produktionsketten wie funktionieren",
       "rohstoffe verarbeiten",
       "fabrik betreiben",
-      "sägewerk möbel"
+      "sägewerk möbel",
+      "produktionsketten",
+      "sägewerk bretter",
+      "holz bretter möbel",
+      "erzeugnisse weiterverarbeiten",
+      "fabrik produktion",
+      "wie funktionieren produktionsketten in fs25",
+      "produktionsketten im farming simulator 25"
     ],
     "answer": "Produktionsketten verwandeln Rohstoffe in höher verarbeitete Waren. Ein Sägewerk macht aus angelieferten Baumstämmen beispielsweise Bretter; eine Schreinerei kann daraus Möbel herstellen. Du kannst vorhandene Produktionsstätten nutzen oder eigene Fabriken über das Baumenü errichten, sofern du das nötige Geld und Land hast. Prüfe in der Produktionsübersicht, welche Rohstoffe eine Fabrik benötigt und welche Waren sie ausgibt.",
     "source": "https://manuals.giants-software.com/Farming_Simulator_25/Basegame/lang/en/FS25-manual_EN.pdf#page=18",
@@ -1114,7 +1079,12 @@
       "feld bestellen farming simulator 25",
       "muss ich pflügen fs25",
       "säen düngen ernten fs25",
-      "kalk unkraut steine fs25"
+      "kalk unkraut steine fs25",
+      "feld bearbeiten",
+      "ackerbau ablauf",
+      "säen düngen ernten",
+      "feldarbeit reihenfolge",
+      "unkraut steine kalk pflügen"
     ],
     "answer": "Prüfe zuerst den Feldstatus und den Aussaatkalender. Meist reicht **Kultivieren vor dem Säen** – Pflügen ist nicht vor jeder Aussaat nötig, wird aber nach bestimmten Ernten und bei entsprechendem Feldstatus erforderlich. Säe mit einer zum Feldfrucht passenden Sämaschine oder Pflanzmaschine, dünge mindestens einmal pro Wachstumszyklus und bekämpfe Unkraut möglichst früh. Kalk ist laut Feldinfo regelmäßig nötig; Steine kannst du je nach Größe walzen oder mit einem Steinsammler entfernen.",
     "source": "https://manuals.giants-software.com/Farming_Simulator_25/Basegame/lang/en/FS25-manual_EN.pdf#page=11",
@@ -1144,5 +1114,83 @@
     "answer": "Für den **Diamond-Casino-Heist** brauchst du eine Spielhalle (Arcade), in der du die Planung startest. Du entscheidest dich für einen von drei Ansätzen: **Aggressiv**, **Der große Coup** oder **Still und leise**. Danach erledigst du die passenden Vorbereitungen, um Ausrüstung und Zugangsmöglichkeiten für das Finale zu beschaffen. Zusätzliche Vorbereitungen und eine passende Crew können den Überfall erleichtern; die konkrete Planung richtet sich nach dem gewählten Ansatz.",
     "source": "https://support.rockstargames.com/articles/4OEcGkGmIzcLWeuIAjkgiJ/gtav-title-update-1-49-notes-ps4-xbox-one-pc",
     "source_type": "Offizielle Rockstar-Information (Update 1.49)"
+  },
+  {
+    "id": "gw2-dodging-basics",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2"
+    ],
+    "keywords": [
+      "wie weiche ich angriffen aus",
+      "ausweichen gw2",
+      "ausweichen guild wars 2",
+      "ausdauer ausweichen",
+      "wie funktioniert ausweichen",
+      "ausweichen in gw2"
+    ],
+    "answer": "**Ausweichen** gibt dir kurzzeitig eine Ausweichphase, in der gegnerische Angriffe dich nicht treffen. Standardmäßig nutzt du dafür **V** oder tippst eine Bewegungstaste zweimal; die Tastenbelegung kannst du ändern. Ein Ausweichmanöver kostet **50 Ausdauer**. Mit dem normalen Vorrat von 100 Ausdauer kannst du daher zweimal direkt hintereinander ausweichen; danach muss sich die Ausdauer regenerieren.",
+    "source": "https://wiki.guildwars2.com/wiki/Dodge",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki; von der Spielergemeinschaft gepflegt)"
+  },
+  {
+    "id": "gw2-downed-state",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2"
+    ],
+    "keywords": [
+      "was passiert wenn ich in gw2 sterbe",
+      "kampfunfähig gw2",
+      "downstate",
+      "downed state",
+      "wiederbeleben gw2",
+      "am boden gw2",
+      "wie werde ich in gw2 wiederbelebt"
+    ],
+    "answer": "Wenn deine Lebenspunkte im Kampf auf null fallen, bist du zunächst **angeschlagen** (Downed State) und nicht sofort besiegt. Du erhältst eigene Angeschlagenen-Fertigkeiten und kannst dich mit der Fertigkeit **Bandage** selbst versorgen. Gruppenmitglieder können dich durch Interaktion wiederbeleben. Sinkt dein Angeschlagenen-Lebensbalken auf null, bist du besiegt und musst von anderen wiederbelebt werden oder zu einem Wegpunkt zurückkehren. Du kannst außerdem durch das Besiegen eines Gegners wieder aufstehen (Rally).",
+    "source": "https://wiki.guildwars2.com/wiki/Downed",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki; von der Spielergemeinschaft gepflegt)"
+  },
+  {
+    "id": "fs25-crop-calendar-seasons",
+    "game": "Farming Simulator 25",
+    "aliases": [
+      "fs25",
+      "farming simulator 25"
+    ],
+    "keywords": [
+      "aussaatkalender fs25",
+      "wann kann ich pflanzen fs25",
+      "erntezeiten fs25",
+      "jahreszeiten farming simulator 25",
+      "saisonales wachstum fs25",
+      "wachstum ausschalten fs25",
+      "wann säe ich welche frucht fs25"
+    ],
+    "answer": "Der **Aussaatkalender** zeigt dir für jede Feldfrucht, in welchen Monaten du sie säen und ernten kannst. Die Jahreszeiten beeinflussen außerdem die Verkaufspreise. Wenn du ohne saisonale Einschränkungen spielen möchtest, kannst du **Saisonales Wachstum** in den Spieleinstellungen deaktivieren. Prüfe den Kalender vor der Aussaat – sonst kann es passieren, dass du außerhalb des passenden Zeitfensters säst.",
+    "source": "https://manuals.giants-software.com/Farming_Simulator_25/Basegame/lang/en/FS25-manual_EN.pdf#page=13",
+    "source_type": "Offizielles GIANTS-Handbuch"
+  },
+  {
+    "id": "fs25-weather-harvest",
+    "game": "Farming Simulator 25",
+    "aliases": [
+      "fs25",
+      "farming simulator 25"
+    ],
+    "keywords": [
+      "warum kann ich bei regen nicht ernten fs25",
+      "ernte bei regen fs25",
+      "wettervorhersage fs25",
+      "hagel tornado fs25",
+      "unwetter farming simulator 25",
+      "wetter feldschaden fs25"
+    ],
+    "answer": "Bei **Regen oder Schnee** kannst du deine Feldfrüchte nicht ernten; warte, bis das Wetter wieder aufklart. Behalte die Wetteranzeige im HUD im Blick. In bestimmten Jahreszeiten können außerdem Hagel und Tornados auftreten und Felder oder draußen gelagerte Ballen beschädigen. Kontrolliere nach einem Unwetter deine Felder und die gelagerten Ballen.",
+    "source": "https://manuals.giants-software.com/Farming_Simulator_25/Basegame/lang/en/FS25-manual_EN.pdf#page=13",
+    "source_type": "Offizielles GIANTS-Handbuch"
   }
 ]
