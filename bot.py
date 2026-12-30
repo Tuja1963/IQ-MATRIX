@@ -28,9 +28,36 @@ class IQMatrixBot(commands.Bot):
         self.context = ContextStore(database_path)
 
     async def safe_reply(self, message: discord.Message, content: str, **kwargs) -> bool:
-        """Send a reply without letting missing permissions break message handling."""
+        """Send long replies in Discord-safe chunks (max. 1900 characters each)."""
+        limit = 1900
+        chunks = []
+        remaining = content
+
+        while remaining:
+            if len(remaining) <= limit:
+                chunks.append(remaining)
+                break
+
+            split_at = remaining.rfind("\\n", 0, limit + 1)
+            if split_at <= 0:
+                split_at = remaining.rfind(" ", 0, limit + 1)
+            if split_at <= 0:
+                split_at = limit
+
+            chunks.append(remaining[:split_at].rstrip())
+            remaining = remaining[split_at:].lstrip()
+
+        if not chunks:
+            chunks = [""]
+
         try:
-            await message.reply(content, **kwargs)
+            await message.reply(chunks[0], **kwargs)
+            follow_up_kwargs = {
+                key: value for key, value in kwargs.items()
+                if key != "mention_author"
+            }
+            for chunk in chunks[1:]:
+                await message.channel.send(chunk, **follow_up_kwargs)
             return True
         except discord.Forbidden:
             log.error("Keine Berechtigung zum Antworten in Kanal %s.", message.channel.id)
