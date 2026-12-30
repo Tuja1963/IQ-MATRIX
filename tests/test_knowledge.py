@@ -272,6 +272,19 @@ class KnowledgeTests(unittest.TestCase):
         self.assertIn("Weste", match.entry["answer"])
 
 
+    def test_bf6_vehicle_question_uses_vehicle_guide(self):
+        entries = load_entries()
+        match = search_knowledge(
+            "Wie kann ich in Battlefield 6 Fahrzeuge anpassen?",
+            entries,
+            "Battlefield 6",
+        )
+        self.assertIsNotNone(match)
+        self.assertEqual(match.entry["id"], "bf6-vehicles-basics")
+        self.assertIn("Ausrüstungen > Fahrzeuge", match.entry["answer"])
+        self.assertIn("Pionier", match.entry["answer"])
+
+
     def test_common_follow_up_phrasings_route_to_specific_entries(self):
         entries = load_entries()
         cases = [
