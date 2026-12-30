@@ -8,7 +8,7 @@ from discord.ext import commands
 from config import load_config
 from database import ContextStore
 from gw2_items import fetch_item_details, format_item_results, load_item_index, search_items, extract_item_query
-from knowledge import detect_game, find_entry, format_follow_up, is_follow_up, load_entries, search_knowledge
+from knowledge import detect_game, find_entry, format_follow_up, is_bare_game_name, is_follow_up, load_entries, search_knowledge
 from knowledge.sources import detect_source_topic, format_source_directory
 from source_research import format_live_results, search_live_sources
 from steam_news import fetch_latest_news
@@ -182,7 +182,7 @@ class IQMatrixBot(commands.Bot):
 
         if match is None:
             try:
-                live_results = await search_live_sources(game, content)
+                live_results = [] if is_bare_game_name(content, game, self.entries) else await search_live_sources(game, content)
             except (aiohttp.ClientError, TimeoutError, ValueError):
                 log.exception("Live-Recherche für %s fehlgeschlagen.", game)
                 live_results = []
