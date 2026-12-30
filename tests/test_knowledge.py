@@ -247,6 +247,31 @@ class KnowledgeTests(unittest.TestCase):
         self.assertEqual(match.entry["id"], "mw3-zombies-schematic-basics")
 
 
+    def test_cold_war_multiplayer_loadout_question_uses_loadout_entry(self):
+        entries = load_entries()
+        match = search_knowledge(
+            "Wie erstelle ich ein Loadout in Cold War Multiplayer?",
+            entries,
+            "Call of Duty: Black Ops Cold War",
+        )
+        self.assertIsNotNone(match)
+        self.assertEqual(match.entry["id"], "cold-war-multiplayer-loadouts")
+        self.assertIn("Create-a-Class", match.entry["answer"])
+        self.assertIn("Rang 4", match.entry["answer"])
+
+    def test_mw3_multiplayer_loadout_question_uses_loadout_entry(self):
+        entries = load_entries()
+        match = search_knowledge(
+            "Wie baue ich ein Multiplayer-Loadout in MW3?",
+            entries,
+            "Call of Duty: Modern Warfare III",
+        )
+        self.assertIsNotNone(match)
+        self.assertEqual(match.entry["id"], "mw3-multiplayer-loadouts")
+        self.assertIn("Spielerstufe 4", match.entry["answer"])
+        self.assertIn("Weste", match.entry["answer"])
+
+
     def test_common_follow_up_phrasings_route_to_specific_entries(self):
         entries = load_entries()
         cases = [
