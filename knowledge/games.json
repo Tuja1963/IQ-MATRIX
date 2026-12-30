@@ -569,5 +569,31 @@
     "answer": "Assault ist in Battlefield 6 auf den Vorstoß und das Durchbrechen gegnerischer Linien ausgelegt. Die Klasse setzt auf erhöhte Beweglichkeit, kann eine zusätzliche Primärwaffe mitführen und nutzt unter anderem den Adrenalininjektor. Ein Squad Beacon kann außerdem einen günstigen Wiedereinstiegspunkt für dein Team schaffen.",
     "source": "https://www.ea.com/games/battlefield/battlefield-6/features/classes",
     "source_type": "Offizielle EA-Klassenübersicht"
+  },
+  {
+    "id": "gta-casino-heist-access-cards",
+    "game": "GTA Online",
+    "aliases": [
+      "gta online",
+      "gtao",
+      "gta 5 online",
+      "gta v online"
+    ],
+    "keywords": [
+      "zugangskarte für den casino heist",
+      "zugangskarten casino heist",
+      "schlüsselkarte casino heist",
+      "schlüsselkarten casino heist",
+      "casino heist zugangskarte",
+      "casino heist schlüsselkarte",
+      "security pass casino",
+      "vault keycards",
+      "tresor schlüsselkarten",
+      "karten für den tresor",
+      "karten für den casino tresor"
+    ],
+    "answer": "Beim Diamond-Casino-Heist gibt es zwei verschiedene Kartenarten: Die **Tresor-Schlüsselkarten (Vault Keycards)** holst du über die Vorbereitungsmission am Heist-Brett. Dabei fährst du mit dem Gefangenentransporter ins Bolingbroke-Gefängnis und stiehlst die Karten von einem Wachmann im Wachturm. Diese Karten brauchst du beim Finale, um gemeinsam die Sicherheitsschleuse zum Tresor zu öffnen.\\n\\nZusätzlich gibt es den **Security Pass** für Türen im Casino. Wähle dafür am Vorbereitungsbrett unten rechts die Mission „Security Pass“ und stelle – wenn möglich – auf **Level 2** um. Je nach Variante suchst du den Croupier auf einer Party oder holst die Karte beim Leichenbeschauer aus der Gerichtsmedizin. Level 2 öffnet mehr Sicherheitstüren und erspart mehrere Hacking-Minispiele.\\n\\nKurz gesagt: Für den Tresor brauchst du die Vault Keycards; für viele Türen im Casino ist der Level-2-Security-Pass hilfreich.",
+    "source": "https://www.gtabase.com/gta-online/jobs/the-diamond-casino-heist-preparations",
+    "source_type": "GTA Online Community-Spielguide"
   }
 ]
