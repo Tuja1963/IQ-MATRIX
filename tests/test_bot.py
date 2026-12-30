@@ -98,7 +98,10 @@ class BotRoutingTests(unittest.IsolatedAsyncioTestCase):
     async def test_unknown_question_does_not_invent_answer(self):
         bot = self.make_bot()
         message = make_message("Wie besiege ich den geheimen Endboss in GW2?")
-        await bot.on_message(message)
+        with patch("bot.search_live_sources", new_callable=AsyncMock) as live_search:
+            live_search.return_value = []
+            await bot.on_message(message)
+        live_search.assert_awaited_once_with("Guild Wars 2", "Wie besiege ich den geheimen Endboss in GW2?")
         message.reply.assert_awaited_once()
         reply = message.reply.await_args.args[0]
         self.assertIn("keinen geprüften Eintrag", reply)
@@ -117,12 +120,34 @@ class BotRoutingTests(unittest.IsolatedAsyncioTestCase):
         self.assertIn("vier Bestandteile", message.reply.await_args.args[0])
         await bot.close()
 
+    async def test_unknown_gw2_question_uses_live_research_results(self):
+        bot = self.make_bot()
+        question = "Wie bekomme ich den Greif in GW2?"
+        message = make_message(question)
+        results = [{
+            "title": "Greif",
+            "excerpt": "Der Greif ist ein Reittier.",
+            "url": "https://wiki-de.guildwars2.com/wiki/Greif",
+            "source": "Guild Wars 2 Wiki (Deutsch)",
+            "source_type": "Community-Wiki",
+        }]
+        with patch("bot.search_live_sources", new_callable=AsyncMock) as live_search:
+            live_search.return_value = results
+            await bot.on_message(message)
+        live_search.assert_awaited_once_with("Guild Wars 2", question)
+        reply = message.reply.await_args.args[0]
+        self.assertIn("Live-Recherche", reply)
+        self.assertIn("Community-Wiki", reply)
+        self.assertIn("Der Greif ist ein Reittier", reply)
+        await bot.close()
+
     async def test_bare_gw2_name_does_not_trigger_item_search(self):
         bot = self.make_bot()
         message = make_message("Guild Wars 2")
-        with patch("bot.search_items") as item_search:
+        with patch("bot.search_items") as item_search, patch("bot.search_live_sources", new_callable=AsyncMock) as live_search:
             await bot.on_message(message)
         item_search.assert_not_called()
+        live_search.assert_not_awaited()
         message.reply.assert_awaited_once()
         self.assertIn("keinen geprüften Eintrag", message.reply.await_args.args[0])
         await bot.close()
