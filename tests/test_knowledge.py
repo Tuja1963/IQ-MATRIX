@@ -353,6 +353,24 @@ class KnowledgeTests(unittest.TestCase):
         self.assertIn("Regen oder Schnee", match.entry["answer"])
 
 
+    def test_every_knowledge_entry_has_at_least_one_retrievable_keyword(self):
+        entries = load_entries()
+        unreachable = []
+        for entry in entries:
+            reachable = any(
+                (match := search_knowledge(keyword, entries, entry["game"])) is not None
+                and match.entry["id"] == entry["id"]
+                for keyword in entry["keywords"]
+            )
+            if not reachable:
+                unreachable.append(entry["id"])
+        self.assertEqual(
+            unreachable,
+            [],
+            "Diese Einträge lassen sich mit keinem ihrer eigenen Suchbegriffe gezielt finden.",
+        )
+
+
 class SteamNewsTests(unittest.TestCase):
     def test_all_supported_games_have_the_expected_steam_app_ids(self):
         self.assertEqual(STEAM_APP_IDS, {
