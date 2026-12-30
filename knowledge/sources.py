@@ -80,4 +80,4 @@ def format_source_directory(game: str, limit: int = 3) -> str:
         label = "Offiziell" if source["type"].startswith("official") else "Community"
         lines.append(f"• [{label}] {source['label']}: {source['url']}")
     lines.append("Diese Links sind Recherchequellen; für diese Frage wurde dort noch keine Live-Suche durchgeführt.")
-    return "\\n".join(lines)
+    return "\n".join(lines)
