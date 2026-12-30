@@ -2315,5 +2315,35 @@
     "answer": "Die **Himmelsschuppe** lässt sich auf zwei Wegen accountweit freischalten. Einer der beiden Wege genügt für das Reittier; für zusätzliche Beherrschungslinien gelten eigene Voraussetzungen.\\n\\n**Schnellerer Weg – Secrets of the Obscure (SotO):** Schließe das Storykapitel „Hell Breaks Loose“ ab und trainiere in der Flugtraining-Beherrschung „Who Rescues Whom?“. Dadurch wird die Sammlung **A New Friend** freigeschaltet. Suche ein verlassenes Himmelsschuppen-Ei in **Himmelswacht-Archipel** oder **Amnytas**, bringe es zu Himmelsschuppen-Trainerin Dyanne am Beacon of Ages und schließe die drei Sammlungen **Skyscale Egg Infusions**, **Skyscale Growing Comforts** und **Skyscale Saddle Materials** ab. Trainiere außerdem **Rising Spirits** und sprich danach erneut mit Dyanne. Damit erhältst du die Himmelsschuppe für den Einsatz außerhalb der SotO-Karten.\\n\\n**Klassischer Weg – Living World Staffel 4:** Benötigt **Path of Fire** und Zugriff auf alle Episoden von Staffel 4. Schließe in Episode 4 „A Star to Guide Us“ das Kapitel **Legacy** und in Episode 6 „War Eternal“ das Kapitel **Descent** ab. Folge danach Gorriks Nachricht zur Skyscale Eyrie in **Drachensturz** und schließe die Himmelsschuppen-Sammlungen ab. Dieser Weg enthält mehrere Material- und Zeitbeschränkungen; mit maximal vier Pflegebeiträgen pro Tag dauert die Pflege-Sammlung mindestens drei Tage, insgesamt beträgt die minimale Wartezeit etwa **3 Tage und 8 Stunden**.\\n\\n**Wichtig:** Der SotO-Weg schaltet das Reittier frei, aber nicht die separate Beherrschungslinie der Living World Staffel 4. Dafür muss zusätzlich der klassische Staffel-4-Freischaltweg abgeschlossen werden. Die SotO-Flugtraining-Beherrschung ist davon getrennt.",
     "source": "https://wiki.guildwars2.com/wiki/Skyscale | https://wiki.guildwars2.com/wiki/A_New_Friend | https://wiki.guildwars2.com/wiki/Skyscale/Walkthrough | https://www.guildwars2.com/en/news/a-new-chapter-begins-in-guild-wars-2-secrets-of-the-obscure/",
     "source_type": "Guild Wars 2 Wiki; offizieller ArenaNet-Leitfaden"
+  },
+  {
+    "id": "gw2-beginner-profession",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "welche klasse für anfänger",
+      "welche klasse ist für anfänger geeignet",
+      "beste klasse für anfänger",
+      "anfänger klasse",
+      "anfängerklasse",
+      "welche profession für anfänger",
+      "welche profession ist leicht",
+      "einfachste klasse",
+      "einfachste profession",
+      "welche klasse soll ich wählen",
+      "welche klasse soll ich spielen",
+      "welche klasse ist leicht zu spielen",
+      "klasse für einsteiger",
+      "profession für einsteiger",
+      "guild wars 2 anfänger klasse",
+      "gw2 anfängerklasse"
+    ],
+    "answer": "Für den Einstieg in Guild Wars 2 sind vor allem drei Klassen (im Spiel: Professionen) gut geeignet:\\n\\n• **Waldläufer:** Eine gute erste Wahl, wenn du gern auf Abstand kämpfst. Dein Tiergefährte kämpft an deiner Seite und kann Gegner beschäftigen.\\n• **Nekromant:** Sehr verzeihend bei Fehlern. Er kann Diener beschwören und mit dem Todesschleier eine zusätzliche Lebensleiste nutzen.\\n• **Krieger:** Direkter, leicht verständlicher Kampfstil mit schwerer Rüstung und viel Lebenspunkten.\\n\\n**Meine Empfehlung:** Waldläufer für einen entspannten Einstieg mit Tiergefährten; Nekromant, wenn dir Überlebensfähigkeit besonders wichtig ist. Es gibt aber keine Pflichtklasse – nimm ruhig die Spielweise, die dir am meisten Spaß macht. Die gewählte Profession lässt sich später nicht einfach wechseln, daher kannst du die Klassen vor der Entscheidung auch im Charakter-Auswahlbildschirm ansehen.",
+    "source": "https://www.guildwars2.com/en/the-game/professions/ | https://hardstuck.gg/gw2/guides/introduction/creating-your-first-character/ | https://wiki.guildwars2.com/wiki/Profession",
+    "source_type": "Offizielle ArenaNet-Klassenübersicht; ergänzende Einsteigerhilfe und Guild Wars 2 Wiki"
   }
 ]
