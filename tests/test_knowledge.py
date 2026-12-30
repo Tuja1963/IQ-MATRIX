@@ -403,6 +403,69 @@ class KnowledgeTests(unittest.TestCase):
         )
 
 
+
+    def test_gw2_everyday_basics_are_retrievable(self):
+        entries = load_entries()
+        cases = [
+          [
+                    "Welche Hauptstadt hat das Volk der Asura?",
+                    "gw2-races-capitals"
+          ],
+          [
+                    "Wo starten die Sylvari?",
+                    "gw2-race-starting-areas"
+          ],
+          [
+                    "Welche Klassen gibt es in Guild Wars 2?",
+                    "gw2-professions-basics"
+          ],
+          [
+                    "Kann ich mein Volk später wechseln?",
+                    "gw2-character-race-choice"
+          ],
+          [
+                    "Was ist eine Heimatinstanz?",
+                    "gw2-home-instance"
+          ],
+          [
+                    "Was gibt es in Löwenstein?",
+                    "gw2-lions-arch-hub"
+          ],
+          [
+                    "Wie funktionieren Wegmarken?",
+                    "gw2-waypoints-travel"
+          ],
+          [
+                    "Wie fange ich mit Handwerk an?",
+                    "gw2-crafting-basics"
+          ],
+          [
+                    "Was ist der Unterschied zwischen exotischer und aufgestiegener Ausrüstung?",
+                    "gw2-equipment-basics"
+          ],
+          [
+                    "Was ist der Unterschied zwischen Heldenpunkten und Beherrschungspunkten?",
+                    "gw2-hero-points-vs-mastery"
+          ],
+          [
+                    "Was bringen Sprungrätsel?",
+                    "gw2-jumping-puzzles-purpose"
+          ],
+          [
+                    "Wie funktioniert der Kartenabschluss?",
+                    "gw2-map-exploration-basics"
+          ],
+          [
+                    "Wo finde ich geheime Höhlen und Mini-Dungeons?",
+                    "gw2-secret-areas-and-mini-dungeons"
+          ]
+]
+        for question, expected_id in cases:
+            with self.subTest(question=question):
+                match = search_knowledge(question, entries, "Guild Wars 2")
+                self.assertIsNotNone(match)
+                self.assertEqual(match.entry["id"], expected_id)
+
 class SteamNewsTests(unittest.TestCase):
     def test_all_supported_games_have_the_expected_steam_app_ids(self):
         self.assertEqual(STEAM_APP_IDS, {
