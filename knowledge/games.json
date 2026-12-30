@@ -118,7 +118,11 @@
       "gta online",
       "gtao",
       "gta 5 online",
-      "gta v online"
+      "gta v online",
+      "gta5",
+      "gta 5",
+      "gta v",
+      "grand theft auto online"
     ],
     "keywords": [
       "terrorbyte",
@@ -165,20 +169,27 @@
     ],
     "keywords": [
       "waffe",
+      "waffen",
+      "waldläufer",
+      "ranger",
+      "waldläufer waffen",
+      "waffen für waldläufer",
+      "waffen für ranger",
+      "welche waffe kann der waldläufer nutzen",
+      "welche waffen kann ich mit dem waldläufer nutzen",
+      "ranger weapon",
+      "langbogen",
+      "kurzbogen",
       "großschwert",
-      "schwert",
-      "bogen",
-      "dolch",
       "axt",
-      "stab",
-      "pistole",
-      "gewehr",
-      "waffe finden",
-      "waffe suchen"
+      "schwert",
+      "dolch",
+      "kriegshorn",
+      "fackel"
     ],
-    "answer": "Welche Waffe suchst du genau – und für welche Klasse? In GW2 hängt die Waffenwahl davon ab, welche Waffen deine Klasse verwenden kann. Mit Klassenname und Waffenart kann ich gezielter helfen.",
-    "source": "https://wiki.guildwars2.com/wiki/Weapon",
-    "source_type": "Community-Wiki"
+    "answer": "Der Waldläufer kann bereits ohne Elite-Spezialisierung **Langbogen, Kurzbogen, Großschwert, Schwert und Axt** nutzen. Als Nebenhand kommen außerdem Axt, Dolch, Fackel und Kriegshorn infrage. Weitere Waffen hängen von Freischaltungen ab: **Dolch als Haupthand** gehört zum Seelenwandler, **Hammer** zum Ungezähmten, **Stab** zum Druiden; mit passenden Erweiterungsfreischaltungen kommen unter anderem Streitkolben und Speer hinzu. Welche Kombination sinnvoll ist, hängt davon ab, ob du auf Distanz, im Nahkampf oder unterstützend spielen möchtest.",
+    "source": "https://wiki.guildwars2.com/wiki/Ranger",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
   },
   {
     "id": "cold-war-raygun",
@@ -329,7 +340,11 @@
       "gta online",
       "gtao",
       "gta 5 online",
-      "gta v online"
+      "gta v online",
+      "gta5",
+      "gta 5",
+      "gta v",
+      "grand theft auto online"
     ],
     "keywords": [
       "terrorbyte voraussetzung",
@@ -349,7 +364,11 @@
       "gta online",
       "gtao",
       "gta 5 online",
-      "gta v online"
+      "gta v online",
+      "gta5",
+      "gta 5",
+      "gta v",
+      "grand theft auto online"
     ],
     "keywords": [
       "lager im nachtclub",
@@ -536,7 +555,11 @@
       "gta online",
       "gtao",
       "gta 5 online",
-      "gta v online"
+      "gta v online",
+      "gta5",
+      "gta 5",
+      "gta v",
+      "grand theft auto online"
     ],
     "keywords": [
       "bunker kaufen",
@@ -577,7 +600,11 @@
       "gta online",
       "gtao",
       "gta 5 online",
-      "gta v online"
+      "gta v online",
+      "gta5",
+      "gta 5",
+      "gta v",
+      "grand theft auto online"
     ],
     "keywords": [
       "zugangskarte für den casino heist",
@@ -603,7 +630,11 @@
       "gta online",
       "gtao",
       "gta 5 online",
-      "gta v online"
+      "gta v online",
+      "gta5",
+      "gta 5",
+      "gta v",
+      "grand theft auto online"
     ],
     "keywords": [
       "actionfiguren",
@@ -629,7 +660,11 @@
       "gtao",
       "gta 5 online",
       "gta v online",
-      "gta5 online"
+      "gta5 online",
+      "gta5",
+      "gta 5",
+      "gta v",
+      "grand theft auto online"
     ],
     "keywords": [
       "anfänger gta online",
@@ -653,7 +688,11 @@
       "gtao",
       "gta 5 online",
       "gta v online",
-      "gta5 online"
+      "gta5 online",
+      "gta5",
+      "gta 5",
+      "gta v",
+      "grand theft auto online"
     ],
     "keywords": [
       "heist starten",
@@ -676,7 +715,11 @@
       "gtao",
       "gta 5 online",
       "gta v online",
-      "gta5 online"
+      "gta5 online",
+      "gta5",
+      "gta 5",
+      "gta v",
+      "grand theft auto online"
     ],
     "keywords": [
       "private sitzung",
@@ -698,7 +741,11 @@
       "gtao",
       "gta 5 online",
       "gta v online",
-      "gta5 online"
+      "gta5 online",
+      "gta5",
+      "gta 5",
+      "gta v",
+      "grand theft auto online"
     ],
     "keywords": [
       "diamond casino heist starten",
@@ -719,7 +766,11 @@
       "gtao",
       "gta 5 online",
       "gta v online",
-      "gta5 online"
+      "gta5 online",
+      "gta5",
+      "gta 5",
+      "gta v",
+      "grand theft auto online"
     ],
     "keywords": [
       "cayo perico starten",
@@ -1025,5 +1076,131 @@
     "answer": "Produktionsketten verwandeln Rohstoffe in höher verarbeitete Waren. Ein Sägewerk macht aus angelieferten Baumstämmen beispielsweise Bretter; eine Schreinerei kann daraus Möbel herstellen. Du kannst vorhandene Produktionsstätten nutzen oder eigene Fabriken über das Baumenü errichten, sofern du das nötige Geld und Land hast. Prüfe in der Produktionsübersicht, welche Rohstoffe eine Fabrik benötigt und welche Waren sie ausgibt.",
     "source": "https://manuals.giants-software.com/Farming_Simulator_25/Basegame/lang/en/FS25-manual_EN.pdf#page=18",
     "source_type": "Offizielles GIANTS-Handbuch"
+  },
+  {
+    "id": "gw2-ranger-weapons",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "waldläufer waffen",
+      "ranger waffen",
+      "waffen waldläufer gw2",
+      "welche waffen hat der ranger",
+      "ranger langbogen kurzbogen",
+      "waldläufer langbogen"
+    ],
+    "answer": "Der Waldläufer ist besonders vielseitig: Der **Langbogen** eignet sich für große Reichweite, der **Kurzbogen** für bewegliches Kämpfen mit Zuständen und das **Großschwert** für den Nahkampf. Schwert und Axt sind ebenfalls Grundwaffen; Dolch, Stab, Hammer, Streitkolben und Speer setzen je nach Waffe eine Elite-Spezialisierung, Erweiterung oder zusätzliche Freischaltung voraus. Die Waffe verändert die ersten fünf Fertigkeiten deiner Fertigkeitenleiste.",
+    "source": "https://wiki.guildwars2.com/wiki/Ranger",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "cold-war-zombies-getting-started",
+    "game": "Call of Duty: Black Ops Cold War",
+    "aliases": [
+      "cold war",
+      "black ops cold war",
+      "bo cold war",
+      "cod cold war"
+    ],
+    "keywords": [
+      "cold war zombies anfangen",
+      "zombies einstieg cold war",
+      "strom einschalten zombies",
+      "pack a punch cold war",
+      "wie überlebe ich cold war zombies"
+    ],
+    "answer": "Auf den klassischen rundenbasierten Karten **Die Maschine, Firebase Z und Mauer der Toten** ist das Einschalten des Stroms ein wichtiges frühes Ziel. Danach erreichst du unter anderem Perk-Automaten und das Arsenal; mit Essence öffnest du Wege und Barrieren und kannst deine Ausrüstung verbessern. Nutze die Minikarte, um Pack-a-Punch, Mystery Box und andere Stationen zu finden. Für den Einstieg sind Überlebens-Perks wie Jugger-Nog und Quick Revive hilfreich.",
+    "source": "https://www.callofduty.com/blog/2021/07/black-ops-cold-war-zombies-mauer-der-toten-tips",
+    "source_type": "Offizieller Call-of-Duty-Leitfaden"
+  },
+  {
+    "id": "mw3-zombies-schematic-basics",
+    "game": "Call of Duty: Modern Warfare III",
+    "aliases": [
+      "mw3",
+      "modern warfare 3",
+      "modern warfare iii",
+      "cod mw3"
+    ],
+    "keywords": [
+      "mw3 zombies schematics",
+      "bauplan dauerhaft freischalten",
+      "schematic herstellen",
+      "bauplan crafting freischalten",
+      "bauplan extrahieren mw3"
+    ],
+    "answer": "Ein **Schematic (Bauplan)** schaltet die Herstellung des zugehörigen Gegenstands außerhalb eines Einsatzes frei. Dafür musst du den Bauplan erfolgreich extrahieren; ein bloßer Fund während des Einsatzes reicht nicht. Nach dem Herstellen eines Verbrauchsgegenstands läuft eine eigene Abklingzeit, bevor du ihn erneut craften kannst. Acquisitions musst du ebenfalls erfolgreich extrahieren, wenn du sie für einen späteren Einsatz behalten möchtest.",
+    "source": "https://www.callofduty.com/guides/zombies/call-of-duty-guides-modern-warfare-zombies-overview-and-lore",
+    "source_type": "Offizieller Activision-Spielguide"
+  },
+  {
+    "id": "bf6-weapon-class-rules",
+    "game": "Battlefield 6",
+    "aliases": [
+      "battlefield 6",
+      "bf6",
+      "battlefield six"
+    ],
+    "keywords": [
+      "bf6 waffen klassen",
+      "waffenklassen battlefield 6",
+      "geschlossene waffen",
+      "offene waffen",
+      "signature weapon",
+      "klassenwaffe bf6"
+    ],
+    "answer": "In Battlefield 6 hängt die Waffenauswahl auch von der Playlist-Regel ab. In **Closed-Weapon-Erlebnissen** ist die Signaturwaffe an die Klasse gebunden; zusätzlich stehen klassenübergreifend bestimmte Waffentypen wie Karabiner, DMRs und Schrotflinten zur Verfügung. In Open-Weapon-Erlebnissen ist die Auswahl freier. Jede Klasse hat außerdem eigene Loadouts mit Gadgets, Trainingspfad und Granate.",
+    "source": "https://www.ea.com/games/battlefield/battlefield-6/news/loadout-creation-and-weapon-classes",
+    "source_type": "Offizieller EA-Leitfaden"
+  },
+  {
+    "id": "fs25-fieldwork-basics",
+    "game": "Farming Simulator 25",
+    "aliases": [
+      "fs25",
+      "ls25",
+      "farming simulator 25",
+      "landwirtschafts simulator 25"
+    ],
+    "keywords": [
+      "feldarbeit reihenfolge fs25",
+      "feld bestellen farming simulator 25",
+      "muss ich pflügen fs25",
+      "säen düngen ernten fs25",
+      "kalk unkraut steine fs25"
+    ],
+    "answer": "Prüfe zuerst den Feldstatus und den Aussaatkalender. Meist reicht **Kultivieren vor dem Säen** – Pflügen ist nicht vor jeder Aussaat nötig, wird aber nach bestimmten Ernten und bei entsprechendem Feldstatus erforderlich. Säe mit einer zum Feldfrucht passenden Sämaschine oder Pflanzmaschine, dünge mindestens einmal pro Wachstumszyklus und bekämpfe Unkraut möglichst früh. Kalk ist laut Feldinfo regelmäßig nötig; Steine kannst du je nach Größe walzen oder mit einem Steinsammler entfernen.",
+    "source": "https://manuals.giants-software.com/Farming_Simulator_25/Basegame/lang/en/FS25-manual_EN.pdf#page=11",
+    "source_type": "Offizielles GIANTS-Handbuch"
+  },
+  {
+    "id": "gta-casino-heist-overview",
+    "game": "GTA Online",
+    "aliases": [
+      "gta online",
+      "gtao",
+      "gta 5 online",
+      "gta v online",
+      "gta5",
+      "gta 5",
+      "gta v",
+      "grand theft auto online"
+    ],
+    "keywords": [
+      "casino heist erklären",
+      "diamond casino heist",
+      "casinoüberfall starten",
+      "casino heist voraussetzung",
+      "casino heist arcade",
+      "casino heist ansätze",
+      "aggressiv big con still und leise"
+    ],
+    "answer": "Für den **Diamond-Casino-Heist** brauchst du eine Spielhalle (Arcade), in der du die Planung startest. Du entscheidest dich für einen von drei Ansätzen: **Aggressiv**, **Der große Coup** oder **Still und leise**. Danach erledigst du die passenden Vorbereitungen, um Ausrüstung und Zugangsmöglichkeiten für das Finale zu beschaffen. Zusätzliche Vorbereitungen und eine passende Crew können den Überfall erleichtern; die konkrete Planung richtet sich nach dem gewählten Ansatz.",
+    "source": "https://support.rockstargames.com/articles/4OEcGkGmIzcLWeuIAjkgiJ/gtav-title-update-1-49-notes-ps4-xbox-one-pc",
+    "source_type": "Offizielle Rockstar-Information (Update 1.49)"
   }
 ]
