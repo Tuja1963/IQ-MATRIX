@@ -2259,5 +2259,34 @@
     "answer": "Welche GW2-Karte sinnvoll ist, hängt davon ab, was du suchst: **Silberwüste** – RIBA-Eventrunde und Banditenwappen. **Aurisches Becken** – Tarir-/Octovine-Meta und Aurillium. **Verschlungene Tiefen** – Chak-Gerent-Meta, Ley-Linien-Kristalle und Chak-Eier. **Drachensturz** – große Meta-Kette, Nebelgeborene Motes und Flüchtige Magie. **Küste des Sandgepeitschten Meeres (Drizzlewood Coast)** – lange Süd-/Nord-Meta, Kriegsvorräte und Charr-Auszeichnungen. **Bjora-Marschen** – Drakkar und Ewige Eisscherben. **Bitterfrost-Grenzland** – Winterbeeren, unter anderem für aufgestiegenen Schmuck. Das ist eine Orientierung, keine Rangliste: Für konkrete Ausrüstung zuerst prüfen, welche Kartenwährung und welcher Händler den benötigten Gegenstand anbieten. Wenn du sagst, welches Ziel du hast – etwa Gold, eine bestimmte Währung, Schmuck, Materialien oder ein Meta-Event – kann IQ MATRIX die passende Karte gezielter nennen.",
     "source": "https://wiki.guildwars2.com/wiki/Silverwastes ; https://wiki.guildwars2.com/wiki/Octovine ; https://wiki.guildwars2.com/wiki/Legendary_Chak_Gerent ; https://wiki.guildwars2.com/wiki/Dragonfall ; https://wiki.guildwars2.com/wiki/Drizzlewood_Coast ; https://wiki.guildwars2.com/wiki/Eternal_Ice_Shard ; https://wiki.guildwars2.com/wiki/Bitterfrost_Frontier",
     "source_type": "Guild Wars 2 Wiki (Karten-Metas, Währungen und Kartenbelohnungen)"
+  },
+  {
+    "id": "gw2-hidden-areas-concrete-entrances",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "geheime höhlen",
+      "versteckte höhlen",
+      "geheime eingänge",
+      "mini dungeon eingang",
+      "wo ist vexas labor",
+      "vexas lab",
+      "forsaken fortune",
+      "verlassene hallen",
+      "verborgener garten",
+      "hidden garden",
+      "valdhertz grüfte",
+      "valdhertz crypts",
+      "geheime gebiete",
+      "versteckte bereiche",
+      "zugang rätsel"
+    ],
+    "answer": "Konkrete versteckte Orte in Guild Wars 2 und ihre Zugänge:\\n\\n• Vexas Labor – Feuerherzhügel: Vom Wegpunkt Breaktooth nach Westen über Sloven Pitch in Richtung Aussichtspunkt Sloven Pitch. Dort in der Lavawand nach einer Höhle suchen; der Eingang liegt am Ursprung des Lavastroms hinter holografischen Plattformen. Im Labor gibt es Sprung- und Teleport-Rätsel sowie einen Boss. Gleiten und Reittiere sind im Labor nicht nutzbar.\\n\\n• Forsaken Fortune / Verlassene Hallen – Klippen der Dämmerung: Vom Wegpunkt Wyrmblut westwärts über den Wyrmblut-See zur versiegelten Zwergentür. Danach nach Travelenhof im Nordosten zu Gerrvid, die drei Bücher vor ihm lesen und erneut mit ihm sprechen. Anschließend das Ereignis starten und Gerrvid zurück zur Tür eskortieren. Erst dann öffnet er den Zugang.\\n\\n• Verborgener Garten – Mahlstromgipfel: Das Gebiet Dierdres Steige ist nicht normal erreichbar. Einen der vier Elementarhüter besiegen: Erde bei der Richtwert-Wegmarke, Licht nahe der Avernan-Wegmarke, Wellen nahe der Oxbow-Insel-Wegmarke oder Wind nahe der Irwin-Insel-Wegmarke. Danach erscheint kurz ein rätselhaftes Portal, das in den Verborgenen Garten führt.\\n\\n• Valdhertz-Grüfte – Echowald: Zuerst den versteckten Erfolg Kryptensucher abschließen. Dafür mit Gelehrter Jieun sprechen, die drei Bernsteinschlüsselsteine im Echowald untersuchen und zu ihr zurückkehren. Danach nördlich vom Mori-Dorf durch das Sumpfgebiet zur Uralten Laterne am Eingang gehen und mit ihr interagieren.\\n\\nWenn jemand nach einem geheimen Eingang fragt, zuerst Karte und Ortsnamen ermitteln. Manche Zugänge sind Höhlen, andere werden erst durch Ereignisse oder Erfolge freigeschaltet. Für die genaue Kartenposition kann im Spiel /wiki gefolgt vom Ortsnamen verwendet werden.",
+    "source": "https://wiki.guildwars2.com/wiki/Mini-dungeon | https://wiki-en.guildwars2.com/wiki/Vexa%27s_Lab | https://wiki-en.guildwars2.com/wiki/Forsaken_Fortune | https://wiki-de.guildwars2.com/wiki/Verborgener_Garten | https://wiki.guildwars2.com/wiki/Cryptseeker",
+    "source_type": "Guild Wars 2 Wiki"
   }
 ]
