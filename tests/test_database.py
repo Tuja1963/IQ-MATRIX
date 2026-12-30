@@ -18,7 +18,18 @@ class ContextStorePersistenceTests(unittest.TestCase):
             after_restart = ContextStore(database_path)
             self.assertEqual(
                 after_restart.get(123, 456),
-                {"game": "Guild Wars 2", "entry_id": "gw2-sunrise"},
+                {"game": "Guild Wars 2", "entry_id": "gw2-sunrise", "pending_question": None},
+            )
+
+    def test_pending_question_survives_restart_and_old_database_migrates(self):
+        with tempfile.TemporaryDirectory() as directory:
+            database_path = str(Path(directory) / "iq_matrix.sqlite3")
+            store = ContextStore(database_path)
+            store.save(123, 456, None, None, pending_question="Erkläre den Casino Heist")
+            after_restart = ContextStore(database_path)
+            self.assertEqual(
+                after_restart.get(123, 456)["pending_question"],
+                "Erkläre den Casino Heist",
             )
 
     def test_context_is_separated_by_channel_and_user(self):
