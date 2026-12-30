@@ -201,6 +201,20 @@ class KnowledgeTests(unittest.TestCase):
         self.assertEqual(match.entry["id"], "mw3-zombies-schematic-basics")
 
 
+    def test_common_follow_up_phrasings_route_to_specific_entries(self):
+        entries = load_entries()
+        cases = [
+            ("Wie verbessere ich meine Fähigkeiten in Cold War Zombies?", "Call of Duty: Black Ops Cold War", "cold-war-zombies-progression"),
+            ("Wie bekomme ich Baupläne in MW3 Zombies dauerhaft?", "Call of Duty: Modern Warfare III", "mw3-zombies-schematic-basics"),
+            ("Welche Waffenregeln gibt es in BF6?", "Battlefield 6", "bf6-weapon-class-rules"),
+        ]
+        for question, game, expected_id in cases:
+            with self.subTest(question=question):
+                match = search_knowledge(question, entries, game)
+                self.assertIsNotNone(match)
+                self.assertEqual(match.entry["id"], expected_id)
+
+
 class SteamNewsTests(unittest.TestCase):
     def test_all_supported_games_have_the_expected_steam_app_ids(self):
         self.assertEqual(STEAM_APP_IDS, {
