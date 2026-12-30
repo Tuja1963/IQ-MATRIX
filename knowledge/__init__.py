@@ -86,6 +86,18 @@ def format_follow_up(entry: dict[str, Any]) -> str:
 
 def search_knowledge(message: str, entries: list[dict[str, Any]], game: str | None = None) -> KnowledgeMatch | None:
     text = normalize(message)
+    # A message that only names the game is not a knowledge question.
+    # Otherwise game-name words inside broad keywords can trigger an unrelated answer.
+    if game:
+        game_aliases = {normalize(game)}
+        game_aliases.update(
+            normalize(alias)
+            for entry in entries if entry["game"] == game
+            for alias in entry.get("aliases", [])
+        )
+        if text in game_aliases:
+            return None
+
     words = {word for word in text.split() if word not in _STOP_WORDS and len(word) > 2}
     if not words:
         return None
