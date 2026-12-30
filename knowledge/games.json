@@ -131,9 +131,13 @@
       "terrorbyte",
       "terror byte",
       "fahrzeug finden",
-      "fahrzeug kaufen"
+      "fahrzeug kaufen",
+      "terrorbyte voraussetzung",
+      "terrorbyte kaufen",
+      "nachtclub",
+      "terrorbyte freischalten"
     ],
-    "answer": "Den Terrorbyte kannst du über Warstock Cache & Carry kaufen. Für die Nutzung und die Spezialwerkstätten gelten zusätzliche Voraussetzungen; prüfe vor dem Kauf die aktuellen Angaben im Spiel.",
+    "answer": "Für den Terrorbyte brauchst du einen Nachtclub. Kaufen kannst du ihn bei Warstock Cache & Carry; anschließend forderst du ihn über den Bereich Services im Interaktionsmenü an. Für bestimmte Spezialwerkstätten und Funktionen gelten zusätzliche Voraussetzungen, die du vor dem Kauf im Spiel prüfen solltest.",
     "source": "https://www.rockstargames.com/gta-online/guides/333k",
     "source_type": "Offizielle Rockstar-Spielseite"
   },
@@ -198,9 +202,11 @@
       "wunderwaffe",
       "ray gun bekommen",
       "raygun bekommen",
-      "die maschine"
+      "die maschine",
+      "mystery box ray gun",
+      "ray gun die maschine"
     ],
-    "answer": "In Cold War Zombies kannst du die Ray Gun mit etwas Glück aus der Mystery Box ziehen. Die Box gibt zufällige Waffen aus; die Ray Gun ist ein seltener möglicher Fund.",
+    "answer": "Die Ray Gun ist eine seltene Wunderwaffe in Black Ops Cold War Zombies. Du kannst sie mit etwas Glück aus der Mystery Box ziehen; deren Waffeninhalt ist zufällig, daher ist der Erhalt nicht garantiert. Auf Die Maschine gibt es außerdem einen separaten Kartenweg, dessen genaue Schritte man vor einer Schritt-für-Schritt-Anleitung prüfen sollte.",
     "source": "https://www.callofduty.com/blog/2020/11/Black-Ops-Cold-War-Boot-Camp-30-Tips",
     "source_type": "Offizieller Call-of-Duty-Leitfaden"
   },
@@ -324,29 +330,6 @@
     "answer": "Kühe können mit Gras, Heu, Silage oder Totalmischration (TMR) gefüttert werden. Mit TMR steigerst du ihre Produktivität. Sie liefern Milch sowie Gülle und Mist.",
     "source": "https://manuals.giants-software.com/Farming_Simulator_25/Basegame/lang/en/FS25-manual_EN.pdf#page=14",
     "source_type": "Offizielles GIANTS-Handbuch"
-  },
-  {
-    "id": "gta-terrorbyte-requirements",
-    "game": "GTA Online",
-    "aliases": [
-      "gta online",
-      "gtao",
-      "gta 5 online",
-      "gta v online",
-      "gta5",
-      "gta 5",
-      "gta v",
-      "grand theft auto online"
-    ],
-    "keywords": [
-      "terrorbyte voraussetzung",
-      "terrorbyte kaufen",
-      "nachtclub",
-      "terrorbyte freischalten"
-    ],
-    "answer": "Für den Terrorbyte brauchst du einen Nachtclub. Kaufen kannst du ihn anschließend bei Warstock Cache & Carry. Anfordern kannst du ihn über den Bereich Services im Interaktionsmenü.",
-    "source": "https://www.rockstargames.com/de/gta-online/guides/385k",
-    "source_type": "Offizieller Rockstar-Leitfaden"
   },
   {
     "id": "gta-nightclub-warehouse",
@@ -885,23 +868,6 @@
     "source_type": "Offizieller Call-of-Duty-Überblick"
   },
   {
-    "id": "cold-war-zombies-raygun",
-    "game": "Call of Duty: Black Ops Cold War",
-    "aliases": [
-      "cold war",
-      "black ops cold war",
-      "bo cold war",
-      "cod cold war"
-    ],
-    "keywords": [
-      "mystery box ray gun",
-      "ray gun die maschine"
-    ],
-    "answer": "Die Ray Gun ist eine seltene Wunderwaffe in Cold War Zombies. Ein möglicher Weg ist die Mystery Box, deren Waffeninhalt zufällig ist. Du kannst den Erhalt daher nicht garantieren. Wenn du eine bestimmte Karte spielst, sollte der konkrete Kartenweg separat geprüft werden, bevor du dich auf einen Easter-Egg-Schritt verlässt.",
-    "source": "https://www.callofduty.com/blog/2020/11/Black-Ops-Cold-War-Boot-Camp-30-Tips",
-    "source_type": "Offizieller Call-of-Duty-Leitfaden"
-  },
-  {
     "id": "mw3-zombies-contracts",
     "game": "Call of Duty: Modern Warfare III",
     "aliases": [
@@ -937,26 +903,6 @@
       "ausrüstung sichern"
     ],
     "answer": "Die Extraktion ist in MW3 Zombies wichtig, um gefundene Ausrüstung und Schematics zu sichern. Wenn du eliminiert wirst, verlierst du grundsätzlich die mitgeführte Ausrüstung. Suche auf der Karte nach einem Exfil-Punkt und rufe die Extraktion, wenn du deine Beute sicher nach Hause bringen möchtest. Für Missionsfortschritt kann eine Extraktion je nach Aufgabe trotzdem nicht immer zwingend sein.",
-    "source": "https://www.callofduty.com/guides/zombies/call-of-duty-guides-modern-warfare-zombies-overview-and-lore",
-    "source_type": "Offizieller Activision-Spielguide"
-  },
-  {
-    "id": "mw3-zombies-schematics",
-    "game": "Call of Duty: Modern Warfare III",
-    "aliases": [
-      "mw3",
-      "modern warfare 3",
-      "modern warfare iii",
-      "cod mw3"
-    ],
-    "keywords": [
-      "mw3 schematics",
-      "schematics herstellen",
-      "baupläne herstellen",
-      "acquisitions",
-      "gegenstände craften zombies"
-    ],
-    "answer": "Schematics sind Baupläne, mit denen du bestimmte Acquisitions außerhalb eines Einsatzes herstellen kannst. Du musst einen gefundenen Bauplan erfolgreich extrahieren, damit er dauerhaft freigeschaltet wird. Die hergestellten Acquisitions sind Verbrauchsgegenstände; nach dem Einsatz gelten jeweils eigene Abklingzeiten, bevor du sie erneut herstellen kannst.",
     "source": "https://www.callofduty.com/guides/zombies/call-of-duty-guides-modern-warfare-zombies-overview-and-lore",
     "source_type": "Offizieller Activision-Spielguide"
   },
@@ -1120,7 +1066,12 @@
       "schematic extrahieren",
       "schematic dauerhaft freischalten",
       "wie bekomme ich baupläne in mw3 zombies dauerhaft",
-      "baupläne in mw3 zombies dauerhaft freischalten"
+      "baupläne in mw3 zombies dauerhaft freischalten",
+      "mw3 schematics",
+      "schematics herstellen",
+      "baupläne herstellen",
+      "acquisitions",
+      "gegenstände craften zombies"
     ],
     "answer": "Ein **Schematic (Bauplan)** schaltet die Herstellung des zugehörigen Gegenstands außerhalb eines Einsatzes frei. Dafür musst du den Bauplan erfolgreich extrahieren; ein bloßer Fund während des Einsatzes reicht nicht. Nach dem Herstellen eines Verbrauchsgegenstands läuft eine eigene Abklingzeit, bevor du ihn erneut craften kannst. Acquisitions musst du ebenfalls erfolgreich extrahieren, wenn du sie für einen späteren Einsatz behalten möchtest.",
     "source": "https://www.callofduty.com/guides/zombies/call-of-duty-guides-modern-warfare-zombies-overview-and-lore",
