@@ -163,6 +163,33 @@ class KnowledgeTests(unittest.TestCase):
                 self.assertEqual(match.entry["id"], expected_id)
 
 
+    def test_specific_ranger_question_beats_generic_weapon_entry(self):
+        entries = load_entries()
+        match = search_knowledge(
+            "Welche Waffe kann ich mit dem Waldläufer in Guild Wars 2 nutzen?",
+            entries,
+            "Guild Wars 2",
+        )
+        self.assertIsNotNone(match)
+        self.assertEqual(match.entry["id"], "gw2-ranger-weapons-and-pet")
+
+    def test_generic_weapon_question_keeps_generic_weapon_entry(self):
+        entries = load_entries()
+        match = search_knowledge("Welche Waffe kann ich nutzen?", entries, "Guild Wars 2")
+        self.assertIsNotNone(match)
+        self.assertEqual(match.entry["id"], "gw2-weapon-search")
+
+    def test_many_synonyms_do_not_outvote_a_specific_exact_topic(self):
+        entries = [
+            {"id": "generic", "game": "Test", "keywords": ["waffe", "waffen", "waffe finden", "waffe suchen"],
+             "answer": "Generisch", "source": "https://example.org"},
+            {"id": "specific", "game": "Test", "keywords": ["waldläufer waffe"],
+             "answer": "Spezifisch", "source": "https://example.org"},
+        ]
+        match = search_knowledge("Welche Waffe nutzt der Waldläufer?", entries, "Test")
+        self.assertIsNotNone(match)
+        self.assertEqual(match.entry["id"], "specific")
+
     def test_specific_mw3_schematic_question_beats_generic_zombies_entry(self):
         entries = load_entries()
         match = search_knowledge(
