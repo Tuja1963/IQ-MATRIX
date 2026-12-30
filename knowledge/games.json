@@ -1193,5 +1193,47 @@
     "answer": "Bei **Regen oder Schnee** kannst du deine Feldfrüchte nicht ernten; warte, bis das Wetter wieder aufklart. Behalte die Wetteranzeige im HUD im Blick. In bestimmten Jahreszeiten können außerdem Hagel und Tornados auftreten und Felder oder draußen gelagerte Ballen beschädigen. Kontrolliere nach einem Unwetter deine Felder und die gelagerten Ballen.",
     "source": "https://manuals.giants-software.com/Farming_Simulator_25/Basegame/lang/en/FS25-manual_EN.pdf#page=13",
     "source_type": "Offizielles GIANTS-Handbuch"
+  },
+  {
+    "id": "cold-war-multiplayer-loadouts",
+    "game": "Call of Duty: Black Ops Cold War",
+    "aliases": [
+      "cold war",
+      "black ops cold war",
+      "bo cold war",
+      "cod cold war"
+    ],
+    "keywords": [
+      "cold war multiplayer loadout",
+      "loadout cold war multiplayer",
+      "klasse erstellen cold war",
+      "create a class cold war",
+      "wildcards cold war",
+      "ausrüstung multiplayer cold war"
+    ],
+    "answer": "In Black Ops Cold War stellst du deine Multiplayer-Ausrüstung im **Create-a-Class-Menü** zusammen. Ein Loadout umfasst Primär- und Sekundärwaffe, Ausrüstung, Field Upgrade, Perks und eine Wildcard. Zusätzlich wählst du Scorestreaks, die du durch Eliminierungen und objektivorientierte Aktionen verdienst. Die vollständige eigene Loadout-Anpassung wird ab **Rang 4** freigeschaltet. Wähle die Wildcard und Perks passend dazu, ob du beweglich, offensiv oder unterstützend spielen möchtest.",
+    "source": "https://www.callofduty.com/blog/2020/11/Black-Ops-Cold-War-Loadouts-Guide",
+    "source_type": "Offizieller Call-of-Duty-Multiplayer-Leitfaden"
+  },
+  {
+    "id": "mw3-multiplayer-loadouts",
+    "game": "Call of Duty: Modern Warfare III",
+    "aliases": [
+      "mw3",
+      "modern warfare 3",
+      "modern warfare iii",
+      "cod mw3"
+    ],
+    "keywords": [
+      "mw3 multiplayer loadout",
+      "loadout modern warfare 3",
+      "ausrüstung mw3 multiplayer",
+      "westen handschuhe stiefel gear",
+      "wie erstelle ich ein loadout mw3",
+      "custom loadout mw3"
+    ],
+    "answer": "In Modern Warfare III schaltest du eigene Loadouts ab **Spielerstufe 4** frei. Ein Loadout enthält Primär- und Sekundärwaffe, taktische und tödliche Ausrüstung sowie ein Field Upgrade. Die **Weste** ist besonders wichtig: Sie bestimmt, welche Ausrüstungsslots verfügbar sind und bringt bestimmte Perk-ähnliche Vorteile mit. Handschuhe, Stiefel und Gear ergänzen diese Effekte. Wähle zuerst eine Weste und stimme die übrigen Teile auf deinen Spielstil und den Spielmodus ab. Killstreaks wählst du separat vom Loadout.",
+    "source": "https://www.callofduty.com/guides/training/call-of-duty-modern-warfare-III-training-multiplayer-how-to-play",
+    "source_type": "Offizieller Activision-Multiplayer-Leitfaden"
   }
 ]
