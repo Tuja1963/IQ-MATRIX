@@ -835,8 +835,8 @@
       "ranger langbogen",
       "ranger großschwert"
     ],
-    "answer": "Der Waldläufer kann mit seiner Grundprofession **Langbogen, Kurzbogen, Großschwert, Schwert und Axt** nutzen. Als Nebenhand kommen **Axt, Fackel und Kriegshorn** dazu. Weitere Waffen sind an Freischaltungen gebunden: **Hammer** an den Ungezähmten, **Stab** an den Druiden und **Dolch als Haupthand** an den Seelenwandler – alternativ können entsprechende Waffen über Weaponmaster Training verfügbar werden. **Streitkolben** wird durch Expanded Weapon Proficiency freigeschaltet. Der **Speer** ist eine Landwaffe mit Janthir Wilds und benötigt die entsprechende Speer-Freischaltung beziehungsweise Meisterschaft. Für Reichweite ist der Langbogen eine naheliegende Wahl; der Kurzbogen spielt sich beweglicher und stärker über Zustände. Dein Tiergefährte gehört zur Klassenmechanik und kann im Kampf gewechselt werden.",
-    "source": "https://wiki.guildwars2.com/wiki/Rangers",
+    "answer": "Der Waldläufer kann folgende Waffen nutzen:\n\n- **Grundwaffen:** Großschwert, Langbogen, Kurzbogen, Schwert, Axt (Haupt- oder Nebenhand), Fackel und Kriegshorn.\n- **Spezialisierungswaffen:** Hammer (Ungezähmter), Stab (Druide) und Dolch (Seelenwandler). Mit **Weaponmaster Training** aus *Secrets of the Obscure* kannst du diese Elite-Spezialisierungswaffen auch ohne die jeweilige Spezialisierung ausrüsten.\n- **Erweiterte Waffen:** Streitkolben in Haupt- und Nebenhand über **Expanded Weapon Proficiency** aus *Secrets of the Obscure*.\n- **Speer:** Zweihandwaffe an Land; dafür brauchst du *Janthir Wilds* und die Tiefland-Speerausbildung oder die alternative Freischaltung über WvW.\n\nFür viel Reichweite ist der Langbogen eine gute Wahl. Der Kurzbogen ist beweglicher und setzt stärker auf Zustände. Dein Tiergefährte gehört zur Klassenmechanik und kann im Kampf gewechselt werden.",
+    "source": "https://wiki.guildwars2.com/wiki/Ranger",
     "source_type": "Community-Wiki (Guild Wars 2 Wiki; von der Spielergemeinschaft gepflegt)"
   },
   {
