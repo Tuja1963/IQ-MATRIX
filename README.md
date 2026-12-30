@@ -44,6 +44,16 @@ Quellenreihenfolge:
 
 Jeder Eintrag enthält eine eigene kurze Zusammenfassung und einen direkten Link. Offizielle Aussagen und Community-Hinweise dürfen nicht vermischt werden. Wenn eine Information nicht verlässlich belegt ist, gibt IQ MATRIX keine erfundene Lösung aus.
  
+## Quellenverzeichnis und Recherche-Routing
+
+Die zentralen Recherchequellen liegen in `knowledge/sources.json`. Für jedes unterstützte Spiel sind Quellen mit URL, Rangfolge, Quellentyp, Themengebieten und Zugriffsart hinterlegt. `knowledge/sources.py` lädt und validiert dieses Verzeichnis und kann Quellen nach Spiel und Thema sortieren.
+
+- Offizielle Quellen stehen vor Community-Quellen.
+- Community-Quellen bleiben sichtbar als Community-Wissen gekennzeichnet.
+- Das Verzeichnis ist eine Recherche-Landkarte, keine Behauptung einer Live-Websuche.
+- IQ MATRIX durchsucht diese Websites derzeit nicht automatisch. Die Links helfen bei der gezielten Recherche und beim späteren Ausbau kontrollierter Abrufmodule.
+- GW2-API, Handbücher und Websites benötigen unterschiedliche Abrufwege; sie werden nicht pauschal wie normale Webseiten behandelt.
+
 ## Wissensprinzip: vom Spielerziel zum Lösungsweg
 
 IQ MATRIX beantwortet Spielhilfen möglichst **zielorientiert**. Ausgangspunkt ist nicht nur ein Begriff, sondern das Vorhaben des Spielers: einen Gegenstand, ein Fahrzeug, ein Reittier, eine Waffe, ein Material oder eine Produktionsware zu erhalten oder herzustellen.
