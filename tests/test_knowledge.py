@@ -143,7 +143,7 @@ class KnowledgeTests(unittest.TestCase):
             "Guild Wars 2",
         )
         self.assertIsNotNone(match)
-        self.assertEqual(match.entry["id"], "gw2-weapon-search")
+        self.assertEqual(match.entry["id"], "gw2-ranger-weapons-and-pet")
         self.assertIn("Langbogen", match.entry["answer"])
         self.assertIn("Großschwert", match.entry["answer"])
 
