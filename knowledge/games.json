@@ -1552,5 +1552,110 @@
     "answer": "Mit **Visions of Eternity** kannst du den **Skimmer (auf Castora auch Wavehawk genannt)** alternativ freischalten: Spiele Kapitel 2 der Erweiterungsstory und schließe die Sammlung **Wavehawk Fundamentals** ab. Damit erhältst du das Basis-Reittier und kannst die neuen Castora-Skimmer-Beherrschungen trainieren. Wichtig: Diese Freischaltung öffnet nicht automatisch die ältere Path-of-Fire-Beherrschungslinie des Skimmers; dafür brauchst du weiterhin den Path-of-Fire-Freischaltweg.",
     "source": "https://www.guildwars2.com/en/news/new-skimmer-updates-splash-onto-the-scene-with-visions-of-eternity/",
     "source_type": "Offizieller ArenaNet-Artikel zu Visions of Eternity"
+  },
+  {
+    "id": "gw2-gliding-unlock",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "gleiten freischalten",
+      "gleiten lernen",
+      "gleiter freischalten",
+      "gleitschirm bekommen",
+      "wie schalte ich gleiten frei",
+      "heart of thorns gleiten",
+      "gleiten gw2"
+    ],
+    "answer": "Das **Gleiten** schaltest du in Guild Wars 2 über die Beherrschung **Gleiter-Grundlagen** in *Heart of Thorns* frei. Folge dafür der Erweiterungsstory bis zum passenden Beherrschungspunkt und trainiere die Gleiter-Beherrschung mit Erfahrung und einem Beherrschungspunkt. Danach kannst du in geeigneten Gebieten aus der Luft gleiten. Weitere Beherrschungen verbessern den Gleiter, zum Beispiel für Aufwinde und später Ley-Linien.",
+    "source": "https://wiki.guildwars2.com/wiki/Gliding",
+    "source_type": "Guild Wars 2 Wiki (Community-Wiki; Mechanik und Freischaltung)"
+  },
+  {
+    "id": "gw2-bouncing-mushrooms",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "hüpfpilz",
+      "hüpfpilze",
+      "hüpfpilze benutzen",
+      "sprungpilz",
+      "sprungpilze",
+      "bouncing mushroom",
+      "wie funktionieren hüpfpilze",
+      "hüpfpilz beherrschung",
+      "pilze in heart of thorns"
+    ],
+    "answer": "**Hüpfpilze** sind Sprungobjekte in den Gebieten von *Heart of Thorns*. Damit du sie benutzen kannst, musst du die erste Stufe der Beherrschung **Itzel-Lore: Hüpfpilze** trainieren. Stell dich auf den Pilz und aktiviere ihn; er schleudert dich auf eine höher gelegene Plattform oder über ein Hindernis. Wenn ein Hüpfpilz nicht reagiert, fehlt meist die passende Beherrschung oder du bist nicht im richtigen Gebiet.",
+    "source": "https://wiki.guildwars2.com/wiki/Bouncing_Mushroom",
+    "source_type": "Guild Wars 2 Wiki (Community-Wiki; Kartenmechanik und Beherrschung)"
+  },
+  {
+    "id": "gw2-updrafts-gliding",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "aufwind gleiten",
+      "aufwinde gw2",
+      "luftströme gw2",
+      "updrafts",
+      "aufwind nutzen",
+      "gleiter aufwind",
+      "wie komme ich mit gleiten höher"
+    ],
+    "answer": "**Aufwinde** sind Luftströmungen, die deinen Gleiter nach oben tragen. Um sie mit dem Gleiter zu nutzen, trainiere die Beherrschung **Aufwind-Nutzung** in der Gleiter-Linie von *Heart of Thorns*. Gleite in den sichtbaren Luftstrom hinein und lass dich nach oben tragen. Aufwinde helfen dir, Höhenunterschiede zu überwinden und längere Gleitstrecken zu erreichen.",
+    "source": "https://wiki.guildwars2.com/wiki/Updraft",
+    "source_type": "Guild Wars 2 Wiki (Community-Wiki; Gleiter-Mechanik)"
+  },
+  {
+    "id": "gw2-mastery-system",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "beherrschungen erklärt",
+      "meisterschaften erklärt",
+      "mastery system",
+      "beherrschungspunkte",
+      "mastery punkte gw2",
+      "wie trainiere ich beherrschungen",
+      "erfahrung beherrschung"
+    ],
+    "answer": "Das **Beherrschungssystem** ist ein accountweiter Fortschritt für Stufe-80-Charaktere. Wähle in der Heldenübersicht eine freigeschaltete Beherrschungslinie aus, sammle durch Spielen Erfahrung für die ausgewählte Stufe und schließe das Training mit den benötigten Beherrschungspunkten ab. Punkte erhältst du unter anderem durch Erfolge und besondere Herausforderungen. Welche Linien du trainieren kannst, hängt von deinen Erweiterungen und teilweise vom Storyfortschritt ab.",
+    "source": "https://wiki.guildwars2.com/wiki/Mastery",
+    "source_type": "Guild Wars 2 Wiki (Community-Wiki; Beherrschungssystem)"
+  },
+  {
+    "id": "gw2-ley-line-gliding",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "ley linien gleiten",
+      "ley-line gliding",
+      "ley linien nutzen",
+      "magische ley linien gleiter",
+      "gleiter ley linie"
+    ],
+    "answer": "Mit der Beherrschung **Ley-Linien-Gleiten** kannst du in *Heart of Thorns*-Gebieten bestimmte Ley-Linien mit deinem Gleiter nutzen. Sie tragen dich entlang ihrer festgelegten Bahn und helfen dir, große Abstände zu überwinden. Dafür musst du die vorherigen Stufen der Gleiter-Beherrschung trainieren und die Ley-Linien-Stufe freischalten.",
+    "source": "https://wiki.guildwars2.com/wiki/Ley_Line_Gliding",
+    "source_type": "Guild Wars 2 Wiki (Community-Wiki; fortgeschrittene Gleiter-Beherrschung)"
   }
 ]
