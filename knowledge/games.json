@@ -2231,5 +2231,33 @@
     "answer": "Wenn du wissen möchtest, wann ein Weltboss oder ein zeitgesteuertes Meta-Event startet, nutze den **Event-Timer**. Im Spiel öffnest du ihn direkt mit **/wiki et** (englische Wiki) oder **/wiki de:Event-Timer** (deutsche Wiki). Der Timer zeigt geplante Startzeiten für wichtige Weltbosse und Meta-Events. Beachte: Die Anzeige arbeitet mit UTC; prüfe bei externen Timern außerdem, ob die Uhrzeit und Zeitzone deines PCs stimmen. Die Zeiten gelten für bereits bestehende Karteninstanzen – wird eine Instanz kurz vorher neu erstellt, kann das Event dort einige Minuten später beginnen. Manche Eventketten sind nicht fest terminiert oder haben kurze Vor-Events. Deshalb lieber etwas früher auf die Karte reisen. Der Timer ist eine Planungshilfe, keine Garantie für den exakten Start auf jeder Instanz.",
     "source": "https://wiki-de.guildwars2.com/wiki/Event-Timer ; https://timer.silversunshine.net/?lang=de",
     "source_type": "Guild Wars 2 Wiki (Event-Timer und Ingame-Befehl); Silver Sunshine Weltenboss-Timer (Hinweise zu Instanzen und Uhrzeit)"
+  },
+  {
+    "id": "gw2-which-map-for-what",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "welche map wofür",
+      "welche karte lohnt sich",
+      "wo soll ich farmen gw2",
+      "beste farm map",
+      "welche map für welche währung",
+      "wo bekomme ich aurillium",
+      "wo bekomme ich banditenwappen",
+      "wo bekomme ich nebelgeborene motes",
+      "wo bekomme ich ewige eisscherben",
+      "wo bekomme ich kriegsvorräte",
+      "wo bekomme ich chak eier",
+      "welche meta events lohnen sich",
+      "kartenübersicht farmen gw2",
+      "farmziele maps"
+    ],
+    "answer": "Welche GW2-Karte sinnvoll ist, hängt davon ab, was du suchst: **Silberwüste** – RIBA-Eventrunde und Banditenwappen. **Aurisches Becken** – Tarir-/Octovine-Meta und Aurillium. **Verschlungene Tiefen** – Chak-Gerent-Meta, Ley-Linien-Kristalle und Chak-Eier. **Drachensturz** – große Meta-Kette, Nebelgeborene Motes und Flüchtige Magie. **Küste des Sandgepeitschten Meeres (Drizzlewood Coast)** – lange Süd-/Nord-Meta, Kriegsvorräte und Charr-Auszeichnungen. **Bjora-Marschen** – Drakkar und Ewige Eisscherben. **Bitterfrost-Grenzland** – Winterbeeren, unter anderem für aufgestiegenen Schmuck. Das ist eine Orientierung, keine Rangliste: Für konkrete Ausrüstung zuerst prüfen, welche Kartenwährung und welcher Händler den benötigten Gegenstand anbieten. Wenn du sagst, welches Ziel du hast – etwa Gold, eine bestimmte Währung, Schmuck, Materialien oder ein Meta-Event – kann IQ MATRIX die passende Karte gezielter nennen.",
+    "source": "https://wiki.guildwars2.com/wiki/Silverwastes ; https://wiki.guildwars2.com/wiki/Octovine ; https://wiki.guildwars2.com/wiki/Legendary_Chak_Gerent ; https://wiki.guildwars2.com/wiki/Dragonfall ; https://wiki.guildwars2.com/wiki/Drizzlewood_Coast ; https://wiki.guildwars2.com/wiki/Eternal_Ice_Shard ; https://wiki.guildwars2.com/wiki/Bitterfrost_Frontier",
+    "source_type": "Guild Wars 2 Wiki (Karten-Metas, Währungen und Kartenbelohnungen)"
   }
 ]
