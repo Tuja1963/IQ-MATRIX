@@ -50,9 +50,10 @@ Die zentralen Recherchequellen liegen in `knowledge/sources.json`. Für jedes un
 
 - Offizielle Quellen stehen vor Community-Quellen.
 - Community-Quellen bleiben sichtbar als Community-Wissen gekennzeichnet.
-- Das Verzeichnis ist eine Recherche-Landkarte, keine Behauptung einer Live-Websuche.
-- IQ MATRIX durchsucht diese Websites derzeit nicht automatisch. Die Links helfen bei der gezielten Recherche und beim späteren Ausbau kontrollierter Abrufmodule.
-- GW2-API, Handbücher und Websites benötigen unterschiedliche Abrufwege; sie werden nicht pauschal wie normale Webseiten behandelt.
+- Das Verzeichnis ist eine Recherche-Landkarte und legt fest, welche Quellen je Spiel und Thema bevorzugt werden.
+- Ein kontrollierter Live-Abruf ist derzeit für **Guild Wars 2** über die Such- und Artikel-API des deutschen GW2-Wikis angebunden. Er liefert maximal zwei kurze Auszüge mit direktem Artikel-Link und klarer Kennzeichnung als Community-Wiki.
+- Für die übrigen Spiele zeigt IQ MATRIX geprüfte Recherche-Anlaufstellen an, führt dort aber noch keine automatische Live-Suche aus. Es gibt keinen stillen Rückfall auf beliebige Websites.
+- GW2-API, Handbücher und Websites benötigen unterschiedliche Abrufwege; sie werden nicht pauschal wie normale Webseiten behandelt. Weitere Adapter werden erst ergänzt, wenn ein stabiler, erlaubter und nachvollziehbarer Abrufweg feststeht.
 
 ## Wissensprinzip: vom Spielerziel zum Lösungsweg
 
