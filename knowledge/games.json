@@ -1911,5 +1911,176 @@
     "answer": "In Tyria gibt es versteckte Höhlen, geheime Eingänge und Mini-Dungeons. Zugänge können hinter Wasserfällen, in Ruinen, unterirdischen Tunneln oder erst nach Events erreichbar sein. Mini-Dungeons enthalten oft Gegner, Mechaniken oder Truhen. Der genaue Eingang und mögliche Voraussetzungen sind immer kartenabhängig; suche deshalb nach dem Namen der Karte oder des konkreten Ortes.",
     "source": "https://wiki.guildwars2.com/wiki/Mini-dungeon",
     "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "gw2-silverwastes-riba",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "silverwastes",
+      "silberwüste",
+      "riba",
+      "banditenwappen",
+      "bandit crests",
+      "breach",
+      "vinewrath",
+      "womit farme ich in der silberwüste",
+      "wo bekomme ich banditenwappen",
+      "silverwastes farm"
+    ],
+    "answer": "Die Silberwüste ist eine Kernspiel-Karte und eignet sich für Event-Farming. In einer RIBA-Gruppe läufst du die vier Außenposten in der Reihenfolge Red Rock Bastion, Indigo Cave, Blue Oasis und Amber Sandfall ab. Danach folgen üblicherweise Breach, Mordrem-Rebenwürger (Vinewrath), Labyrinth und Banditen-Truhen. Events geben Banditenwappen; diese tauschst du bei Händlern in Camp Resolve und den gesicherten Außenposten gegen Ausrüstung und Rezepte. RIBA ist eine von Spielern organisierte Rotation, kein eigener Spielmodus. Die genaue Gruppenroute kann variieren.",
+    "source": "https://wiki.guildwars2.com/wiki/RIBA",
+    "source_type": "Community-Wiki (Spieler organisierte Farmroute; Event- und Währungsdetails)"
+  },
+  {
+    "id": "gw2-auric-basin-octovine",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "auric basin",
+      "aurisches becken",
+      "tarir",
+      "octovine",
+      "octovine meta",
+      "aurillium",
+      "klumpen aurillium",
+      "heldenwahltruhe auric basin",
+      "was bringt octovine",
+      "wo bekomme ich aurillium"
+    ],
+    "answer": "Im Aurischen Becken (Heart of Thorns) ist das Meta-Event „Kampf in Tarir“ mit den vier Octovines das Hauptziel. Die Gruppe muss die vier Tore koordinieren und die Schleimschutz-Schichten der Octovines entfernen. Ein erfolgreicher Abschluss gibt einmal täglich pro Account eine Auric-Basin-Hero's-Choice-Truhe mit einer Materialauswahl. Aurillium sammelst du durch Aktivitäten und Events auf der Karte und gibst es bei Exalted-Händlern aus. Für den Meta-Erfolg lohnt sich eine organisierte LFG-Gruppe.",
+    "source": "https://wiki.guildwars2.com/wiki/Octovine",
+    "source_type": "Community-Wiki (Eventmechanik; Belohnung über Auric Basin: Hero's Choice Chest)"
+  },
+  {
+    "id": "gw2-tangled-depths-chak-gerent",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "tangled depths",
+      "verschlungene tiefen",
+      "chak gerent",
+      "gerent",
+      "king of the jungle",
+      "könig des dschungels",
+      "chak eier",
+      "chak egg",
+      "ley line crystals",
+      "ley-linien-kristalle",
+      "wo bekomme ich chak eier"
+    ],
+    "answer": "In den Verschlungenen Tiefen (Heart of Thorns) läuft das Meta-Event „König des Dschungels“. Vier Truppteile bekämpfen je einen Chak-Gerent in den vier Spuren; für den Erfolg müssen alle vier Gerents besiegt werden. Die Karte liefert Ley-Linien-Kristalle für Nuhoch-Händler. Chak-Eier erhältst du unter anderem aus Gerent-Truhen und Chak-Verstecken; mit der Nuhoch-Sprachbeherrschung kannst du bei Nuhoch-Händlern Chak-Waffen kaufen. Die Karte ist verwinkelt: Wegpunkte, Ebenen und Höhlenzugänge gehören zur Orientierung dazu.",
+    "source": "https://wiki.guildwars2.com/wiki/Legendary_Chak_Gerent",
+    "source_type": "Community-Wiki (Meta-Event; Währungen und Händler)"
+  },
+  {
+    "id": "gw2-dragonfall-farm",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "dragonfall",
+      "drachensturz",
+      "mistborn motes",
+      "nebelgeborene mote",
+      "volatile magic",
+      "flüchtige magie",
+      "dragonfall meta",
+      "dragonfall farm",
+      "champion train dragonfall",
+      "wo farme ich in dragonfall"
+    ],
+    "answer": "Drachensturz (Living World Staffel 4, Episode 6) ist eine Event- und Meta-Farmkarte. Zuerst werden die Lager aufgebaut und die drei Fronten vorangebracht; danach folgt die Schlacht gegen Kralkatorrik mit Champion- und Kistenrunden. Nebelgeborene Motes erhältst du unter anderem aus den Kisten der Karte. Du kannst sie bei den Lagervendors eintauschen oder für Flüchtige Magie verbrauchen. Die Karte eignet sich außerdem für Staffel-4-Währungen und Ausrüstung über Kartenhändler. Für eine vollständige Runde einer organisierten Gruppe anschließen.",
+    "source": "https://wiki.guildwars2.com/wiki/Dragonfall",
+    "source_type": "Community-Wiki (Karten-Meta und Belohnungen)"
+  },
+  {
+    "id": "gw2-drizzlewood-coast-meta",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "drizzlewood coast",
+      "donnerkopf-gipfel",
+      "drizzlewood",
+      "schlacht um drizzlewood",
+      "battle cry",
+      "alluring sabotage",
+      "war supplies",
+      "kriegsvorräte",
+      "charr commendations",
+      "charr-auszeichnungen",
+      "wo bekomme ich kriegsvorräte"
+    ],
+    "answer": "Die Küste des Sandgepeitschten Meeres (Living World Saga: The Icebrood Saga, Episode 4) hat eine lange Meta-Kette in zwei Abschnitten: Im Süden „Battle Cry“ mit dem Aufbau und der Verteidigung von Lagern, im Norden „Alluring Sabotage“ und anschließend den Angriff auf die Frostzitadelle. Kriegsvorräte erhältst du durch Aufgaben, Events und Versorgungskisten; du kannst sie für Kriegsgerät und Lagerverbesserungen ausgeben. Charr-Auszeichnungen zählen zu den Legions-Erfolgen. Plane Zeit für die zusammenhängende Meta-Kette ein und suche eine Gruppe im LFG.",
+    "source": "https://wiki.guildwars2.com/wiki/Drizzlewood_Coast",
+    "source_type": "Community-Wiki (Meta-Kette, Währungen und Belohnungen)"
+  },
+  {
+    "id": "gw2-bjora-marches-drakkar",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "bjora marches",
+      "bjora-marschen",
+      "drakkar",
+      "sturm des winters",
+      "storm of winter",
+      "ewige eis-scherben",
+      "eternal ice shards",
+      "ewiges eis",
+      "wo bekomme ich ewige eis-scherben",
+      "bjora farm"
+    ],
+    "answer": "In den Bjora-Marschen (The Icebrood Saga) findest du das Meta-Event „Sturm des Winters“ und den Gruppenboss Drakkar. Ewige Eisscherben erhältst du durch Sammelknoten, Truhen, Kartenabschluss, Story und Drakkar. Bei den Lagervendors kannst du sie gegen Gegenstände tauschen; außerdem lassen sie sich für bestimmte Staffel-4-Kartenmaterialien und aufgestiegene Schmuckstücke nutzen. Für Drakkar und die großen Truhen ist eine Gruppe hilfreich. Der Zugang setzt den entsprechenden Icebrood-Saga-Storyfortschritt oder eine passende Mitreise-Möglichkeit voraus.",
+    "source": "https://wiki.guildwars2.com/wiki/Eternal_Ice_Shard",
+    "source_type": "Community-Wiki (Währung und Erwerbswege)"
+  },
+  {
+    "id": "gw2-map-currencies-ascended-trinkets",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "kartenwährungen",
+      "karten währungen",
+      "map currency",
+      "aufgestiegener schmuck",
+      "aufgestiegene schmuckstücke",
+      "ascended trinkets",
+      "ringe farmen",
+      "accessoires farmen",
+      "winterbeeren",
+      "bitterfrost frontier",
+      "wo bekomme ich aufgestiegenen schmuck"
+    ],
+    "answer": "Wenn du aufgestiegene Schmuckstücke suchst, ist nicht jede Farmkarte gleich gut: Living-World-Karten bieten lokale Währungen und Materialien, die bei Kartenhändlern gegen Schmuck mit wählbaren Attributen getauscht werden können. Beispiele: Winterbeeren in Bitterfrost-Grenzland (Staffel 3), Nebelgeborene Motes in Drachensturz (Staffel 4) und Ewige Eisscherben in den Bjora-Marschen. Welche Karte den benötigten Ring, Accessoire, Amulett oder Rücken-Gegenstand verkauft, hängt vom Slot und den Story-/Erfolgsfreischaltungen ab. Vor dem Farmen zuerst beim Händler prüfen, welches Teil du brauchst.",
+    "source": "https://guildjen.com/ascended-equipment-gearing-guide/",
+    "source_type": "Community-Guide (Kartenwährungen und aufgestiegener Schmuck)"
   }
 ]
