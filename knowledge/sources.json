@@ -1,0 +1,307 @@
+[
+  {
+    "game": "Guild Wars 2",
+    "sources": [
+      {
+        "id": "gw2-arena-net",
+        "label": "ArenaNet – offizielle Spielinformationen und Neuigkeiten",
+        "url": "https://www.guildwars2.com/de/",
+        "type": "official",
+        "priority": 1,
+        "topics": [
+          "spielsysteme",
+          "freischaltungen",
+          "updates",
+          "klassen",
+          "erweiterungen"
+        ],
+        "method": "website",
+        "note": "Offizielle Grundlage für Spielsysteme, Erweiterungen und Änderungen."
+      },
+      {
+        "id": "gw2-api",
+        "label": "Guild Wars 2 API",
+        "url": "https://api.guildwars2.com/v2/",
+        "type": "official_api",
+        "priority": 2,
+        "topics": [
+          "gegenstaende",
+          "rezepte",
+          "erfolge",
+          "karten",
+          "waehrungen"
+        ],
+        "method": "api",
+        "note": "Strukturierte Live-Daten; einzelne Endpunkte und Parameter müssen gezielt abgefragt werden."
+      },
+      {
+        "id": "gw2-wiki-de",
+        "label": "Guild Wars 2 Wiki (Deutsch)",
+        "url": "https://wiki-de.guildwars2.com/",
+        "type": "community",
+        "priority": 3,
+        "topics": [
+          "fundorte",
+          "events",
+          "sammlungen",
+          "haendler",
+          "mechaniken",
+          "karten"
+        ],
+        "method": "website",
+        "note": "Community-Wiki für konkrete Fundwege und Mechaniken; Angaben gegenprüfen."
+      },
+      {
+        "id": "gw2-wiki-en",
+        "label": "Guild Wars 2 Wiki (Englisch)",
+        "url": "https://wiki.guildwars2.com/",
+        "type": "community",
+        "priority": 4,
+        "topics": [
+          "fundorte",
+          "events",
+          "sammlungen",
+          "haendler",
+          "mechaniken",
+          "karten"
+        ],
+        "method": "website",
+        "note": "Ergänzende, oft ausführlichere Mechanik- und API-Dokumentation."
+      }
+    ]
+  },
+  {
+    "game": "GTA Online",
+    "sources": [
+      {
+        "id": "gta-rockstar-guides",
+        "label": "Rockstar Games – GTA Online Guides",
+        "url": "https://www.rockstargames.com/gta-online/guides",
+        "type": "official",
+        "priority": 1,
+        "topics": [
+          "fahrzeuge",
+          "immobilien",
+          "geschaefte",
+          "heists",
+          "waffen",
+          "spielsysteme"
+        ],
+        "method": "website",
+        "note": "Offizielle Spielanleitungen und Grundlagen."
+      },
+      {
+        "id": "gta-rockstar-support",
+        "label": "Rockstar Support",
+        "url": "https://support.rockstargames.com/",
+        "type": "official",
+        "priority": 2,
+        "topics": [
+          "freischaltungen",
+          "updates",
+          "fehler",
+          "missionen",
+          "heists"
+        ],
+        "method": "website",
+        "note": "Offizielle Supportartikel und Update-Hinweise."
+      },
+      {
+        "id": "gta-base",
+        "label": "GTA BOOM",
+        "url": "https://www.gtaboom.com/",
+        "type": "community",
+        "priority": 3,
+        "topics": [
+          "fahrzeuge",
+          "immobilien",
+          "heists",
+          "geschaefte",
+          "fundorte",
+          "belohnungen"
+        ],
+        "method": "website",
+        "note": "Community-/Guide-Quelle; nicht als Rockstar-Bestätigung ausgeben."
+      },
+      {
+        "id": "gta-base-db",
+        "label": "GTA Base",
+        "url": "https://www.gtabase.com/",
+        "type": "community",
+        "priority": 4,
+        "topics": [
+          "fahrzeuge",
+          "waffen",
+          "gegenstaende",
+          "preise",
+          "fundorte"
+        ],
+        "method": "website",
+        "note": "Datenbank für Fahrzeuge, Waffen und Gegenstände; Aktualität prüfen."
+      }
+    ]
+  },
+  {
+    "game": "Call of Duty: Black Ops Cold War",
+    "sources": [
+      {
+        "id": "cold-war-cod",
+        "label": "Call of Duty – offizielle Spielseite und Guides",
+        "url": "https://www.callofduty.com/",
+        "type": "official",
+        "priority": 1,
+        "topics": [
+          "waffen",
+          "aufsatzfreischaltungen",
+          "zombies",
+          "karten",
+          "updates",
+          "herausforderungen"
+        ],
+        "method": "website",
+        "note": "Offizielle Informationen; ältere Cold-War-Inhalte können über die Suche schwer auffindbar sein."
+      },
+      {
+        "id": "cold-war-support",
+        "label": "Activision Support",
+        "url": "https://support.activision.com/",
+        "type": "official",
+        "priority": 2,
+        "topics": [
+          "konten",
+          "fehler",
+          "updates",
+          "plattformen"
+        ],
+        "method": "website",
+        "note": "Offizielle technische Hilfe und bekannte Probleme."
+      }
+    ]
+  },
+  {
+    "game": "Call of Duty: Modern Warfare III",
+    "sources": [
+      {
+        "id": "mw3-guides",
+        "label": "Call of Duty – MWIII Guides",
+        "url": "https://www.callofduty.com/guides",
+        "type": "official",
+        "priority": 1,
+        "topics": [
+          "waffen",
+          "waffenplattformen",
+          "zombies",
+          "bauplaene",
+          "schemata",
+          "freischaltungen"
+        ],
+        "method": "website",
+        "note": "Offizielle Spiel- und Zombies-Leitfäden."
+      },
+      {
+        "id": "mw3-support",
+        "label": "Activision Support",
+        "url": "https://support.activision.com/",
+        "type": "official",
+        "priority": 2,
+        "topics": [
+          "konten",
+          "fehler",
+          "updates",
+          "plattformen"
+        ],
+        "method": "website",
+        "note": "Offizielle technische Hilfe und bekannte Probleme."
+      }
+    ]
+  },
+  {
+    "game": "Battlefield 6",
+    "sources": [
+      {
+        "id": "bf6-ea",
+        "label": "EA – Battlefield 6",
+        "url": "https://www.ea.com/games/battlefield/battlefield-6",
+        "type": "official",
+        "priority": 1,
+        "topics": [
+          "klassen",
+          "waffen",
+          "gadgets",
+          "fahrzeuge",
+          "auftraege",
+          "spielmodi"
+        ],
+        "method": "website",
+        "note": "Offizielle Spielinformationen, Klassen und Features."
+      },
+      {
+        "id": "bf6-help",
+        "label": "EA Help – Battlefield 6",
+        "url": "https://help.ea.com/en/games/battlefield/battlefield-6/",
+        "type": "official",
+        "priority": 2,
+        "topics": [
+          "konten",
+          "fehler",
+          "freischaltungen",
+          "plattformen"
+        ],
+        "method": "website",
+        "note": "Offizielle Hilfe und Supportinformationen."
+      }
+    ]
+  },
+  {
+    "game": "Farming Simulator 25",
+    "sources": [
+      {
+        "id": "fs25-manual",
+        "label": "GIANTS Software – offizielles FS25-Handbuch",
+        "url": "https://manuals.giants-software.com/Farming_Simulator_25/",
+        "type": "official",
+        "priority": 1,
+        "topics": [
+          "maschinen",
+          "feldarbeit",
+          "pflanzen",
+          "tiere",
+          "produktionen",
+          "wirtschaft"
+        ],
+        "method": "manual",
+        "note": "Primärquelle für Grundmechaniken; konkrete Sprach- und PDF-Version auswählen."
+      },
+      {
+        "id": "fs25-giants",
+        "label": "GIANTS Software",
+        "url": "https://www.giants-software.com/",
+        "type": "official",
+        "priority": 2,
+        "topics": [
+          "updates",
+          "spielsysteme",
+          "maschinen",
+          "dlc"
+        ],
+        "method": "website",
+        "note": "Offizielle Spiel-, Update- und Produktinformationen."
+      },
+      {
+        "id": "fs25-modhub",
+        "label": "GIANTS ModHub",
+        "url": "https://www.farming-simulator.com/mods.php",
+        "type": "official_platform",
+        "priority": 3,
+        "topics": [
+          "mods",
+          "maschinen",
+          "geraete",
+          "karten"
+        ],
+        "method": "website",
+        "note": "Offizielle Mod-Plattform; Mods klar von Grundspiel-Inhalten trennen."
+      }
+    ]
+  }
+]
