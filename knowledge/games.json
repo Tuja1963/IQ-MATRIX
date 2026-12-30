@@ -2285,5 +2285,35 @@
     "answer": "Konkrete versteckte Orte in Guild Wars 2 und ihre Zugänge:\\n\\n• Vexas Labor – Feuerherzhügel: Vom Wegpunkt Breaktooth nach Westen über Sloven Pitch in Richtung Aussichtspunkt Sloven Pitch. Dort in der Lavawand nach einer Höhle suchen; der Eingang liegt am Ursprung des Lavastroms hinter holografischen Plattformen. Im Labor gibt es Sprung- und Teleport-Rätsel sowie einen Boss. Gleiten und Reittiere sind im Labor nicht nutzbar.\\n\\n• Forsaken Fortune / Verlassene Hallen – Klippen der Dämmerung: Vom Wegpunkt Wyrmblut westwärts über den Wyrmblut-See zur versiegelten Zwergentür. Danach nach Travelenhof im Nordosten zu Gerrvid, die drei Bücher vor ihm lesen und erneut mit ihm sprechen. Anschließend das Ereignis starten und Gerrvid zurück zur Tür eskortieren. Erst dann öffnet er den Zugang.\\n\\n• Verborgener Garten – Mahlstromgipfel: Das Gebiet Dierdres Steige ist nicht normal erreichbar. Einen der vier Elementarhüter besiegen: Erde bei der Richtwert-Wegmarke, Licht nahe der Avernan-Wegmarke, Wellen nahe der Oxbow-Insel-Wegmarke oder Wind nahe der Irwin-Insel-Wegmarke. Danach erscheint kurz ein rätselhaftes Portal, das in den Verborgenen Garten führt.\\n\\n• Valdhertz-Grüfte – Echowald: Zuerst den versteckten Erfolg Kryptensucher abschließen. Dafür mit Gelehrter Jieun sprechen, die drei Bernsteinschlüsselsteine im Echowald untersuchen und zu ihr zurückkehren. Danach nördlich vom Mori-Dorf durch das Sumpfgebiet zur Uralten Laterne am Eingang gehen und mit ihr interagieren.\\n\\nWenn jemand nach einem geheimen Eingang fragt, zuerst Karte und Ortsnamen ermitteln. Manche Zugänge sind Höhlen, andere werden erst durch Ereignisse oder Erfolge freigeschaltet. Für die genaue Kartenposition kann im Spiel /wiki gefolgt vom Ortsnamen verwendet werden.",
     "source": "https://wiki.guildwars2.com/wiki/Mini-dungeon | https://wiki-en.guildwars2.com/wiki/Vexa%27s_Lab | https://wiki-en.guildwars2.com/wiki/Forsaken_Fortune | https://wiki-de.guildwars2.com/wiki/Verborgener_Garten | https://wiki.guildwars2.com/wiki/Cryptseeker",
     "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-skyscale-unlock",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2",
+      "himmelsschuppe",
+      "skyscale"
+    ],
+    "keywords": [
+      "himmelsschuppe freischalten",
+      "himmelsschuppe bekommen",
+      "himmelsschuppe erhalten",
+      "wie bekomme ich die himmelsschuppe",
+      "wie schalte ich die himmelsschuppe frei",
+      "himmelsschuppe voraussetzungen",
+      "himmelsschuppe sammlung",
+      "himmelsschuppe a new friend",
+      "skyscale unlock",
+      "skyscale freischalten",
+      "a new friend",
+      "newborn skyscales",
+      "himmelsschuppe living world staffel 4",
+      "himmelsschuppe secrets of the obscure"
+    ],
+    "answer": "Die **Himmelsschuppe** lässt sich auf zwei Wegen accountweit freischalten. Einer der beiden Wege genügt für das Reittier; für zusätzliche Beherrschungslinien gelten eigene Voraussetzungen.\\n\\n**Schnellerer Weg – Secrets of the Obscure (SotO):** Schließe das Storykapitel „Hell Breaks Loose“ ab und trainiere in der Flugtraining-Beherrschung „Who Rescues Whom?“. Dadurch wird die Sammlung **A New Friend** freigeschaltet. Suche ein verlassenes Himmelsschuppen-Ei in **Himmelswacht-Archipel** oder **Amnytas**, bringe es zu Himmelsschuppen-Trainerin Dyanne am Beacon of Ages und schließe die drei Sammlungen **Skyscale Egg Infusions**, **Skyscale Growing Comforts** und **Skyscale Saddle Materials** ab. Trainiere außerdem **Rising Spirits** und sprich danach erneut mit Dyanne. Damit erhältst du die Himmelsschuppe für den Einsatz außerhalb der SotO-Karten.\\n\\n**Klassischer Weg – Living World Staffel 4:** Benötigt **Path of Fire** und Zugriff auf alle Episoden von Staffel 4. Schließe in Episode 4 „A Star to Guide Us“ das Kapitel **Legacy** und in Episode 6 „War Eternal“ das Kapitel **Descent** ab. Folge danach Gorriks Nachricht zur Skyscale Eyrie in **Drachensturz** und schließe die Himmelsschuppen-Sammlungen ab. Dieser Weg enthält mehrere Material- und Zeitbeschränkungen; mit maximal vier Pflegebeiträgen pro Tag dauert die Pflege-Sammlung mindestens drei Tage, insgesamt beträgt die minimale Wartezeit etwa **3 Tage und 8 Stunden**.\\n\\n**Wichtig:** Der SotO-Weg schaltet das Reittier frei, aber nicht die separate Beherrschungslinie der Living World Staffel 4. Dafür muss zusätzlich der klassische Staffel-4-Freischaltweg abgeschlossen werden. Die SotO-Flugtraining-Beherrschung ist davon getrennt.",
+    "source": "https://wiki.guildwars2.com/wiki/Skyscale | https://wiki.guildwars2.com/wiki/A_New_Friend | https://wiki.guildwars2.com/wiki/Skyscale/Walkthrough | https://www.guildwars2.com/en/news/a-new-chapter-begins-in-guild-wars-2-secrets-of-the-obscure/",
+    "source_type": "Guild Wars 2 Wiki; offizieller ArenaNet-Leitfaden"
   }
 ]
