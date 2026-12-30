@@ -171,12 +171,12 @@ class KnowledgeTests(unittest.TestCase):
         self.assertIn("Expanded Weapon Proficiency", answer)
         self.assertIn("Janthir Wilds", answer)
         self.assertIn("Weaponmaster Training", answer)
-        self.assertIn("Ungezähmten", answer)
+        self.assertIn("Ungezähmter", answer)
         self.assertIn("Dolch (Seelenwandler)", answer)
         self.assertIn("Axt (Haupt- oder Nebenhand)", answer)
         self.assertIn("Streitkolben in Haupt- und Nebenhand", answer)
         self.assertIn("Tiefland-Speerausbildung", answer)
-        self.assertIn("Druiden", answer)
+        self.assertIn("Druide", answer)
         self.assertIn("Seelenwandler", answer)
 
     def test_ranger_weapon_question_returns_a_real_answer(self):
