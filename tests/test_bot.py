@@ -76,6 +76,16 @@ class BotRoutingTests(unittest.IsolatedAsyncioTestCase):
         self.assertIn("keinen geprüften Eintrag", message.reply.await_args.args[0])
         await bot.close()
 
+    async def test_bare_gw2_name_does_not_trigger_item_search(self):
+        bot = self.make_bot()
+        message = make_message("Guild Wars 2")
+        with patch("bot.search_items") as item_search:
+            await bot.on_message(message)
+        item_search.assert_not_called()
+        message.reply.assert_awaited_once()
+        self.assertIn("konkrete Problem", message.reply.await_args.args[0])
+        await bot.close()
+
     async def test_ambiguous_zombies_question_asks_for_game(self):
         bot = self.make_bot()
         message = make_message("Wie finde ich Zombies?")
