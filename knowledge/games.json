@@ -2180,4 +2180,31 @@
     "source": "https://wiki-de.guildwars2.com/wiki/Cantha",
     "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
   }
+,
+  {
+    "id": "gw2-meta-events-basics",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "meta event",
+      "meta events",
+      "meta-event",
+      "meta-event finden",
+      "wie finde ich meta events",
+      "welches event auf welcher map",
+      "karten events",
+      "event kette",
+      "eventkette",
+      "event anzeige",
+      "ereignisse auf der karte",
+      "weltboss event"
+    ],
+    "answer": "Ein **Meta-Event** ist eine längere Kette zusammenhängender dynamischer Events auf einer Karte. Die Karte zeigt rechts in der Event-Anzeige, in welcher Phase sich die Kette gerade befindet und welche Teilaufgabe als Nächstes läuft. Orange Event-Markierungen auf der Karte zeigen laufende dynamische Events; manche davon lösen nach Abschluss weitere Aufgaben aus. Wichtig: Nicht jedes Event startet sofort neu – manche Ketten warten auf einen bestimmten Zustand oder eine Auslöseaktion. Wenn du ein bestimmtes Meta suchst, nenne den Kartennamen oder den Boss; dann lässt sich der konkrete Ablauf samt Startbedingungen und Belohnungen erklären.",
+    "source": "https://wiki-de.guildwars2.com/wiki/Meta-Event",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  }
 ]
