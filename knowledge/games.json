@@ -1657,5 +1657,251 @@
     "answer": "Mit der Beherrschung **Ley-Linien-Gleiten** kannst du in *Heart of Thorns*-Gebieten bestimmte Ley-Linien mit deinem Gleiter nutzen. Sie tragen dich entlang ihrer festgelegten Bahn und helfen dir, große Abstände zu überwinden. Dafür musst du die vorherigen Stufen der Gleiter-Beherrschung trainieren und die Ley-Linien-Stufe freischalten.",
     "source": "https://wiki.guildwars2.com/wiki/Ley_Line_Gliding",
     "source_type": "Guild Wars 2 Wiki (Community-Wiki; fortgeschrittene Gleiter-Beherrschung)"
+  },
+  {
+    "id": "gw2-races-capitals",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "völker hauptstädte",
+      "welches volk welche hauptstadt",
+      "hauptstadt asura charr menschen norn sylvari",
+      "rata sum schwarze zitadelle göt terfels hoelbrak hain",
+      "hauptstadt der asura",
+      "hauptstadt der charr",
+      "hauptstadt der menschen",
+      "hauptstadt der norn",
+      "hauptstadt der sylvari"
+    ],
+    "answer": "Guild Wars 2 hat fünf spielbare Völker und jede Rasse hat eine eigene Hauptstadt: Asura – Rata Sum; Charr – Die Schwarze Zitadelle; Menschen – Götterfels; Norn – Hoelbrak; Sylvari – Der Hain. Alle Völker können grundsätzlich jede der neun Professionen spielen. Die Volkswahl beeinflusst Startgebiet, persönliche Geschichte, Heimatinstanz und Volksfertigkeiten, aber nicht die grundsätzliche Klassenwahl.",
+    "source": "https://wiki.guildwars2.com/wiki/Race",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "gw2-race-starting-areas",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "startgebiete der völker",
+      "wo startet welches volk",
+      "asura startgebiet",
+      "charr startgebiet",
+      "menschen startgebiet",
+      "norn startgebiet",
+      "sylvari startgebiet",
+      "provinz metrica ebenen von aschfurt königintal wanderer hügel caledon wald"
+    ],
+    "answer": "Die Startgebiete richten sich nach deinem Volk: Asura beginnen in der Provinz Metrica, Charr in den Ebenen von Aschfurt, Menschen im Königintal, Norn in den Wanderer-Hügeln und Sylvari im Caledon-Wald. Von dort führen persönliche Geschichte und erkundbare Karten in die übrige Welt. Du kannst später auch die Startgebiete der anderen Völker besuchen.",
+    "source": "https://wiki.guildwars2.com/wiki/Starting_area",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "gw2-character-race-choice",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "volk nachträglich ändern",
+      "rasse wechseln",
+      "klasse und volk wählen",
+      "charaktererstellung",
+      "kann ich mein volk ändern",
+      "kann ich meine klasse ändern"
+    ],
+    "answer": "Volk und Profession legst du bei der Charaktererstellung fest. Die Rasse lässt sich später nicht wechseln. Auch die Profession eines Charakters kann nicht nachträglich in eine andere umgewandelt werden. Du kannst aber weitere Charaktere mit anderen Kombinationen erstellen. Alle fünf Völker können jede der neun Professionen spielen.",
+    "source": "https://wiki.guildwars2.com/wiki/Character_creation",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "gw2-home-instance",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "heimatinstanz",
+      "heimat instanz",
+      "was ist die heimatinstanz",
+      "wo ist mein zuhause",
+      "heimatinstanz nutzen",
+      "sammelknoten heimatinstanz"
+    ],
+    "answer": "Jedes Volk besitzt eine eigene Heimatinstanz in seiner Hauptstadt. Dort findest du unter anderem persönliche Bezüge zur Charaktergeschichte und kannst Sammelknoten nutzen, wenn du sie freigeschaltet oder gekauft hast. Die Heimatinstanz ist außerdem ein Ort für bestimmte tägliche Sammelrouten und Sammlungen. Die Heimatinstanz deines Volkes erreichst du über die jeweilige Hauptstadt.",
+    "source": "https://wiki.guildwars2.com/wiki/Home_instance",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "gw2-lions-arch-hub",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "löwenstein",
+      "löwenstein was gibt es",
+      "zentrale stadt",
+      "hauptstadt aller spieler",
+      "portale nach löwenstein",
+      "wo treffen sich spieler"
+    ],
+    "answer": "Löwenstein ist der zentrale, völkerübergreifende Stadtknoten von Guild Wars 2. Dort findest du wichtige Dienste wie Bank, Handelsposten, Handwerksstationen, Händler und Portale zu anderen Städten beziehungsweise Regionen. Anders als die fünf Volkshauptstädte ist Löwenstein nicht an eine bestimmte Rasse gebunden.",
+    "source": "https://wiki.guildwars2.com/wiki/Lion%27s_Arch",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "gw2-waypoints-travel",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "wegmarken",
+      "wegmarke benutzen",
+      "schnellreise",
+      "wie reise ich schnell",
+      "karte teleportieren",
+      "wegmarke freischalten",
+      "kosten schnellreise"
+    ],
+    "answer": "Wegmarken sind die Schnellreisepunkte in Guild Wars 2. Entdeckte und freigeschaltete Wegmarken kannst du über die Weltkarte auswählen, um dorthin zu teleportieren. Die Reise kostet normalerweise etwas Kupfer, abhängig von der Entfernung. Ist eine Wegmarke umkämpft, kann sie vorübergehend nicht benutzt werden. Neue Karten erkundest du zu Fuß, mit Reittieren oder anderen freigeschalteten Bewegungsfähigkeiten.",
+    "source": "https://wiki.guildwars2.com/wiki/Waypoint",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "gw2-crafting-basics",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "handwerk berufe",
+      "handwerksberufe",
+      "crafting anfangen",
+      "wie stelle ich sachen her",
+      "handwerk leveln",
+      "handwerksstation"
+    ],
+    "answer": "Handwerk betreibst du an passenden Handwerksstationen in Städten und Außenposten. Es gibt neun Handwerksdisziplinen: Rüstungsschmied, Lederer, Schneider, Waffenschmied, Kunsthandwerker, Juwelier, Konstrukteur, Koch und Waidmann. Ein Charakter kann gleichzeitig zwei Disziplinen aktiv haben; gegen eine Gebühr kannst du wechseln und den bisherigen Fortschritt später wieder aufnehmen. Rezepte und Materialien bestimmen, was du herstellen kannst.",
+    "source": "https://wiki.guildwars2.com/wiki/Crafting",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "gw2-equipment-basics",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "ausrüstung verstehen",
+      "rüstung werte",
+      "gear verbessern",
+      "seltenheit ausrüstung",
+      "exotisch aufgestiegen legendär",
+      "waffen rüstung schmuck"
+    ],
+    "answer": "Ausrüstung besteht unter anderem aus Waffen, Rüstung und Schmuck. Seltenheitsstufen reichen von einfach bis legendär. Auf Stufe 80 ist exotische Ausrüstung ein guter Einstieg; aufgestiegene Ausrüstung hat höhere Werte und ist für höherstufige Fraktale wichtig. Legendäre Ausrüstung hat dieselben Grundwerte wie aufgestiegene Ausrüstung, bietet aber flexible Wertewahl und Komfortfunktionen. Achte beim Zusammenstellen auf passende Attribute für deine Profession und Spielweise.",
+    "source": "https://wiki.guildwars2.com/wiki/Equipment",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "gw2-hero-points-vs-mastery",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "heldenpunkte beherrschungspunkte unterschied",
+      "heldenpunkte wofür",
+      "beherrschungspunkte unterschied",
+      "spezialisierungen freischalten",
+      "fertigkeiten freischalten",
+      "heldenherausforderungen"
+    ],
+    "answer": "Heldenpunkte und Beherrschungspunkte sind zwei verschiedene Fortschrittssysteme. Heldenpunkte erhältst du unter anderem durch Stufenaufstiege und Heldenherausforderungen; sie schalten Fertigkeiten und Spezialisierungen für den jeweiligen Charakter frei. Beherrschungspunkte gehören zum accountweiten Beherrschungssystem für Stufe-80-Charaktere und werden zum Trainieren von Beherrschungslinien ausgegeben. Ein Heldenpunkt ersetzt keinen Beherrschungspunkt und umgekehrt.",
+    "source": "https://wiki.guildwars2.com/wiki/Hero_point",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "gw2-jumping-puzzles-purpose",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "sprungrätsel wofür",
+      "was bringen sprungrätsel",
+      "jumping puzzle belohnung",
+      "rätsel belohnungen",
+      "sprungrätsel truhen erfolge"
+    ],
+    "answer": "Sprungrätsel sind optionale Erkundungsherausforderungen mit versteckten Wegen und Plattformpassagen. Je nach Rätsel gibt es eine Abschluss- oder Bonus-Truhe, Beute und Erfolgspunkte; einzelne Rätsel hängen außerdem mit Sammlungen oder Beherrschungspunkten zusammen. Nicht jedes Rätsel belohnt alles davon. Prüfe deshalb beim konkreten Rätsel die zugehörigen Erfolge und Belohnungen.",
+    "source": "https://wiki.guildwars2.com/wiki/Jumping_puzzle",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "gw2-map-exploration-basics",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "karte erkunden",
+      "kartenabschluss",
+      "karte komplettieren",
+      "herzchen wegmarken panoramen",
+      "erkundungspunkte karte",
+      "100 prozent karte"
+    ],
+    "answer": "Zum Erkunden einer GW2-Karte gehören je nach Karte Wegmarken, Sehenswürdigkeiten, Aussichtspunkte, Heldenherausforderungen und Erkundungsgebiete. Die Weltkarte zeigt deinen Fortschritt. Ein vollständiger Kartenabschluss belohnt dich unter anderem mit Kartenabschluss-Belohnungen; die genaue Belohnung hängt von der Kartenstufe und dem Gebiet ab. Nicht jede Kartenart verwendet alle Erkundungselemente.",
+    "source": "https://wiki.guildwars2.com/wiki/Map_completion",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "gw2-secret-areas-and-mini-dungeons",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "geheime höhlen",
+      "versteckte höhlen",
+      "geheime eingänge",
+      "mini dungeon",
+      "mini dungeons",
+      "versteckte bereiche",
+      "geheime orte finden"
+    ],
+    "answer": "In Tyria gibt es versteckte Höhlen, geheime Eingänge und Mini-Dungeons. Zugänge können hinter Wasserfällen, in Ruinen, unterirdischen Tunneln oder erst nach Events erreichbar sein. Mini-Dungeons enthalten oft Gegner, Mechaniken oder Truhen. Der genaue Eingang und mögliche Voraussetzungen sind immer kartenabhängig; suche deshalb nach dem Namen der Karte oder des konkreten Ortes.",
+    "source": "https://wiki.guildwars2.com/wiki/Mini-dungeon",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
   }
 ]
