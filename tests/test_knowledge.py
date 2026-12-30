@@ -207,6 +207,24 @@ class KnowledgeTests(unittest.TestCase):
         self.assertIn("Langbogen", match.entry["answer"])
         self.assertIn("Großschwert", match.entry["answer"])
 
+    def test_gw2_mount_questions_route_to_the_right_guides(self):
+        entries = load_entries()
+        cases = [
+            ("Welche Reittiere gibt es in GW2?", "gw2-mounts-overview"),
+            ("Wie bekomme ich alle Reittiere in Guild Wars 2?", "gw2-mounts-overview"),
+            ("Wie bekomme ich Springer, Skimmer und Schakal?", "gw2-path-of-fire-mounts"),
+            ("Wie bekomme ich Greif, Rollkäfer und Himmelsschuppe?", "gw2-advanced-mounts"),
+            ("Wie schalte ich die Kriegsklaue für PvE frei?", "gw2-warclaw-unlock"),
+            ("Wie bekomme ich die Belagerungsschildkröte?", "gw2-siege-turtle-unlock"),
+            ("Wie schalte ich den Skimmer über Visions of Eternity frei?", "gw2-skimmer-visions-of-eternity"),
+            ("Wie bekomme ich ein Reittier in Guild Wars 2?", "gw2-first-mount-raptor"),
+        ]
+        for question, expected_id in cases:
+            with self.subTest(question=question):
+                match = search_knowledge(question, entries, "Guild Wars 2")
+                self.assertIsNotNone(match)
+                self.assertEqual(match.entry["id"], expected_id)
+
     def test_new_knowledge_entries_match_realistic_questions(self):
         entries = load_entries()
         cases = [
