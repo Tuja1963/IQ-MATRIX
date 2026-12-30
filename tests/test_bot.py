@@ -76,6 +76,17 @@ class BotRoutingTests(unittest.IsolatedAsyncioTestCase):
         self.assertIn("keinen geprüften Eintrag", message.reply.await_args.args[0])
         await bot.close()
 
+    async def test_curated_gw2_knowledge_precedes_item_search(self):
+        bot = self.make_bot()
+        message = make_message("Wie bekomme ich Sonnenaufgang in GW2?")
+        with patch("bot.search_items") as item_search, patch("bot.fetch_item_details", new_callable=AsyncMock) as fetch_details:
+            await bot.on_message(message)
+        item_search.assert_not_called()
+        fetch_details.assert_not_awaited()
+        message.reply.assert_awaited_once()
+        self.assertIn("legendäres Großschwert", message.reply.await_args.args[0])
+        await bot.close()
+
     async def test_bare_gw2_name_does_not_trigger_item_search(self):
         bot = self.make_bot()
         message = make_message("Guild Wars 2")
