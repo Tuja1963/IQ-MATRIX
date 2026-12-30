@@ -731,5 +731,299 @@
     "answer": "Für den Cayo-Perico-Heist musst du Miguel Madrazo im Music Locker treffen und anschließend das Kosatka-U-Boot kaufen. Das U-Boot dient als Basis für die Planung und Vorbereitung des Überfalls. Erst wenn du diese Voraussetzungen erfüllst, kannst du die Erkundung und die weiteren Vorbereitungen starten.",
     "source": "https://www.rockstargames.com/de/reddeadonline/newswire/article/o349k5525534k7/gta-online-starter-tips",
     "source_type": "Offizieller Rockstar-Einsteigerleitfaden"
+  },
+  {
+    "id": "gw2-professions-basics",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "klassen gw2",
+      "professionen",
+      "berufe charakter",
+      "welche klassen gibt es",
+      "klasse wechseln",
+      "profession wählen"
+    ],
+    "answer": "Guild Wars 2 hat neun spielbare Klassen, die im Spiel „Professionen“ heißen: Wächter, Krieger, Ingenieur, Waldläufer, Dieb, Elementarmagier, Mesmer, Nekromant und Wiedergänger. Die Profession bestimmt unter anderem Waffen, Fertigkeiten und Klassenmechanik. Die einmal gewählte Grundprofession eines Charakters lässt sich nicht wechseln. Auf Stufe 80 können – abhängig von den besessenen Erweiterungen – Elite-Spezialisierungen freigeschaltet werden, die den Spielstil verändern.",
+    "source": "https://wiki.guildwars2.com/wiki/Profession",
+    "source_type": "Guild-Wars-2-Wiki"
+  },
+  {
+    "id": "gw2-weapons-basics",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "waffen funktionieren gw2",
+      "waffenfertigkeiten",
+      "waffe skills",
+      "waffenwechsel",
+      "waffen bestimmen fertigkeiten"
+    ],
+    "answer": "In Guild Wars 2 bestimmen ausgerüstete Waffen die ersten fünf Fertigkeiten der Fertigkeitenleiste. Welche Waffen verfügbar sind, hängt von deiner Profession und teilweise von freigeschalteten Spezialisierungen oder Erweiterungsfunktionen ab. Ein Waffenwechsel kann deshalb nicht nur die Werte, sondern auch deine komplette Angriffs- und Unterstützungsweise verändern.",
+    "source": "https://wiki.guildwars2.com/wiki/Weapon",
+    "source_type": "Guild-Wars-2-Wiki"
+  },
+  {
+    "id": "gw2-ranger-weapons-and-pet",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "waldläufer waffen",
+      "ranger waffen",
+      "welche waffen waldläufer",
+      "waldläufer pet",
+      "ranger begleiter",
+      "waffen für ranger"
+    ],
+    "answer": "Der Waldläufer kämpft mit einem Tiergefährten, den du im Kampf wechseln kannst. Zu seinen Waffenoptionen gehören unter anderem Langbogen und Kurzbogen für Distanzkampf sowie Großschwert und Schwert für den Nahkampf. Axt, Dolch, Fackel und Kriegshorn können je nach Hand und Freischaltung ergänzt werden. Elite-Spezialisierungen und Erweiterungsfreischaltungen erweitern die Auswahl, etwa Stab beim Druiden oder Hammer beim Ungezähmten. Welche Kombination sinnvoll ist, hängt davon ab, ob du Schaden auf Distanz, Nahkampf, Zustände oder Unterstützung spielen möchtest.",
+    "source": "https://wiki.guildwars2.com/wiki/Ranger",
+    "source_type": "Guild-Wars-2-Wiki"
+  },
+  {
+    "id": "cold-war-zombies-progression",
+    "game": "Call of Duty: Black Ops Cold War",
+    "aliases": [
+      "cold war",
+      "black ops cold war",
+      "bo cold war",
+      "cod cold war"
+    ],
+    "keywords": [
+      "zombies fortschritt",
+      "zombies verbessern",
+      "waffen leveln zombies",
+      "aetherium kristalle",
+      "fähigkeiten freischalten"
+    ],
+    "answer": "In Black Ops Cold War Zombies kannst du Fortschritt dauerhaft über die Fertigkeiten-Menüs aufbauen. Aetherium-Kristalle schalten Verbesserungen für Perks, Munitionsmods, Field Upgrades und Waffenklassen frei. Überlege zuerst, ob du länger überleben, schneller Schaden verursachen oder dein Team unterstützen möchtest, und investiere die Kristalle passend zu deinem Spielstil.",
+    "source": "https://www.callofduty.com/blog/2021/07/black-ops-cold-war-zombies-mauer-der-toten-tips",
+    "source_type": "Offizieller Call-of-Duty-Leitfaden"
+  },
+  {
+    "id": "cold-war-zombies-maps",
+    "game": "Call of Duty: Black Ops Cold War",
+    "aliases": [
+      "cold war",
+      "black ops cold war",
+      "bo cold war",
+      "cod cold war"
+    ],
+    "keywords": [
+      "zombies karten",
+      "welche zombies maps",
+      "die maschine firebase z mauer der toten",
+      "outbreak modus",
+      "zombies spielmodi"
+    ],
+    "answer": "Black Ops Cold War Zombies bietet rundenbasierte Karten wie Die Maschine, Firebase Z und Mauer der Toten sowie den großflächigeren Outbreak-Modus. Die Karten unterscheiden sich in Aufbau, Aufgaben und Geheimnissen. Wenn du Hilfe brauchst, nenne die konkrete Karte und den Schritt oder Gegenstand, an dem du festhängst.",
+    "source": "https://www.callofduty.com/uk/en/blog/2021/07/call-of-duty-black-ops-cold-war-zombies-story-so-far",
+    "source_type": "Offizieller Call-of-Duty-Überblick"
+  },
+  {
+    "id": "cold-war-zombies-raygun",
+    "game": "Call of Duty: Black Ops Cold War",
+    "aliases": [
+      "cold war",
+      "black ops cold war",
+      "bo cold war",
+      "cod cold war"
+    ],
+    "keywords": [
+      "ray gun finden",
+      "raygun finden",
+      "wunderwaffe bekommen",
+      "mystery box ray gun",
+      "ray gun die maschine"
+    ],
+    "answer": "Die Ray Gun ist eine seltene Wunderwaffe in Cold War Zombies. Ein möglicher Weg ist die Mystery Box, deren Waffeninhalt zufällig ist. Du kannst den Erhalt daher nicht garantieren. Wenn du eine bestimmte Karte spielst, sollte der konkrete Kartenweg separat geprüft werden, bevor du dich auf einen Easter-Egg-Schritt verlässt.",
+    "source": "https://www.callofduty.com/blog/2020/11/Black-Ops-Cold-War-Boot-Camp-30-Tips",
+    "source_type": "Offizieller Call-of-Duty-Leitfaden"
+  },
+  {
+    "id": "mw3-zombies-contracts",
+    "game": "Call of Duty: Modern Warfare III",
+    "aliases": [
+      "mw3",
+      "modern warfare 3",
+      "modern warfare iii",
+      "cod mw3"
+    ],
+    "keywords": [
+      "mw3 zombies verträge",
+      "contracts mwz",
+      "essence verdienen",
+      "vertrag aktiv",
+      "outlast escort spore control"
+    ],
+    "answer": "In Modern Warfare III Zombies bringen Verträge Essence. Diese Währung brauchst du unter anderem für Wall-Buy-Waffen, Pack-a-Punch, Perks und die Mystery Box. Zu den Vertragsarten gehören beispielsweise Spore Control, Outlast, Escort und Deliver Cargo. Ein Trupp kann immer nur einen Vertrag gleichzeitig aktiv haben.",
+    "source": "https://www.callofduty.com/guides/training/call-of-duty-modern-warfare-iii-play-guides-training-zombies",
+    "source_type": "Offizieller Activision-Spielguide"
+  },
+  {
+    "id": "mw3-zombies-exfil",
+    "game": "Call of Duty: Modern Warfare III",
+    "aliases": [
+      "mw3",
+      "modern warfare 3",
+      "modern warfare iii",
+      "cod mw3"
+    ],
+    "keywords": [
+      "mw3 zombies exfil",
+      "erfolgreich extrahieren",
+      "exfil verlieren ausrüstung",
+      "was passiert bei tod zombies",
+      "ausrüstung sichern"
+    ],
+    "answer": "Die Extraktion ist in MW3 Zombies wichtig, um gefundene Ausrüstung und Schematics zu sichern. Wenn du eliminiert wirst, verlierst du grundsätzlich die mitgeführte Ausrüstung. Suche auf der Karte nach einem Exfil-Punkt und rufe die Extraktion, wenn du deine Beute sicher nach Hause bringen möchtest. Für Missionsfortschritt kann eine Extraktion je nach Aufgabe trotzdem nicht immer zwingend sein.",
+    "source": "https://www.callofduty.com/guides/zombies/call-of-duty-guides-modern-warfare-zombies-overview-and-lore",
+    "source_type": "Offizieller Activision-Spielguide"
+  },
+  {
+    "id": "mw3-zombies-schematics",
+    "game": "Call of Duty: Modern Warfare III",
+    "aliases": [
+      "mw3",
+      "modern warfare 3",
+      "modern warfare iii",
+      "cod mw3"
+    ],
+    "keywords": [
+      "mw3 schematics",
+      "schematics herstellen",
+      "baupläne herstellen",
+      "acquisitions",
+      "gegenstände craften zombies"
+    ],
+    "answer": "Schematics sind Baupläne, mit denen du bestimmte Acquisitions außerhalb eines Einsatzes herstellen kannst. Du musst einen gefundenen Bauplan erfolgreich extrahieren, damit er dauerhaft freigeschaltet wird. Die hergestellten Acquisitions sind Verbrauchsgegenstände; nach dem Einsatz gelten jeweils eigene Abklingzeiten, bevor du sie erneut herstellen kannst.",
+    "source": "https://www.callofduty.com/guides/zombies/call-of-duty-guides-modern-warfare-zombies-overview-and-lore",
+    "source_type": "Offizieller Activision-Spielguide"
+  },
+  {
+    "id": "bf6-classes-overview",
+    "game": "Battlefield 6",
+    "aliases": [
+      "battlefield 6",
+      "bf6",
+      "battlefield six"
+    ],
+    "keywords": [
+      "bf6 klassen",
+      "assault support engineer recon",
+      "welche klasse battlefield",
+      "klassen rollen"
+    ],
+    "answer": "Battlefield 6 hat vier Kernklassen: Assault, Support, Engineer und Recon. Assault ist für Vorstöße und Mobilität gedacht, Support versorgt und heilt Teammitglieder, Engineer bekämpft gegnerische Fahrzeuge und repariert verbündete Fahrzeuge, Recon klärt Gegner auf und unterstützt auf Distanz. Wähle die Klasse passend zur Aufgabe, die deinem Squad gerade fehlt.",
+    "source": "https://www.ea.com/games/battlefield/battlefield-6/features/classes",
+    "source_type": "Offizielle EA-Klassenübersicht"
+  },
+  {
+    "id": "bf6-weapons-loadouts",
+    "game": "Battlefield 6",
+    "aliases": [
+      "battlefield 6",
+      "bf6",
+      "battlefield six"
+    ],
+    "keywords": [
+      "bf6 loadout",
+      "ausrüstung erstellen",
+      "waffenklassen",
+      "waffen ausrüstung",
+      "freie begrenzte waffen"
+    ],
+    "answer": "Ein Loadout in Battlefield 6 besteht unter anderem aus Primärwaffe, Sekundärwaffe, Gadgets, Granate, Nahkampfwaffe und Trainingspfad. Bei freien Waffen können alle Klassen verschiedene Waffentypen nutzen; bei begrenzten Waffen ist die Auswahl an die jeweilige Klasse gebunden. Prüfe deshalb vor dem Ausrüsten, welche Waffenregel in der gewählten Playlist gilt.",
+    "source": "https://help.ea.com/de/articles/battlefield/battlefield-6/class-guide/",
+    "source_type": "Offizieller EA-Leitfaden"
+  },
+  {
+    "id": "bf6-game-modes",
+    "game": "Battlefield 6",
+    "aliases": [
+      "battlefield 6",
+      "bf6",
+      "battlefield six"
+    ],
+    "keywords": [
+      "bf6 spielmodi",
+      "spielmodi battlefield 6",
+      "team deathmatch domination escalation",
+      "modus wählen"
+    ],
+    "answer": "Battlefield 6 bietet unterschiedliche Multiplayer-Modi mit verschiedenen Zielen. In Team Deathmatch zählt vor allem die Zahl der Abschüsse, in Domination müssen Teams Kontrollpunkte halten. Escalation dreht sich um die Kontrolle strategischer Gebiete, wobei sich die Zahl der umkämpften Punkte im Verlauf verändert. Richte deine Klasse und Ausrüstung nach dem Ziel des Modus aus.",
+    "source": "https://www.ea.com/games/battlefield/battlefield-6/news/modes",
+    "source_type": "Offizielle EA-Modusübersicht"
+  },
+  {
+    "id": "fs25-farm-start",
+    "game": "Farming Simulator 25",
+    "aliases": [
+      "fs25",
+      "ls25",
+      "farming simulator 25",
+      "landwirtschafts simulator 25"
+    ],
+    "keywords": [
+      "fs25 anfangen",
+      "farm starten",
+      "was zuerst machen farming simulator",
+      "betriebszweige",
+      "ackerbau tierhaltung forstwirtschaft"
+    ],
+    "answer": "In Farming Simulator 25 kannst du dich auf drei grundlegende Betriebszweige konzentrieren: Ackerbau, Tierhaltung und Forstwirtschaft. Du kannst Felder bewirtschaften und Ernten verkaufen, Tiere versorgen und ihre Produkte nutzen oder Holz schlagen und weiterverarbeiten. Land für Felder, Gebäude, Ställe und Wälder kaufst du über die Landkarte beziehungsweise das Kaufmenü. Produktionsketten und Bauprojekte helfen dir, deinen Betrieb auszubauen.",
+    "source": "https://manuals.giants-software.com/Farming_Simulator_25/Basegame/lang/en/FS25-manual_EN.pdf#page=6",
+    "source_type": "Offizielles GIANTS-Handbuch"
+  },
+  {
+    "id": "fs25-field-work",
+    "game": "Farming Simulator 25",
+    "aliases": [
+      "fs25",
+      "ls25",
+      "farming simulator 25",
+      "landwirtschafts simulator 25"
+    ],
+    "keywords": [
+      "feld bearbeiten",
+      "ackerbau ablauf",
+      "säen düngen ernten",
+      "feldarbeit reihenfolge",
+      "unkraut steine kalk pflügen"
+    ],
+    "answer": "Bei der Feldarbeit in FS25 richten sich die Arbeitsschritte nach Feldzustand und Fruchtart. Prüfe zuerst die Feldinformationen und den Aussaatkalender. Je nach Bedarf folgen Bodenbearbeitung, Säen oder Pflanzen, Düngen und Unkrautbekämpfung. Ernte mit einem passenden Mähdrescher und Schneidwerk und transportiere die Ernte anschließend zum Verkauf, Lager oder einer Produktionsstätte. Nicht jedes Feld benötigt vor jeder Aussaat alle Arbeitsschritte.",
+    "source": "https://manuals.giants-software.com/Farming_Simulator_25/Basegame/lang/en/FS25-manual_EN.pdf#page=11",
+    "source_type": "Offizielles GIANTS-Handbuch"
+  },
+  {
+    "id": "fs25-production-chains-basics",
+    "game": "Farming Simulator 25",
+    "aliases": [
+      "fs25",
+      "ls25",
+      "farming simulator 25",
+      "landwirtschafts simulator 25"
+    ],
+    "keywords": [
+      "fs25 produktionen",
+      "produktionsketten wie funktionieren",
+      "rohstoffe verarbeiten",
+      "fabrik betreiben",
+      "sägewerk möbel"
+    ],
+    "answer": "Produktionsketten verwandeln Rohstoffe in höher verarbeitete Waren. Ein Sägewerk macht aus angelieferten Baumstämmen beispielsweise Bretter; eine Schreinerei kann daraus Möbel herstellen. Du kannst vorhandene Produktionsstätten nutzen oder eigene Fabriken über das Baumenü errichten, sofern du das nötige Geld und Land hast. Prüfe in der Produktionsübersicht, welche Rohstoffe eine Fabrik benötigt und welche Waren sie ausgibt.",
+    "source": "https://manuals.giants-software.com/Farming_Simulator_25/Basegame/lang/en/FS25-manual_EN.pdf#page=18",
+    "source_type": "Offizielles GIANTS-Handbuch"
   }
 ]
