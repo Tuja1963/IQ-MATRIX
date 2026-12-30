@@ -1256,5 +1256,47 @@
     "answer": "In Battlefield 6 steigst du in ein Fahrzeug ein, wenn es frei ist oder noch einen freien Sitz hat. Auf bestimmten Karten kannst du auch über den Einsatzbildschirm direkt in einem verfügbaren Fahrzeug spawnen. Fahrzeuge passt du unter **Ausrüstungen > Fahrzeuge** an: Wähle den Fahrzeugtyp und dann das konkrete Fahrzeug, um Waffen und Ausrüstung zu ändern. Gesperrte Teile zeigen im Menü, welche Freischaltung nötig ist. Panzer sind besonders wirksam zur Unterstützung der Infanterie und beim Blockieren wichtiger Wege; lass sie in Gefechtspausen von einem Engineer/Pionier reparieren.",
     "source": "https://help.ea.com/de/articles/battlefield/battlefield-6/vehicles-guide/",
     "source_type": "Offizieller EA-Fahrzeugleitfaden"
+  },
+  {
+    "id": "cold-war-campaign-basics",
+    "game": "Call of Duty: Black Ops Cold War",
+    "aliases": [
+      "cold war",
+      "black ops cold war",
+      "bo cold war",
+      "cod cold war"
+    ],
+    "keywords": [
+      "cold war kampagne anfangen",
+      "kampagne black ops cold war",
+      "schwierigkeitsgrad cold war kampagne",
+      "cold war kampagne schwierigkeit ändern",
+      "wie starte ich die kampagne cold war",
+      "cold war einzelspieler"
+    ],
+    "answer": "Die Kampagne von Black Ops Cold War bietet mehrere Schwierigkeitsgrade. Wenn du neu bei Call of Duty bist, starte am besten auf **Rekrut** oder **Regulär**; du kannst den Schwierigkeitsgrad während des Spiels im Pausenmenü ändern. Die erste Mission **Nowhere Left to Run** führt dich in grundlegende Abläufe wie Zielen, Schießen, Ausrüstung, Deckung und Bewegung ein. So kannst du erst die Steuerung kennenlernen und später den Anspruch erhöhen.",
+    "source": "https://www.callofduty.com/de/blog/2020/11/Black-Ops-Cold-War-Boot-Camp-30-Tips",
+    "source_type": "Offizieller Call-of-Duty-Leitfaden zur Kampagne"
+  },
+  {
+    "id": "mw3-campaign-open-combat",
+    "game": "Call of Duty: Modern Warfare III",
+    "aliases": [
+      "mw3",
+      "modern warfare 3",
+      "modern warfare iii",
+      "cod mw3"
+    ],
+    "keywords": [
+      "mw3 open combat mission",
+      "offene kampfmission mw3",
+      "mw3 kampagne schleichend spielen",
+      "mw3 kampagne ausrüstung finden",
+      "wie spiele ich open combat missions",
+      "mw3 kampagne mission wiederholen ausrüstung"
+    ],
+    "answer": "Die **Open Combat Missions** in der MWIII-Kampagne geben dir mehrere Wege zum Missionsziel. Du kannst Gegner umgehen und leise vorgehen oder offensiv kämpfen. Durchsuche das Gebiet nach zusätzlichen Waffen, Ausrüstung und Versorgungskisten; Seilrutschen, Aufstiegshilfen und Fallschirm helfen bei der Bewegung. Bei späteren Durchläufen kannst du gefundene Ausrüstung für deine Startausstattung nutzen. Wenn ein direkter Angriff nicht klappt, ändere den Weg oder die Taktik.",
+    "source": "https://www.callofduty.com/guides/training/call-of-duty-modern-warfare-III-campaign-play-guides-training",
+    "source_type": "Offizieller Activision-Leitfaden zur MWIII-Kampagne"
   }
 ]
