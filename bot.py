@@ -124,7 +124,7 @@ class IQMatrixBot(commands.Bot):
 
         if game == "Guild Wars 2" and self.gw2_items:
             item_query = extract_item_query(content)
-            generic_queries = {"eine waffe", "waffe", "gegenstand", "item", "eine item", "einen gegenstand"}
+            generic_queries = {"eine waffe", "waffe", "gegenstand", "item", "eine item", "einen gegenstand", "guild wars 2", "gw2"}
             if item_query.casefold() not in generic_queries:
                 matches = search_items(item_query, self.gw2_items)
                 if matches:
