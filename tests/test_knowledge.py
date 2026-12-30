@@ -4,7 +4,7 @@ from pathlib import Path
 
 from knowledge import detect_game, format_follow_up, load_entries, search_knowledge
 from knowledge.sources import detect_source_topic, format_source_directory, get_sources_for_game, load_source_registry
-from steam_news import STEAM_APP_IDS, clean_blurb, parse_news
+from steam_news import STEAM_APP_IDS, clean_blurb, parse_news\nfrom source_research import build_article_url, clean_wiki_text, format_live_results, parse_search_payload
 
 
 ENTRIES = [
@@ -51,7 +51,51 @@ class KnowledgeTests(unittest.TestCase):
     def test_source_directory_uses_detected_topic(self):
         response = format_source_directory("Guild Wars 2", topic="karten")
         self.assertIn("Thema **karten**", response)
-        self.assertIn("gw2-wiki-de", response)
+        self.assertIn("Guild Wars 2 Wiki (Deutsch)", response)
+
+    def test_live_research_result_parser_cleans_and_attributes_wiki_extracts(self):
+        payload = {"query": {"pages": {"1": {
+            "title": "Greif",
+            "extract": "<p>Der <b>Greif</b> ist ein Reittier.</p>",
+        }}}}
+        source = {
+            "article_base": "https://wiki-de.guildwars2.com/wiki/",
+            "label": "Guild Wars 2 Wiki (Deutsch)",
+            "source_type": "Community-Wiki",
+        }
+        results = parse_search_payload(payload, source)
+        self.assertEqual(results[0]["excerpt"], "Der Greif ist ein Reittier.")
+        self.assertEqual(results[0]["url"], "https://wiki-de.guildwars2.com/wiki/Greif")
+        self.assertEqual(results[0]["source_type"], "Community-Wiki")
+
+    def test_live_research_rejects_empty_extract_without_inventing_content(self):
+        payload = {"query": {"pages": {"2": {"title": "Unbekannt", "extract": ""}}}}
+        source = {
+            "article_base": "https://wiki-de.guildwars2.com/wiki/",
+            "label": "Guild Wars 2 Wiki (Deutsch)",
+            "source_type": "Community-Wiki",
+        }
+        results = parse_search_payload(payload, source)
+        self.assertIn("Artikel", results[0]["excerpt"])
+
+    def test_wiki_text_and_article_url_are_safely_formatted(self):
+        self.assertEqual(clean_wiki_text("A &amp; B <i>Test</i>"), "A & B Test")
+        self.assertEqual(
+            build_article_url("https://wiki-de.guildwars2.com/wiki/", "Himmelsschuppe"),
+            "https://wiki-de.guildwars2.com/wiki/Himmelsschuppe",
+        )
+
+    def test_live_research_results_are_labeled_as_unverified_excerpts(self):
+        result = {
+            "title": "Greif",
+            "excerpt": "Ein Reittier.",
+            "url": "https://wiki-de.guildwars2.com/wiki/Greif",
+            "source": "Guild Wars 2 Wiki (Deutsch)",
+            "source_type": "Community-Wiki",
+        }
+        formatted = format_live_results("Guild Wars 2", [result])
+        self.assertIn("Community-Wiki", formatted)
+        self.assertIn("keine vollständig geprüfte", formatted)
 
     def test_unknown_game_has_no_sources(self):
         self.assertEqual(get_sources_for_game("Nicht unterstütztes Spiel"), [])
