@@ -44,6 +44,41 @@ Quellenreihenfolge:
 
 Jeder Eintrag enthält eine eigene kurze Zusammenfassung und einen direkten Link. Offizielle Aussagen und Community-Hinweise dürfen nicht vermischt werden. Wenn eine Information nicht verlässlich belegt ist, gibt IQ MATRIX keine erfundene Lösung aus.
  
+## Wissensprinzip: vom Spielerziel zum Lösungsweg
+
+IQ MATRIX beantwortet Spielhilfen möglichst **zielorientiert**. Ausgangspunkt ist nicht nur ein Begriff, sondern das Vorhaben des Spielers: einen Gegenstand, ein Fahrzeug, ein Reittier, eine Waffe, ein Material oder eine Produktionsware zu erhalten oder herzustellen.
+
+Wenn es für das Thema relevant ist, soll ein Wissenseintrag diese Punkte abdecken:
+
+1. **Ziel:** Was möchte der Spieler freischalten, finden, kaufen, bauen oder produzieren?
+2. **Voraussetzungen:** Welche Stufe, Mission, Erweiterung, Sammlung, Herausforderung, Immobilie, Maschine oder Freischaltung wird benötigt?
+3. **Beschaffung:** Wo und auf welchem Weg erhält man den Gegenstand, das Material oder die Maschine?
+4. **Alternativen:** Gibt es andere Wege, Händler, Währungen, Belohnungen, Zufallsfunde oder Tauschmöglichkeiten?
+5. **Kosten und Aufwand:** Welche Spielwährung, Materialien, Zeit oder Vorbereitung sind erforderlich?
+6. **Verwendung:** Wofür wird das Ergebnis gebraucht und welcher nächste Schritt folgt?
+
+Nicht jeder Eintrag benötigt alle Punkte. Es dürfen keine künstlichen Schritte ergänzt werden, nur um eine Checkliste zu füllen. Wenn ein alternativer Weg nicht belegt ist, wird er nicht behauptet.
+
+### Spielbezogene Umsetzung
+
+Die gemeinsame Ziel- und Lösungslogik darf nicht die Eigenheiten der Spiele verwischen:
+
+- **Guild Wars 2:** Sammlungen, Erfolge, Beherrschungen, Kartenwährungen, Händler, Events, Wegpunkte, Portale, Rezepte und alternative Beschaffungswege.
+- **GTA Online:** Kauf- und Freischaltbedingungen, Immobilien, Fahrzeuge, Raubüberfall-Vorbereitungen, Geschäftsversorgung, Warenproduktion und Verkaufswege.
+- **Black Ops Cold War:** Waffen- und Aufsatzfreischaltungen, Zombies-Karten, Wunderwaffen, Easter Eggs, Herausforderungen und Belohnungen.
+- **Modern Warfare III:** Waffenplattformen, Arsenal-Freischaltungen, Zombies-Missionen, Baupläne, Schemata, Tarnungen und Exfiltration.
+- **Battlefield 6:** Klassen, Waffen, Gadgets, Fahrzeuge, Aufträge, Herausforderungen und Squad-Rollen.
+- **Farming Simulator 25:** Feldzustand, Arbeitsschritte, Saatgut, Dünger, Maschinen und Geräte, Ernte, Lagerung, Tierhaltung und Produktionsketten.
+
+### Qualitätsregeln
+
+- Offizielle Quellen zuerst; Community-Wissen klar kennzeichnen.
+- Konkrete Fundorte, Kosten und Voraussetzungen nur nennen, wenn sie belegt sind.
+- Alternative Wege ausdrücklich als Alternativen kennzeichnen.
+- Dynamische Inhalte wie rotierende Angebote, zeitlich begrenzte Events oder wechselnde Belohnungen nicht als dauerhaft garantieren.
+- Wenn ein Spielerziel mehrere Schritte hat, den Weg in sinnvoller Reihenfolge erklären.
+- Lieber eine ehrliche Rückfrage oder eine klar benannte Wissenslücke als eine erfundene Lösung.
+
 ## Tests
 `python -m unittest discover -s tests -v`
 
