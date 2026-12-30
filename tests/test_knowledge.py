@@ -261,6 +261,35 @@ class KnowledgeTests(unittest.TestCase):
                 self.assertEqual(match.entry["id"], expected_id)
 
 
+    def test_gw2_dodge_question_uses_practical_dodge_entry(self):
+        entries = load_entries()
+        match = search_knowledge("Wie weiche ich Angriffen in GW2 aus?", entries, "Guild Wars 2")
+        self.assertIsNotNone(match)
+        self.assertEqual(match.entry["id"], "gw2-dodging-basics")
+        self.assertIn("50 Ausdauer", match.entry["answer"])
+
+    def test_gw2_downed_state_question_has_revival_guidance(self):
+        entries = load_entries()
+        match = search_knowledge("Was passiert, wenn ich in GW2 sterbe?", entries, "Guild Wars 2")
+        self.assertIsNotNone(match)
+        self.assertEqual(match.entry["id"], "gw2-downed-state")
+        self.assertIn("wiederbeleben", match.entry["answer"])
+
+    def test_fs25_crop_calendar_question_uses_seasonal_growth_entry(self):
+        entries = load_entries()
+        match = search_knowledge("Wann kann ich in FS25 welche Feldfrucht säen?", entries, "Farming Simulator 25")
+        self.assertIsNotNone(match)
+        self.assertEqual(match.entry["id"], "fs25-crop-calendar-seasons")
+        self.assertIn("Saisonales Wachstum", match.entry["answer"])
+
+    def test_fs25_rain_harvest_question_uses_weather_entry(self):
+        entries = load_entries()
+        match = search_knowledge("Warum kann ich bei Regen in FS25 nicht ernten?", entries, "Farming Simulator 25")
+        self.assertIsNotNone(match)
+        self.assertEqual(match.entry["id"], "fs25-weather-harvest")
+        self.assertIn("Regen oder Schnee", match.entry["answer"])
+
+
 class SteamNewsTests(unittest.TestCase):
     def test_all_supported_games_have_the_expected_steam_app_ids(self):
         self.assertEqual(STEAM_APP_IDS, {
