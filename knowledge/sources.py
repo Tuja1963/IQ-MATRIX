@@ -75,7 +75,7 @@ _TOPIC_HINTS = {
     "klassen": ("klasse", "klassen", "profession", "beruf", "spezialisierung"),
     "waffen": ("waffe", "waffen", "gewehr", "pistole", "bogen", "schwert"),
     "gegenstaende": ("gegenstand", "gegenstände", "item", "items", "ausrüstung", "ruestung"),
-    "fundorte": ("fundort", "fundorte", "finden", "wo bekomme", "wo finde"),
+    "fundorte": ("fundort", "fundorte"),
     "events": ("event", "events", "meta", "weltboss", "weltbosse"),
     "freischaltungen": ("freischalten", "freischaltung", "unlock", "voraussetzung"),
     "haendler": ("händler", "haendler", "vendor", "verkäufer", "verkaeufer"),
