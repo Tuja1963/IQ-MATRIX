@@ -2,7 +2,7 @@ import json
 import unittest
 from pathlib import Path
 
-from knowledge import detect_game, format_follow_up, load_entries, search_knowledge
+from knowledge import detect_game, format_follow_up, is_bare_game_name, load_entries, search_knowledge
 from knowledge.sources import detect_source_topic, format_source_directory, get_sources_for_game, load_source_registry
 from steam_news import STEAM_APP_IDS, clean_blurb, parse_news
 from source_research import build_article_url, clean_wiki_text, format_live_results, parse_search_payload
@@ -17,6 +17,12 @@ ENTRIES = [
 
 
 class KnowledgeTests(unittest.TestCase):
+
+    def test_bare_game_name_is_not_a_live_research_query(self):
+        entries = load_entries()
+        self.assertTrue(is_bare_game_name("Guild Wars 2", "Guild Wars 2", entries))
+        self.assertTrue(is_bare_game_name("GW2", "Guild Wars 2", entries))
+        self.assertFalse(is_bare_game_name("Welche Karten gibt es in GW2?", "Guild Wars 2", entries))
 
     def test_source_registry_covers_all_six_games(self):
         registry = load_source_registry()
