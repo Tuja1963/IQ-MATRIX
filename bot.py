@@ -50,15 +50,15 @@ class IQMatrixBot(commands.Bot):
         log.info("Discord-Sitzung erfolgreich fortgesetzt.")
 
     async def on_message(self, message: discord.Message):
-        # Diagnostic: confirm whether Discord delivers messages to the configured channel.
-        if message.channel.id == self.knowledge_channel_id:
-            log.info(
-                "Nachricht im Wissenskanal empfangen: Kanal=%s Autor=%s Bot=%s Inhalt_vorhanden=%s",
-                message.channel.id,
-                message.author.id,
-                message.author.bot,
-                bool(message.content.strip()),
-            )
+        # Diagnostic: log every delivered message so channel-ID and intent issues are distinguishable.
+        log.info(
+            "Discord-Nachricht empfangen: Kanal=%s Autor=%s Bot=%s Inhalt_vorhanden=%s Zielkanal=%s",
+            message.channel.id,
+            message.author.id,
+            message.author.bot,
+            bool(message.content.strip()),
+            message.channel.id == self.knowledge_channel_id,
+        )
 
         if message.author.bot or message.channel.id != self.knowledge_channel_id:
             return
