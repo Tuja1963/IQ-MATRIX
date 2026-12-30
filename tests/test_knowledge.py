@@ -484,6 +484,38 @@ class KnowledgeTests(unittest.TestCase):
                 self.assertIsNotNone(match)
                 self.assertEqual(match.entry["id"], expected_id)
 
+
+    def test_gw2_canthan_raptor_taxi(self):
+        entries = load_entries()
+        cases = [
+            ("Wo finde ich ein Raptor-Taxi?", "gw2-raptor-taxi-cantha"),
+            ("Wie komme ich mit dem Raptor Taxi nach Zen Daijun?", "gw2-raptor-taxi-cantha"),
+        ]
+        for question, expected_id in cases:
+            with self.subTest(question=question):
+                match = search_knowledge(question, entries, "Guild Wars 2")
+                self.assertIsNotNone(match)
+                self.assertEqual(match.entry["id"], expected_id)
+
+    def test_gw2_eye_of_the_north_services(self):
+        entries = load_entries()
+        cases = [
+            ("Was gibt es im Auge des Nordens?", "gw2-eye-of-the-north-services"),
+            ("Wie funktioniert das neue Schnellreise-Portal im Auge des Nordens?", "gw2-eye-of-the-north-services"),
+        ]
+        for question, expected_id in cases:
+            with self.subTest(question=question):
+                match = search_knowledge(question, entries, "Guild Wars 2")
+                self.assertIsNotNone(match)
+                self.assertEqual(match.entry["id"], expected_id)
+
+    def test_gw2_mount_special_abilities(self):
+        entries = load_entries()
+        match = search_knowledge("Was sind die Besonderheiten der Mounts?", entries, "Guild Wars 2")
+        self.assertIsNotNone(match)
+        self.assertEqual(match.entry["id"], "gw2-mount-special-abilities")
+        self.assertIn("Belagerungsschildkröte", match.entry["answer"])
+
 class SteamNewsTests(unittest.TestCase):
     def test_all_supported_games_have_the_expected_steam_app_ids(self):
         self.assertEqual(STEAM_APP_IDS, {
