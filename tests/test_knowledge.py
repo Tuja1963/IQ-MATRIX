@@ -172,7 +172,7 @@ class KnowledgeTests(unittest.TestCase):
         self.assertIn("Janthir Wilds", answer)
         self.assertIn("Weaponmaster Training", answer)
         self.assertIn("Ungezähmter", answer)
-        self.assertIn("Dolch (Seelenwandler)", answer)
+        self.assertIn("Dolch ist über die Elite-Spezialisierung Seelenwandler", answer)
         self.assertIn("Axt (Haupt- oder Nebenhand)", answer)
         self.assertIn("Streitkolben in Haupt- und Nebenhand", answer)
         self.assertIn("Tiefland-Speerausbildung", answer)
