@@ -2449,5 +2449,223 @@
     "answer": "Die Kosten einer Gildenhallen-Aufwertung unterscheiden sich je nach Upgrade. Sie können bestimmte Gegenstände für die **Gildenschatzkammer**, **Gunst**, **Ätherium** und **Gold** verlangen. Mitglieder können die geforderten Gegenstände beim Gildenschatzmeister in die Gildenschatzkammer einzahlen; sie müssen nicht von einer Person stammen. **Gunst** erhält die Gilde durch Gildenmissionen. **Ätherium** wird in der Gildenhalle erzeugt, sobald die Gildenmine mit Mine Excavation 1 freigeschaltet wurde. Die konkrete Materialliste und Voraussetzungen siehst du beim jeweiligen Upgrade-NPC. Für den exakten Bedarf muss man wissen, welches Gebäude oder Upgrade ausgebaut werden soll.",
     "source": "https://wiki.guildwars2.com/wiki/Guild_upgrades | https://wiki.guildwars2.com/wiki/Favor | https://wiki.guildwars2.com/wiki/Aetherium",
     "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "gw2-hero-panel-overview",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "heldenfenster",
+      "helden fenster",
+      "was ist im heldenfenster",
+      "heldenfenster erklärung",
+      "wo finde ich ausrüstung",
+      "wo finde ich mode",
+      "wo finde ich chronik",
+      "wo finde ich training",
+      "wo finde ich build",
+      "wo finde ich handwerk",
+      "wo finde ich beherrschungen",
+      "heldenfenster menüs",
+      "heldenmenü"
+    ],
+    "answer": "Das Heldenfenster öffnest du standardmäßig mit H. **Ausrüstung** verwaltet Rüstung, Waffen, Schmuck und weitere Charakter-Ausrüstung. **Mode** verwaltet Garderobe, Reisevorlagen und Werkzeugskins. **Build** enthält Waffenfertigkeiten, Heil-, Hilfs- und Elitefertigkeiten, Eigenschaften und Build-Vorlagen. **Training** schaltet Fertigkeiten und Eigenschaften mit Heldenpunkten frei. **Chronik** zeigt persönliche Geschichte und Lebendige Welt. **Handwerk** zeigt Berufe und Rezepte. **Erfolge** enthält Kategorien, Sammlungen, Titel und Belohnungen. **Beherrschungen** verwaltet accountweite Beherrschungslinien und deren Training. In Ausrüstung gibt es außerdem Unterbereiche wie Angeln, Neuheiten, Jade-Bot, Miniaturen, Finisher und Postboten.",
+    "source": "https://wiki.guildwars2.com/wiki/Hero_panel",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "gw2-collections-basics",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "sammlungen",
+      "sammlung",
+      "collections",
+      "sammlung finden",
+      "sammlung starten",
+      "sammlungen erfolge",
+      "wo sehe ich sammlungen",
+      "sammlungsfortschritt",
+      "gegenstand gehört zu sammlung"
+    ],
+    "answer": "Sammlungen findest du im Heldenfenster unter **Erfolge → Sammlungen**. Sie verfolgen bestimmte Gegenstände, freigeschaltete Skins und andere Sammelziele und belohnen den Fortschritt. Viele Sammlungen werden erst sichtbar, wenn du den ersten zugehörigen Gegenstand erhältst, bindest oder benutzt. Prüfe die Gegenstandsbeschreibung: Sie kann anzeigen, ob ein Item zu einer freigeschalteten Sammlung gehört. Für eine konkrete Sammlung brauchst du ihren Namen, dann lassen sich Schritte und Fundorte gezielt erklären.",
+    "source": "https://wiki.guildwars2.com/wiki/Collections",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "gw2-trading-post-or-vendor",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "handelsposten oder händler",
+      "handelsposten oder gemischtwarenhändler",
+      "wo soll ich verkaufen",
+      "gegenstände verkaufen",
+      "items verkaufen",
+      "loot verkaufen",
+      "schrott verkaufen",
+      "verkaufen gw2",
+      "handelsposten verkaufen",
+      "gemischtwarenhändler verkaufen"
+    ],
+    "answer": "**Nicht alles blind beim Händler verkaufen.** Prüfe zuerst, ob ein Gegenstand im Handelsposten einen sinnvollen Verkaufspreis erzielt. Dort kannst du sofort an bestehende Kaufangebote verkaufen oder einen eigenen Preis einstellen; insgesamt fallen 15 % Verkaufsgebühren an. Beim Händler kannst du vor allem **Schrott** über „Schrott verkaufen“ loswerden. Manche Gegenstände sind accountgebunden oder nicht handelbar und können nur beim Händler verkauft, verwertet oder anderweitig genutzt werden. Sammlungs-, Aufwertungs- und seltene Gegenstände vor dem Verkauf prüfen. Bei einem konkreten Item entscheidet sein Nutzen und aktueller Marktpreis.",
+    "source": "https://wiki.guildwars2.com/wiki/Trading_Post | https://wiki.guildwars2.com/wiki/Vendors",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "gw2-gem-store-currency-exchange",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "edelsteinshop",
+      "edelsteine tauschen",
+      "gold in edelsteine tauschen",
+      "edelsteine in gold tauschen",
+      "gold gegen gems",
+      "gems gegen gold",
+      "währungstausch",
+      "gem store",
+      "black lion shop",
+      "edelsteine kaufen"
+    ],
+    "answer": "Der **Edelsteinshop** gehört zur Schwarzlöwen-Handelsgesellschaft (Standardtaste O). Dort gibt es kosmetische Gegenstände, Komfortfunktionen, Konto- und Charakterverbesserungen sowie weitere Angebote. Im Reiter **Währungstausch** kannst du Gold gegen Edelsteine oder Edelsteine gegen Gold tauschen. Der Kurs schwankt je nach Angebot und Nachfrage. Wichtig: Der Tausch von Gold zu Edelsteinen ist laut Wiki nur für bezahlte Accounts verfügbar. Edelsteine können außerdem mit echtem Geld gekauft werden; das ist optional.",
+    "source": "https://wiki.guildwars2.com/wiki/Gemstore | https://wiki.guildwars2.com/wiki/Currency_Exchange | https://wiki.guildwars2.com/wiki/Gem",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "gw2-wizards-vault-basics",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "gewölbe des zauberers",
+      "zauberer gewölbe",
+      "wizard vault",
+      "astraler ruhm",
+      "astral acclaim",
+      "tägliche aufgaben",
+      "wöchentliche aufgaben",
+      "saisonale belohnungen",
+      "wofür astraler ruhm"
+    ],
+    "answer": "Das **Gewölbe des Zauberers** ist das Belohnungssystem für tägliche, wöchentliche und saisonale Ziele. Du wählst Spielmodi wie PvE, PvP und WvW aus, erledigst passende Aufgaben und erhältst **Astralen Ruhm**. Diesen tauschst du im Gewölbe gegen Belohnungen ein. Es gibt die Bereiche **Ziele**, **Astrale Belohnungen** und **Vermächtnisbelohnungen**. Die verfügbaren Aufgaben und Belohnungen wechseln mit den Resets und Saisons.",
+    "source": "https://wiki.guildwars2.com/wiki/Wizard%27s_Vault",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "gw2-contacts-lfg",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "kontakte",
+      "kontaktliste",
+      "freunde",
+      "freundesliste",
+      "lfg",
+      "gruppe suchen",
+      "gruppe finden",
+      "gruppe erstellen",
+      "blockierte spieler",
+      "follower",
+      "offline anzeigen",
+      "kontakte und lfg"
+    ],
+    "answer": "Das Fenster **Kontakte und LFG** öffnest du standardmäßig mit Y. Es enthält **Freunde** mit Online-Status und Aufenthaltsort, **LFG** zum Suchen oder Erstellen von Gruppen, **Follower** und **Blockierte**. Über den Status kannst du online, abwesend oder unsichtbar erscheinen. LFG ist praktisch, um Gruppen für Events, Dungeons, Fraktale und andere Inhalte zu finden.",
+    "source": "https://wiki.guildwars2.com/wiki/Contacts_and_LFG_panel",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "gw2-ranger-pets-vs-minis",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "tiere",
+      "tiergefährten",
+      "tier zähmen",
+      "waldläufer tier",
+      "ranger pet",
+      "haustier ranger",
+      "miniatur oder pet",
+      "mini pets",
+      "minis",
+      "begleiter"
+    ],
+    "answer": "In GW2 muss man **Waldläufer-Tiergefährten** und **Miniaturen** unterscheiden. Tiergefährten gehören zur Waldläufer-Profession, kämpfen an deiner Seite und haben eigene Fertigkeiten. Du kannst mehrere freischalten und zwischen ihnen wechseln. **Miniaturen** sind rein kosmetische Begleiter: Sie folgen deinem Charakter, kämpfen aber nicht und geben keine Spielvorteile. Sie werden im Heldenfenster unter Ausrüstung → Miniaturen ausgewählt.",
+    "source": "https://wiki.guildwars2.com/wiki/Ranger | https://wiki.guildwars2.com/wiki/Miniature",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "gw2-wvw-basics",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "wvw",
+      "welt gegen welt",
+      "welt gegen welt erklärt",
+      "wvw anfangen",
+      "wvw belohnungen",
+      "wvw rang",
+      "wvw währung",
+      "wvw karte",
+      "wvw händler"
+    ],
+    "answer": "**Welt gegen Welt (WvW)** ist ein großer PvP-Spielmodus, in dem Welten auf mehreren Karten um Lager, Türme, Festungen und andere Ziele kämpfen. Das WvW-Fenster öffnest du standardmäßig mit B; dort wählst du eine Karte. Belohnungen gibt es unter anderem für Teilnahme, Eroberung und Verteidigung von Zielen sowie Kämpfe. Fortschritt läuft über Gefechtsbelohnungen, auswählbare Belohnungspfade und WvW-Ränge. WvW hat eigene Währungen und Händler. Für konkrete Belohnungen oder Händlerangebote muss das gesuchte Item genannt werden.",
+    "source": "https://wiki.guildwars2.com/wiki/World_versus_world",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "gw2-inventory-bank-expansions",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "lager",
+      "bank",
+      "inventar erweitern",
+      "inventarerweiterung",
+      "taschenplätze",
+      "mehr inventarplätze",
+      "materiallager erweitern",
+      "bankfächer",
+      "lagerplätze",
+      "materialien einlagern"
+    ],
+    "answer": "Dein **Inventar** öffnest du mit I. Zusätzliche Taschen erhöhen die freien Inventarplätze; weitere Taschenplätze können über eine Inventarplatz-Erweiterung freigeschaltet werden. Die **Bank** ist accountweit und über Bankiers oder Handwerksstationen erreichbar. Handwerksmaterialien kannst du über „Alle Materialien einlagern“ direkt aus dem Inventar ins Materiallager schicken. Bankfächer und die Kapazität des Materiallagers lassen sich separat erweitern. Prüfe vor einem Kauf, ob du wirklich Inventar-, Bank- oder Materiallagerplatz brauchst.",
+    "source": "https://wiki.guildwars2.com/wiki/Inventory | https://wiki.guildwars2.com/wiki/Bank | https://wiki.guildwars2.com/wiki/Material_Storage",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
   }
 ]
