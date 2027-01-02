@@ -3274,5 +3274,104 @@
     "answer": "Abgeschlossene Episoden der Chronik können in der Regel erneut gespielt werden. Das ist hilfreich, um storybezogene Erfolge und optionale Aufgaben nachzuholen. Wähle dafür die abgeschlossene Episode und **Episode wiederholen**. Bereits erhaltene einmalige Abschlussbelohnungen gibt es beim erneuten Durchspielen nicht noch einmal; manche Erfolgsschritte lassen sich aber nachholen.",
     "source": "https://wiki.guildwars2.com/wiki/Story_Journal",
     "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-equipment-rarity-progression",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "ausrüstungsqualität",
+      "rüstung seltenheit",
+      "exotisch oder aufgestiegen",
+      "exotische ausrüstung",
+      "aufgestiegene ausrüstung",
+      "legendäre ausrüstung unterschied"
+    ],
+    "answer": "Die wichtigen Ausrüstungsstufen auf Level 80 sind **Exotisch**, **Aufgestiegen** und **Legendär**. Aufgestiegene Ausrüstung hat etwas höhere Werte als exotische und ist für Fraktale wegen der Infusionsplätze wichtig. Legendäre Ausrüstung hat dieselben Grundwerte wie aufgestiegene, erlaubt aber freie Attributwahl und kann ohne dauerhaften Verbrauch zwischen Charakteren bzw. Ausrüstungsvorlagen genutzt werden, sofern sie in der gemeinsamen Rüstkammer liegt. Für normales Open-World-PvE reicht exotische Ausrüstung oft aus.",
+    "source": "https://wiki.guildwars2.com/wiki/Equipment",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-equipment-attribute-combinations",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "werte auf ausrüstung",
+      "attribute kombinationen",
+      "berserker werte",
+      "zustandsschaden werte",
+      "heilung konzentration ausrüstung",
+      "rüstung stats ändern"
+    ],
+    "answer": "Ausrüstung bietet Kombinationen aus Attributen. Häufige Werte sind **Kraft**, **Präzision**, **Wildheit**, **Zustandsschaden**, **Zähigkeit**, **Vitalität**, **Heilkraft**, **Konzentration** und **Fachkenntnis**. Welche Kombination sinnvoll ist, hängt von Rolle und Build ab: Direktschaden nutzt oft Kraft/Präzision/Wildheit, Zustands-Builds Zustandsschaden und passende Nebenwerte, Unterstützer häufig Heilkraft oder Konzentration. Nicht jede Kombination passt zu jeder Fertigkeits- und Eigenschaftswahl.",
+    "source": "https://wiki.guildwars2.com/wiki/Attribute_combinations",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-equipment-upgrades-runes-sigils-relics",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "runen einsetzen",
+      "sigille waffen",
+      "reliquien ausrüstung",
+      "rüstung aufwerten",
+      "waffe verbessern",
+      "upgrade komponenten"
+    ],
+    "answer": "Ausrüstungs-Aufwertungen ergänzen den Build: **Runen** gehören in Rüstungsplätze, **Sigille** in Waffenplätze und **Relikte** bieten einen eigenen Effekt im Reliktplatz. Prüfe vor dem Kauf, welche Kombination dein Build vorsieht. Ein Aufwertungsplatz kann je nach Gegenstand und Qualität bereits belegt sein. Relikte sind keine gewöhnlichen Runen oder Sigille und werden separat verwaltet.",
+    "source": "https://wiki.guildwars2.com/wiki/Upgrade_component",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-infusion-and-agony-resistance",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "infusionen einsetzen",
+      "qual widerstand",
+      "agony resistance",
+      "qualinfusion",
+      "infusionsplatz",
+      "fraktal qual"
+    ],
+    "answer": "**Infusionen** kommen in Infusionsplätze auf aufgestiegener und legendärer Ausrüstung sowie einigen exotischen Gegenständen. Qual-Infusionen erhöhen den **Qual-Widerstand**, der für höhere Fraktalstufen benötigt wird. Für gewöhnliches Open-World-Spiel ist Qual-Widerstand nicht nötig. Auf Fraktalstufe 100 werden bis zu 150 Qual-Widerstand benötigt. Nicht jede Infusion verleiht Qual-Widerstand; einige erhöhen Attribute oder dienen kosmetischen Zwecken.",
+    "source": "https://wiki.guildwars2.com/wiki/Infusion",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-equipment-templates",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "ausrüstungsvorlage",
+      "gear template",
+      "rüstungsvorlage wechseln",
+      "ausrüstung sets speichern",
+      "build und gear getrennt"
+    ],
+    "answer": "**Ausrüstungsvorlagen** speichern Waffen, Rüstung, Schmuck und deren Aufwertungen als eigenes Set. Du kannst damit schnell zwischen Ausrüstungssets wechseln, etwa für unterschiedliche Rollen oder Spielmodi. Ausrüstungsvorlagen sind von Build-Vorlagen getrennt: Eine speichert deine Gegenstände, die andere Fertigkeiten und Eigenschaften. Neue Ausrüstungsvorlagen können pro Charakter erweitert werden.",
+    "source": "https://wiki.guildwars2.com/wiki/Template",
+    "source_type": "Guild Wars 2 Wiki"
   }
 ]
