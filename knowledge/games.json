@@ -30,7 +30,7 @@
       "item suchen",
       "waffenwerte"
     ],
-    "answer": "IQ MATRIX durchsucht derzeit seine gepflegten GW2-Wissenseinträge; eine Live-Abfrage der GW2-API ist noch nicht eingebaut. Nenne mir den Gegenstand möglichst genau, dann kann ich prüfen, ob bereits ein passender Eintrag vorhanden ist.",
+    "answer": "IQ MATRIX durchsucht seine geprüften GW2-Wissenseinträge. Eine Live-Abfrage der offiziellen GW2-API ist derzeit nicht eingebaut. Nenne den Gegenstand möglichst genau, dann kann IQ MATRIX nachsehen, ob Wissen dazu hinterlegt ist.",
     "source": "https://wiki.guildwars2.com/wiki/API:Main",
     "source_type": "Community-Wiki (API-Dokumentation)"
   },
