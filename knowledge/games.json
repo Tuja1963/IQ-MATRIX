@@ -2228,7 +2228,7 @@
       "/wiki et",
       "/wiki de:et"
     ],
-    "answer": "Wenn du wissen möchtest, wann ein Weltboss oder ein zeitgesteuertes Meta-Event startet, nutze den **Event-Timer**. Im Spiel öffnest du ihn direkt mit **/wiki et** (englische Wiki) oder **/wiki de:Event-Timer** (deutsche Wiki). Der Timer zeigt geplante Startzeiten für wichtige Weltbosse und Meta-Events. Beachte: Die Anzeige arbeitet mit UTC; prüfe bei externen Timern außerdem, ob die Uhrzeit und Zeitzone deines PCs stimmen. Die Zeiten gelten für bereits bestehende Karteninstanzen – wird eine Instanz kurz vorher neu erstellt, kann das Event dort einige Minuten später beginnen. Manche Eventketten sind nicht fest terminiert oder haben kurze Vor-Events. Deshalb lieber etwas früher auf die Karte reisen. Der Timer ist eine Planungshilfe, keine Garantie für den exakten Start auf jeder Instanz.",
+    "answer": "Für Weltbosse und Meta-Events nutze den **Event-Timer**: Im Spiel öffnet `/wiki et` den englischen, `/wiki de:Event-Timer` den deutschen Wiki-Eintrag. Die Zeiten sind in UTC angegeben. Der Timer ist eine Planungshilfe, keine Garantie für jede Karteninstanz: Neu erstellte Instanzen können Events einige Minuten später starten; nicht alle Eventketten sind fest terminiert. Reise daher lieber etwas früher an.",
     "source": "https://wiki-de.guildwars2.com/wiki/Event-Timer ; https://timer.silversunshine.net/?lang=de",
     "source_type": "Guild Wars 2 Wiki (Event-Timer und Ingame-Befehl); Silver Sunshine Weltenboss-Timer (Hinweise zu Instanzen und Uhrzeit)"
   },
