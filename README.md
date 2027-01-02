@@ -14,6 +14,18 @@ Der Bot arbeitet bewusst ohne kostenpflichtige KI-API: Er durchsucht gepflegte W
 
 Far Cry 5 und GTA 6 gehören ausdrücklich nicht zum Umfang.
 
+## Antwortstil – kurz und hilfreich
+
+IQ MATRIX antwortet standardmäßig knapp und direkt – spielübergreifend für alle unterstützten Spiele.
+
+- Zuerst die direkte Antwort, danach nur die nötigen Schritte.
+- Normale Antworten möglichst in 8–12 kurzen Zeilen halten.
+- Keine langen Einleitungen, Wiederholungen oder unnötigen Hintergrundtexte.
+- Quellen kompakt am Ende nennen.
+- Bei komplexen Themen nur die wichtigsten Schritte nennen und anbieten, Details auf Nachfrage zu erklären.
+- Wichtige Voraussetzungen, Warnungen und Unterschiede dürfen nicht weggelassen werden, nur um eine Antwort kürzer zu machen.
+- Wenn ein Thema mehrere Wege hat, die Wege knapp gegenüberstellen und den passenden Weg nicht ohne Kenntnis des Spielfortschritts als generell schnellsten bezeichnen.
+
 ## Einrichtung
 1. Python 3.11 oder neuer installieren.
 2. Abhängigkeiten installieren: `pip install -r requirements.txt`
