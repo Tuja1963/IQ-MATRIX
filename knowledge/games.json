@@ -3179,5 +3179,100 @@
     "answer": "Sammlungen für legendäre Ausrüstung führen dich durch einzelne Herstellungsschritte und benötigte Gegenstände. Es gibt eigene Bereiche für legendäre Waffen, Rüstung, Rückenteile und Schmuck. Lies zuerst die vollständige Sammlung und prüfe ihre Unteraufgaben, bevor du teure Materialien kaufst oder Gegenstände verwendest. Manche Schritte benötigen bestimmte Erweiterungen, Erfolge oder Beherrschungen.",
     "source": "https://wiki.guildwars2.com/wiki/Collections",
     "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-story-journal-how-to-use",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "chronik öffnen",
+      "story journal benutzen",
+      "story wechseln",
+      "story fortsetzen",
+      "story wiederholen"
+    ],
+    "answer": "Die **Chronik** findest du im Heldenfenster unter **Story-Journal**. Dort stehen persönliche Geschichte, Erweiterungen und Episoden der Lebendigen Welt. Wähle eine Geschichte und aktiviere sie, um fortzufahren. Abgeschlossene Episoden lassen sich meist wiederholen; die persönliche Geschichte selbst nicht. Beim Wechsel auf eine andere aktive Geschichte kann der Fortschritt im aktuellen Kapitel verloren gehen.",
+    "source": "https://wiki.guildwars2.com/wiki/Story_Journal",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-personal-story-level-unlocks",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "persönliche geschichte kapitel",
+      "story level 10",
+      "story schaltet nicht frei",
+      "persönliche story freischalten",
+      "story nach level"
+    ],
+    "answer": "Die **Persönliche Geschichte** ist in acht Kapitel unterteilt. Neue Abschnitte werden grundsätzlich alle zehn Charakterlevel ab Stufe 10 freigeschaltet. Einzelne Entscheidungen und die Biografie bei der Charaktererstellung beeinflussen Teile der Handlung. Die persönliche Geschichte ist charakterbezogen und kann nach Abschluss nicht erneut gestartet werden.",
+    "source": "https://wiki.guildwars2.com/wiki/Story_Journal",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-story-expansion-order",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "story reihenfolge gw2",
+      "chronologische story reihenfolge",
+      "welche erweiterung zuerst story",
+      "lebendige welt reihenfolge",
+      "story nach zhaitan"
+    ],
+    "answer": "Für die chronologische Handlung folgt auf die persönliche Geschichte **Staffel 1 der Lebendigen Welt**, dann **Staffel 2**, **Heart of Thorns**, **Staffel 3**, **Path of Fire**, **Staffel 4**, **Die Eisbrut-Saga**, **End of Dragons**, **Secrets of the Obscure**, **Janthir Wilds** und **Visions of Eternity**. Wenn Episoden oder Erweiterungen auf dem Account nicht freigeschaltet sind, können Abschnitte in der Chronik fehlen.",
+    "source": "https://wiki.guildwars2.com/wiki/Story_Journal",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-living-world-unlocks",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "lebendige welt episoden freischalten",
+      "living world fehlt",
+      "staffel 2 freischalten",
+      "staffel 3 kaufen",
+      "eisbrut saga zugang"
+    ],
+    "answer": "Episoden der **Lebendigen Welt** müssen für den Account freigeschaltet sein. Staffel 1 und 2 sind inzwischen kostenlos verfügbar; weitere Staffeln hängen von den besessenen Erweiterungen und dem jeweiligen Paket ab. Prüfe bei einer fehlenden Episode zuerst die Chronik und danach, welche Erweiterung bzw. Sammlung dein Account besitzt. Ein Charakter kann die Episode erst spielen, wenn die nötigen Voraussetzungen erfüllt sind.",
+    "source": "https://wiki.guildwars2.com/wiki/Living_World",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-story-replay-achievements",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "story episode wiederholen erfolge",
+      "story erfolge nachholen",
+      "story instanz wiederholen",
+      "kapitel replay",
+      "story achievement"
+    ],
+    "answer": "Abgeschlossene Episoden der Chronik können in der Regel erneut gespielt werden. Das ist hilfreich, um storybezogene Erfolge und optionale Aufgaben nachzuholen. Wähle dafür die abgeschlossene Episode und **Episode wiederholen**. Bereits erhaltene einmalige Abschlussbelohnungen gibt es beim erneuten Durchspielen nicht noch einmal; manche Erfolgsschritte lassen sich aber nachholen.",
+    "source": "https://wiki.guildwars2.com/wiki/Story_Journal",
+    "source_type": "Guild Wars 2 Wiki"
   }
 ]
