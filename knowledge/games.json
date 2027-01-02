@@ -3782,5 +3782,157 @@
     "answer": "Im PvP-Menü kannst du einen **PvP-Belohnungspfad** aktivieren. Er schreitet durch PvP-Spiele voran und belohnt dich stufenweise mit Gegenständen und Währungen. Der Belohnungspfad-Fortschritt ist vom PvP-Rang getrennt. Rangaufstiege geben zusätzlich Rangbelohnungen und schalten mit bestimmten Rängen Finisher frei.",
     "source": "https://wiki.guildwars2.com/wiki/PvP_reward",
     "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-guilds-overview",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "gilde erklären",
+      "gilden beitreten",
+      "gilde gründen",
+      "gildenfenster",
+      "gilde verwalten"
+    ],
+    "answer": "**Gilden** sind accountweite Spielgemeinschaften mit eigenem Chat, Mitgliederliste und gemeinsamen Aktivitäten. Das Gildenfenster öffnest du mit **G**. Du kannst einer Gilde per Einladung beitreten oder selbst eine gründen. Ein Account kann mehreren Gilden angehören; welche Gilde du gerade repräsentierst, bestimmst du im Gildenfenster.",
+    "source": "https://help.guildwars2.com/hc/en-us/articles/360013021194-Policy-Guild-Ownership-and-Name-Changes",
+    "source_type": "Offizieller Guild-Wars-2-Support"
+  },
+  {
+    "id": "gw2-guild-membership-ranks-permissions",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "gildenränge",
+      "gildenrechte",
+      "gildenbank rechte",
+      "offizier rechte",
+      "gilde mitglieder verwalten"
+    ],
+    "answer": "Gildenleiter können Ränge und Berechtigungen verwalten. Rechte lassen sich unter anderem für Einladungen, Beförderungen, Gildenbank und Verbesserungen vergeben. Gib Bank- und Verwaltungsrechte nur Personen, denen du vertraust: Der Support überwacht nicht, wer Gegenstände aus einer Gildenbank entnimmt.",
+    "source": "https://help.guildwars2.com/hc/en-us/articles/360013021194-Policy-Guild-Ownership-and-Name-Changes",
+    "source_type": "Offizieller Guild-Wars-2-Support"
+  },
+  {
+    "id": "gw2-guild-bank-and-treasury",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "gildenbank",
+      "gildentresor",
+      "gildenschatzkammer",
+      "materialien für gilde spenden",
+      "gildenlager"
+    ],
+    "answer": "Die **Gildenbank** ist gemeinsamer Lagerplatz und wird über das Gildenfenster beziehungsweise die Gildenhalle erreicht, sofern die Gilde den Tresor freigeschaltet hat. Die **Schatzkammer** ist davon getrennt: Dort können Mitglieder benötigte Materialien für Gildenverbesserungen spenden. Welche Reiter und Lagerplätze verfügbar sind, hängt von den freigeschalteten Gilden-Upgrades und deinen Rechten ab.",
+    "source": "https://wiki.guildwars2.com/wiki/Guild_vault",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-guild-missions",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "gildenmissionen",
+      "gildenrennen",
+      "gilden kopfgeld",
+      "gildenschatzsuche",
+      "gildenherausforderung",
+      "gildenrätsel"
+    ],
+    "answer": "**Gildenmissionen** sind gemeinsame Wochenaktivitäten. Dazu gehören Gilden-Kopfgelder, Treks, Rennen, Herausforderungen und Rätsel; außerdem gibt es PvP- und WvW-Missionen. Erfolgreiche Missionen bringen der Gilde **Gunst** für Verbesserungen. Teilnehmende Mitglieder erhalten außerdem Gilden-Insignien als persönliche Belohnung.",
+    "source": "https://wiki.guildwars2.com/wiki/Guild_mission",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-guild-hall-access",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "gildenhalle betreten",
+      "gildenhalle teleport",
+      "gildenhalle freischalten",
+      "gildenhalle zugang",
+      "gildenhalle reisen"
+    ],
+    "answer": "Eine freigeschaltete **Gildenhalle** erreichst du über das Gildenfenster **G** und die Hallen-Schaltfläche. Die Gilde muss die Halle zuvor durch eine Expedition und ein Eroberungsereignis beansprucht haben. Zum Beanspruchen benötigt die verantwortliche Person die passenden Erweiterungen und Berechtigungen; beitreten können anschließend auch Gildenmitglieder ohne diese Erweiterungen.",
+    "source": "https://wiki.guildwars2.com/wiki/Guild_hall",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-guild-hall-buildings-upgrades",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "gildenhalle ausbauen",
+      "gildenhalle gebäude",
+      "gildenhalle verbesserungen",
+      "gildenhalle upgrades",
+      "aetherium gunst"
+    ],
+    "answer": "Die Gildenhalle wird schrittweise ausgebaut. Gebäude und Verbesserungen schalten Händler, Boni, Werkstätten, Missionen und weitere Funktionen frei. Dafür benötigt die Gilde je nach Upgrade **Gunst**, **Ätherium**, Gold und Materialien aus der Schatzkammer. Mitglieder können Materialien beitragen; kaufen dürfen Verbesserungen nur Personen mit den nötigen Rechten.",
+    "source": "https://wiki.guildwars2.com/wiki/Guild_upgrade",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-guild-hall-decorations",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "gildenhalle dekorieren",
+      "dekorationen platzieren",
+      "gildendekorationen herstellen",
+      "gildenhalle schmücken"
+    ],
+    "answer": "Gildenhallen lassen sich mit freigeschalteten **Dekorationen** gestalten. Berechtigte Mitglieder können Dekorationen platzieren, verschieben oder entfernen. Viele Dekorationen werden über Gildenfortschritt und Handwerk freigeschaltet; für Herstellung und Platzierung gelten je nach Dekoration unterschiedliche Voraussetzungen und Rechte.",
+    "source": "https://wiki.guildwars2.com/wiki/Guild_hall",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-guild-scribe-discipline",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "konstrukteur gilde",
+      "scribe handwerk",
+      "gildenhandwerker",
+      "gildenbanner herstellen",
+      "belagerungswaffen gilde herstellen"
+    ],
+    "answer": "Der **Konstrukteur (Scribe)** ist eine besondere Handwerksdisziplin für Gildenbedarf. Er stellt unter anderem Gildenbanner, Dekorationen und bestimmte WvW-Gildenbelagerungswaffen her. Dafür nutzt er die Scribe-Werkstatt in einer entsprechend ausgebauten Gildenhalle und benötigt teils Materialien aus der Gildenschatzkammer.",
+    "source": "https://wiki.guildwars2.com/wiki/Scribe",
+    "source_type": "Guild Wars 2 Wiki"
   }
 ]
