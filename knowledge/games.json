@@ -2345,5 +2345,34 @@
     "answer": "Für den Einstieg in Guild Wars 2 sind vor allem drei Klassen (im Spiel: Professionen) gut geeignet:\\n\\n• **Waldläufer:** Eine gute erste Wahl, wenn du gern auf Abstand kämpfst. Dein Tiergefährte kämpft an deiner Seite und kann Gegner beschäftigen.\\n• **Nekromant:** Sehr verzeihend bei Fehlern. Er kann Diener beschwören und mit dem Todesschleier eine zusätzliche Lebensleiste nutzen.\\n• **Krieger:** Direkter, leicht verständlicher Kampfstil mit schwerer Rüstung und viel Lebenspunkten.\\n\\n**Meine Empfehlung:** Waldläufer für einen entspannten Einstieg mit Tiergefährten; Nekromant, wenn dir Überlebensfähigkeit besonders wichtig ist. Es gibt aber keine Pflichtklasse – nimm ruhig die Spielweise, die dir am meisten Spaß macht. Die gewählte Profession lässt sich später nicht einfach wechseln, daher kannst du die Klassen vor der Entscheidung auch im Charakter-Auswahlbildschirm ansehen.",
     "source": "https://www.guildwars2.com/en/the-game/professions/ | https://hardstuck.gg/gw2/guides/introduction/creating-your-first-character/ | https://wiki.guildwars2.com/wiki/Profession",
     "source_type": "Offizielle ArenaNet-Klassenübersicht; ergänzende Einsteigerhilfe und Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-ore-gathering",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "wo finde ich erz",
+      "wo bekomme ich erz",
+      "erz finden",
+      "erz abbauen",
+      "erzadern finden",
+      "wo gibt es kupfererz",
+      "wo gibt es eisenerz",
+      "wo gibt es mithrilerz",
+      "wo gibt es orichalcumerz",
+      "welche spitzhacke brauche ich",
+      "materialien für die gildenhalle",
+      "gildenhalle aufwerten materialien",
+      "materialien für gildenupgrades",
+      "erz für handwerk",
+      "erz zu barren verarbeiten"
+    ],
+    "answer": "Erz findest du an Erzadern in den Gebieten Tyrias. Sie erscheinen als Erzsymbol auf deinem Kompass, nicht auf der großen Karte. Zum Abbau brauchst du eine Spitzhacke der passenden Stufe; höherstufige Gebiete enthalten entsprechend höherwertige Erze. Das Erz kannst du an einer Handwerksstation zu Barren verarbeiten oder für Rezepte verwenden. Für Gildenhallen-Aufwertungen werden je nach Upgrade bestimmte Materialien benötigt: Spende sie beim Gildenschatzmeister in die Gildenschatzkammer. Nicht jedes Upgrade braucht Erz; oft kommen auch Gunst, Ätherium oder Gold dazu. Wenn du eine bestimmte Erzart oder ein bestimmtes Gildenhallen-Upgrade suchst, nenne den Namen – dann lässt sich der Fundort oder Bedarf genauer eingrenzen.",
+    "source": "https://wiki.guildwars2.com/wiki/Gathering | https://wiki.guildwars2.com/wiki/Ore | https://wiki.guildwars2.com/wiki/Guild_upgrade",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
   }
 ]
