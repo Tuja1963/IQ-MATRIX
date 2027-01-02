@@ -1511,7 +1511,7 @@
       "kriegsklaue pve freischalten",
       "warclaw wvw freischaltung"
     ],
-    "answer": "Die **Kriegsklaue (Warclaw)** hat zwei Freischaltwege. Für **PvE** brauchst du *Janthir Wilds*: Spiele das erste Storykapitel „Unbekanntes Gebiet“ (*Unknown Territory*) und hilf dabei, das Vertrauen der Kriegsklaue zu gewinnen. Für **Welt gegen Welt (WvW)** brauchst du *Path of Fire*, betrittst eine WvW-Karte und gibst einen Welt-Fähigkeitspunkt in die Warclaw-Beherrschung aus. Die PvE-Beherrschungen aus Janthir Wilds und die WvW-Fähigkeiten sind getrennte Fortschrittssysteme.",
+    "answer": "Die **Kriegsklaue (Warclaw)** hat getrennte Freischaltungen für PvE und WvW. **WvW:** Du brauchst *Path of Fire*, betrittst eine WvW-Karte und gibst pro Charakter einen Welt-Fähigkeitspunkt in die Warclaw-Beherrschung aus. Damit kannst du sie in WvW nutzen; sie wird auch im PvE verfügbar, aber ohne PvE-Beherrschungslinie. **PvE-Beherrschung:** Mit *Janthir Wilds* spielst du das erste Storykapitel „Unbekanntes Gebiet“ (*Unknown Territory*) und erfüllst das Storyziel, das Vertrauen der Kriegsklaue zu gewinnen. Dadurch schaltest du die PvE-Beherrschungslinie frei. Die WvW-Fähigkeiten und PvE-Beherrschungen sind getrennte Systeme.",
     "source": "https://wiki.guildwars2.com/wiki/Warclaw",
     "source_type": "Guild Wars 2 Wiki (Community-Wiki; aktuelle PvE- und WvW-Freischaltung)"
   },
