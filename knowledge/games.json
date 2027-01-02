@@ -3631,5 +3631,156 @@
     "answer": "Für Gruppeninhalte nutzt du das **Gruppensuche-Fenster (Y)**. Dort wählst du den passenden Bereich für Verliese, Fraktale, Raids oder andere Gruppenaktivitäten und kannst einer offenen Gruppe beitreten oder selbst eine Anzeige erstellen. Schreib klar hinein, welchen Boss, Flügel, Schwierigkeitsgrad oder welche Trainingsrunde du suchst. Für anspruchsvolle Inhalte sind Trainingsgruppen ein guter Einstieg.",
     "source": "https://wiki.guildwars2.com/wiki/Looking_For_Group",
     "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-wvw-how-it-works",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "wvw anfangen",
+      "welt gegen welt erklären",
+      "wvw was machen",
+      "wvw ziele",
+      "wvw karte"
+    ],
+    "answer": "**Welt gegen Welt (WvW)** ist ein großer PvP-Spielmodus: Drei Teams kämpfen auf großen Karten um Lager, Türme, Festungen und die zentrale Burg. Eroberte Ziele bringen Punkte für das Team. Du kannst allein losziehen oder dich einer Gruppe beziehungsweise einem Kommandeur anschließen. Öffne das WvW-Fenster mit **B**, um eine Karte auszuwählen.",
+    "source": "https://wiki.guildwars2.com/wiki/World_versus_World",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-wvw-objectives-and-siege",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "wvw lager türme festungen",
+      "wvw belagerungswaffen",
+      "wvw rammen katapulte",
+      "wvw ziele verteidigen",
+      "wvw dolyak eskortieren"
+    ],
+    "answer": "WvW-Ziele haben unterschiedliche Größen: **Ressourcenlager**, **Türme**, **Festungen** und die **Burg im Ewigen Schlachtfeld**. Belagerungswaffen wie Rammen, Katapulte und Trebuchets helfen beim Angriff; Verteidiger können Mauern und Tore reparieren sowie eigene Belagerung aufstellen. Dolyaks versorgen Ziele mit Nachschub. Greife möglichst mit deiner Gruppe an und verteidige gemeinsam.",
+    "source": "https://wiki.guildwars2.com/wiki/World_versus_World",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-wvw-participation-rewards",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "wvw teilnahme",
+      "wvw belohnungspfad",
+      "wvw pips",
+      "wvw tick",
+      "wvw belohnungen bekommen"
+    ],
+    "answer": "WvW-Belohnungen kommen über **Teilnahme**, regelmäßige Fünf-Minuten-Ticks und aktive Aktionen. Erobern, Verteidigen, Events und Kämpfe erhöhen deine Teilnahme. Damit schreiten der WvW-Belohnungspfad und die Scharmützel-Belohnungen voran. Bleib aktiv: Bei längerer Untätigkeit sinkt deine Teilnahme und du erhältst weniger Fortschritt.",
+    "source": "https://wiki.guildwars2.com/wiki/Participation_(WvW)",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-wvw-world-restructuring-teams",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "wvw team wählen",
+      "wvw weltzuordnung",
+      "wvw weltstrukturierung",
+      "wvw kampfgilde auswählen",
+      "wvw team wechsel"
+    ],
+    "answer": "WvW-Teams werden durch das **World-Restructuring-System** zusammengestellt und nicht mehr einfach dauerhaft durch den alten Heimatserver bestimmt. Du kannst eine WvW-Gilde als bevorzugte Zuordnung auswählen. Die Teams werden regelmäßig neu gebildet; prüfe vor einer neuen Saison die Auswahl deiner WvW-Gilde im Spiel und die aktuellen ArenaNet-Termine.",
+    "source": "https://help.guildwars2.com/hc/en-us/articles/32834740484755-WvW-Matchmaking",
+    "source_type": "Offizieller Guild-Wars-2-Support"
+  },
+  {
+    "id": "gw2-wvw-world-abilities",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "wvw weltfähigkeiten",
+      "welt erfahrung wxp",
+      "wvw rang verbessern",
+      "wvw upgrades freischalten"
+    ],
+    "answer": "Durch WvW-Aktivitäten erhältst du **Welt-Erfahrung (WXP)** und steigst im WvW-Rang auf. Rangaufstiege geben Welt-Fähigkeitspunkte, mit denen du im WvW-Fenster dauerhafte Verbesserungen freischaltest, etwa für Versorgung, Belagerung oder bestimmte Kampfarten. Diese Fortschritte sind vom normalen Charakterlevel getrennt.",
+    "source": "https://wiki.guildwars2.com/wiki/World_Experience",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-spvp-basics",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "pvp anfangen",
+      "strukturiertes pvp",
+      "spvp erklären",
+      "pvp eroberungspunkte",
+      "pvp arena"
+    ],
+    "answer": "**Strukturiertes PvP (sPvP)** sind kurze, ausgeglichene Arenakämpfe. In den üblichen Arenen treten zwei Teams mit je fünf Spielern gegeneinander an. Erobere und halte Punkte, unterstütze dein Team und erfülle Karten-Ziele. Im PvP werden Charakterwerte und Ausrüstung normalisiert; dein PvE-Ausrüstungslevel entscheidet daher nicht über den Kampf. Öffne das PvP-Menü über das gekreuzte-Schwerter-Symbol.",
+    "source": "https://wiki.guildwars2.com/wiki/Structured_PvP",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-spvp-ranked-unranked",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "pvp rangliste",
+      "pvp ranked",
+      "pvp unranked",
+      "pvp rang 20",
+      "pvp liga saison"
+    ],
+    "answer": "In **unbewerteten Arenen** kannst du ohne Ranglistenwertung üben. **Bewertete Arenen** zählen für deine persönliche Wertung und setzen PvP-Rang 20 voraus. Dort spielst du normalerweise 5 gegen 5. Ranglisten-Saisons und ihre Belohnungen können sich ändern; aktuelle Saisoninformationen findest du im PvP-Fenster.",
+    "source": "https://wiki-de.guildwars2.com/wiki/Strukturiertes_PvP",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-spvp-reward-tracks",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "pvp belohnungspfad",
+      "pvp rewards freischalten",
+      "pvp rangpunkte",
+      "pvp finisher",
+      "pvp belohnungen"
+    ],
+    "answer": "Im PvP-Menü kannst du einen **PvP-Belohnungspfad** aktivieren. Er schreitet durch PvP-Spiele voran und belohnt dich stufenweise mit Gegenständen und Währungen. Der Belohnungspfad-Fortschritt ist vom PvP-Rang getrennt. Rangaufstiege geben zusätzlich Rangbelohnungen und schalten mit bestimmten Rängen Finisher frei.",
+    "source": "https://wiki.guildwars2.com/wiki/PvP_reward",
+    "source_type": "Guild Wars 2 Wiki"
   }
 ]
