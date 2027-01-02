@@ -3084,5 +3084,100 @@
     "answer": "**Visions of Eternity** führt auf Castora die Linie **Castoranischer Überlebenskünstler** ein. Sie verbessert Tarnung und Überleben, das Sammeln besonderer Ressourcen sowie Belohnungen für Events. Außerdem gibt es **Skimmer-Anpassung** für den Wavehawk/Schweberochen auf Castora. Die Überlebens-Linie wird über das Storykapitel „Unscheduled Departures“ freigeschaltet; die Skimmer-Linie über die Sammlung „Wavehawk Fundamentals“. Dafür werden Visions-of-Eternity-Meisterschaftspunkte benötigt.",
     "source": "https://wiki.guildwars2.com/wiki/Visions_of_Eternity_mastery_tracks",
     "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-achievements-meta-and-points",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "meta erfolg",
+      "erfolgspunkte",
+      "achievement points",
+      "erfolge belohnungen",
+      "titel erfolge"
+    ],
+    "answer": "Erfolge findest du im Heldenfenster unter **Erfolge**. Sie decken PvE, PvP und WvW ab und belohnen je nach Aufgabe mit Erfolgspunkten, Gegenständen, Titeln oder Beherrschungspunkten. Meta-Erfolge bündeln mehrere Einzelaufgaben einer Kategorie. Erfolgspunkte und viele Fortschritte gelten accountweit.",
+    "source": "https://wiki.guildwars2.com/wiki/Achievement",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-achievements-watchlist-and-filters",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "erfolge verfolgen",
+      "erfolgsliste anzeigen",
+      "erfolge filtern",
+      "beherrschungspunkt filter erfolge",
+      "erfolge auf dem bildschirm"
+    ],
+    "answer": "Du kannst Erfolge im Erfolgsfenster auf die **Beobachtungsliste** setzen. Bis zu 20 lassen sich dort sammeln; bis zu 6 werden gleichzeitig im HUD angezeigt. Über die Filter kannst du gezielt nach Belohnungen, Beherrschungspunkten oder Titeln suchen. Abgeschlossene Erfolge verschwinden automatisch von der Beobachtungsliste.",
+    "source": "https://wiki.guildwars2.com/wiki/Achievement",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-collections-hidden-and-unlock",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "sammlungen finden",
+      "sammlung freischalten",
+      "sammlung wird nicht angezeigt",
+      "versteckte sammlung",
+      "gegenstand gehört zu sammlung"
+    ],
+    "answer": "Sammlungen sind besondere Erfolge, bei denen du bestimmte Gegenstände, Ausrüstung oder Skins zusammenträgst. Viele Sammlungen sind zunächst verborgen und erscheinen erst, wenn du einen zugehörigen Gegenstand erhältst oder an den Account bindest. Prüfe die Gegenstandsbeschreibung: Dort kann stehen, ob er zu einer Sammlung gehört.",
+    "source": "https://wiki.guildwars2.com/wiki/Collections",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-collections-categories",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "arten von sammlungen",
+      "legendäre sammlungen",
+      "seltene sammlungen",
+      "miniaturen sammlung",
+      "festival sammlungen"
+    ],
+    "answer": "Im Erfolgsbereich **Sammlungen** gibt es unter anderem einfache und seltene Sammlungen, Spezialisierungs-Sammlungen, Miniaturen- und Festival-Sammlungen sowie Sammlungen für legendäre Waffen, Rüstung, Rückenteile und Schmuck. Viele Sammlungen führen dich Schritt für Schritt zu besonderen Skins oder Ausrüstung. Die verfügbaren Kategorien werden teilweise erst sichtbar, wenn du eine Sammlung begonnen hast.",
+    "source": "https://wiki.guildwars2.com/wiki/Collections",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-legendary-collections-basics",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "legendäre waffe sammlung",
+      "legendäre rüstung sammlung",
+      "legendären rücken herstellen",
+      "legendären schmuck sammlung",
+      "legendary collection"
+    ],
+    "answer": "Sammlungen für legendäre Ausrüstung führen dich durch einzelne Herstellungsschritte und benötigte Gegenstände. Es gibt eigene Bereiche für legendäre Waffen, Rüstung, Rückenteile und Schmuck. Lies zuerst die vollständige Sammlung und prüfe ihre Unteraufgaben, bevor du teure Materialien kaufst oder Gegenstände verwendest. Manche Schritte benötigen bestimmte Erweiterungen, Erfolge oder Beherrschungen.",
+    "source": "https://wiki.guildwars2.com/wiki/Collections",
+    "source_type": "Guild Wars 2 Wiki"
   }
 ]
