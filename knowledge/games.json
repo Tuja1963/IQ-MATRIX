@@ -2941,5 +2941,148 @@
     "answer": "Freigeschaltete **Beherrschungen gelten accountweit**. Du musst dieselbe Beherrschung nicht mit jedem Charakter erneut trainieren oder freischalten. Die Beherrschungspunkte werden ebenfalls auf Account-Ebene gesammelt. Beachte aber: Das Beherrschungssystem selbst ist an Stufe 80 und den Zugang zu Erweiterungsinhalten gebunden; einzelne Linien können zusätzliche Story- oder Inhaltsvoraussetzungen haben.",
     "source": "https://wiki.guildwars2.com/wiki/Mastery",
     "source_type": "Guild Wars 2 Wiki (Community-Wiki)"
+  },
+  {
+    "id": "gw2-mastery-central-tyria",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "zentraltyria beherrschungen",
+      "pakt kommandeur",
+      "fraktal einstimmung",
+      "legendäre herstellung beherrschung",
+      "gleiten zentraltyria beherrschung"
+    ],
+    "answer": "**Zentraltyria** hat eigene Beherrschungslinien: **Pakt-Kommandeur** verbessert unter anderem Gleiter- und Gruppenfunktionen, **Fraktal-Einstimmung** hilft in Fraktalen und **Legendäre Herstellung** unterstützt beim Herstellen legendärer Ausrüstung. Die Linien werden über die Zentraltyria-Meisterschaftspunkte freigeschaltet. Welche Stufe sinnvoll ist, hängt davon ab, ob du viel erkundest, Fraktale spielst oder legendäre Ausrüstung herstellen möchtest.",
+    "source": "https://wiki.guildwars2.com/wiki/Mastery_tracks",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-mastery-heart-of-thorns",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "heart of thorns beherrschungen",
+      "gleiten beherrschung",
+      "itzel lore",
+      "exalted lore",
+      "nuhoch lore",
+      "alte magie beherrschung"
+    ],
+    "answer": "**Heart of Thorns** bietet mehrere Dschungel-Beherrschungslinien: **Gleiten** ermöglicht längeres und besseres Gleiten; **Itzel-Wissen** schaltet unter anderem Pilze und weitere Itzel-Fähigkeiten frei; **Erhabenen-Wissen** hilft bei den Erhabenen in Auric Basin; **Nuhoch-Wissen** erschließt Nuhoch-Techniken in den Verschlungenen Tiefen; **Uralte Magie** verbessert den Umgang mit besonderen magischen Orten. Die Linien werden durch Storyfortschritt oder das Betreten bestimmter Karten freigeschaltet.",
+    "source": "https://wiki.guildwars2.com/wiki/Heart_of_Thorns_mastery_tracks",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-mastery-path-of-fire",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "path of fire beherrschungen",
+      "reittier beherrschungen",
+      "raptor sprung",
+      "springer höhe",
+      "skimmer wasser",
+      "schakal portale",
+      "greif fliegen",
+      "rollkäfer",
+      "himmelsschuppe beherrschung"
+    ],
+    "answer": "**Path of Fire** enthält die Reittier-Beherrschungen für Raptor, Springer, Schweberochen, Schakal und weitere Reittier-Fortschritte. Sie verbessern jeweils die Spezialfähigkeit des Reittiers: etwa größere Sprünge, höhere Sprünge, Schweben über gefährlichem Gelände oder das Nutzen von Sandportalen. Spätere Linien umfassen unter anderem Greif, Rollkäfer und Himmelsschuppe. Für jede Linie gelten eigene Freischaltbedingungen und Kristallwüsten-Meisterschaftspunkte.",
+    "source": "https://wiki.guildwars2.com/wiki/Crystal_Desert_mastery_tracks",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-mastery-end-of-dragons",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "end of dragons beherrschungen",
+      "angeln beherrschung",
+      "skiff beherrschung",
+      "jade bot beherrschung",
+      "belagerungsschildkröte beherrschung",
+      "arborstein beherrschung"
+    ],
+    "answer": "**End of Dragons** hat fünf wichtige Linien: **Angeln** verbessert Fang und Angelmöglichkeiten; **Skiff-Pilot** verbessert das Boot und seine Nutzung; **Jade-Bot** schaltet Cantha-Funktionen wie Aufwind-Boosts und persönliche Wegpunkte frei; **Belagerungsschildkröte** verbessert das Zweisitzer-Kampf-Reittier; **Arborstein-Wiederbelebung** schaltet zusätzliche Dienste und Verbesserungen in Arborstein frei. Die Linien benötigen Cantha-Meisterschaftspunkte und werden über Story, Kartenfortschritt oder Sammlungen geöffnet.",
+    "source": "https://wiki.guildwars2.com/wiki/End_of_Dragons_mastery_tracks",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-mastery-secrets-of-obscure",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "secrets of obscure beherrschungen",
+      "soto beherrschung",
+      "herz des obs kur",
+      "riss rift beherrschung",
+      "flugtraining skyscale",
+      "astral ward beherrschung",
+      "innerer nayos beherrschung"
+    ],
+    "answer": "**Secrets of the Obscure** erweitert vor allem Riss- und Flugfunktionen: **Forschung mit dem Herz des Obskuren** verbessert das Aufspüren und Öffnen von Rissen sowie den Umgang mit Kryptis-Essenzen; **Flugtraining** verbessert die Himmelsschuppe und ihre Flugfähigkeiten; **Astralwache** und **Innerer Nayos** bieten weitere regionsbezogene Fähigkeiten und Vorteile. Die Linien werden im Verlauf der SotO-Story freigeschaltet und benötigen SotO-Meisterschaftspunkte.",
+    "source": "https://wiki.guildwars2.com/wiki/Secrets_of_the_Obscure_mastery_tracks",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-mastery-janthir-wilds",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "janthir wilds beherrschungen",
+      "warclaw beherrschung",
+      "tiefland kodan beherrschung",
+      "homestead beherrschung",
+      "mursaat schattenkunst",
+      "handiwerker herstellen"
+    ],
+    "answer": "**Janthir Wilds** hat vier Beherrschungslinien: **Kriegsklaue** verbessert das Reittier und seine Fähigkeiten; **Tiefland-Kodan** schaltet unter anderem den Speer an Land sowie Vorteile für Erkundung und Sammeln frei; **Heimstätte** erweitert das eigene Heim und schaltet Handwerker-Rezepte sowie Dekorationen frei; **Mursaat-Schattenkunst** verbessert die Erkundung der Janthir-Gebiete und besondere Spiegel- und Bienenstock-Mechaniken. Jede Linie wird durch das passende Storykapitel geöffnet und benötigt Janthir-Meisterschaftspunkte.",
+    "source": "https://wiki.guildwars2.com/wiki/Janthir_Wilds_mastery_tracks",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-mastery-visions-eternity",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "visions of eternity beherrschungen",
+      "castora beherrschung",
+      "castoran survivalist",
+      "skimmer adaptation",
+      "wavehawk beherrschung",
+      "visions of eternity skimmer"
+    ],
+    "answer": "**Visions of Eternity** führt auf Castora die Linie **Castoranischer Überlebenskünstler** ein. Sie verbessert Tarnung und Überleben, das Sammeln besonderer Ressourcen sowie Belohnungen für Events. Außerdem gibt es **Skimmer-Anpassung** für den Wavehawk/Schweberochen auf Castora. Die Überlebens-Linie wird über das Storykapitel „Unscheduled Departures“ freigeschaltet; die Skimmer-Linie über die Sammlung „Wavehawk Fundamentals“. Dafür werden Visions-of-Eternity-Meisterschaftspunkte benötigt.",
+    "source": "https://wiki.guildwars2.com/wiki/Visions_of_Eternity_mastery_tracks",
+    "source_type": "Guild Wars 2 Wiki"
   }
 ]
