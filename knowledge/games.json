@@ -2155,9 +2155,9 @@
       "reitier besonderheiten",
       "besonderheiten der mounts"
     ],
-    "answer": "Die wichtigsten Reittier-Fähigkeiten: **Raptor** springt weit; **Springer** hoch; **Schweberochen** gleitet über Wasser und kann tauchen; **Schakal** nutzt Sandportale; **Greif** fliegt im Sturzflug; **Rollkäfer** ist extrem schnell und driftet; **Himmelsschuppe** schwebt und haftet an Wänden; **Kriegsklaue** ist auf WvW ausgelegt; **Belagerungsschildkröte** trägt einen zweiten Spieler und Artillerie. Reittiere haben außerdem eigene Angriffs-Fertigkeiten beim Aufsitzen. Einzelne Fähigkeiten hängen von Beherrschungen ab.",
-    "source": "https://www.guildwars2.com/en/news/introduction-to-mounts-in-guild-wars-2/",
-    "source_type": "Offizieller ArenaNet-Mount-Leitfaden; ergänzende Fähigkeitsdetails: Community-Wiki"
+    "answer": "Jedes Reittier hat eigene Bewegungs- und Einsatzmöglichkeiten: **Raptor** springt weit; **Springer** hoch; **Schweberochen** (auf Castora **Wavehawk** genannt) schwebt über Wasser und kann mit passender Beherrschung tauchen; **Schakal** nutzt Sandportale; **Greif** ermöglicht schnellen Gleitflug; **Rollkäfer** erreicht hohe Geschwindigkeit und kann driften; **Himmelsschuppe** schwebt und haftet an Wänden; **Kriegsklaue** ist besonders für WvW geeignet; **Belagerungsschildkröte** trägt zwei Spieler und kann Geschütze einsetzen. Zusätzlich besitzt jedes Reittier eine Einsatzfertigkeit (Engage), die beim Absteigen mit Fertigkeitstaste 1 ausgelöst wird – nicht beim Aufsitzen. Einige Fähigkeiten benötigen passende Beherrschungen.",
+    "source": "https://wiki.guildwars2.com/wiki/Mounts",
+    "source_type": "Guild Wars 2 Wiki (Community-Wiki; aktuelle Reittierfähigkeiten und Beherrschungen)"
   },
   {
     "id": "gw2-kirin-peak-access",
