@@ -2813,5 +2813,133 @@
     "answer": "Zur Ausrüstung gehören **Waffen**, sechs Rüstungsteile, Schmuckstücke und je nach Inhalt weitere Plätze wie Rücken, Atemgerät oder Unterwasserwaffen. Waffen bestimmen deine Waffenfertigkeiten; Rüstung und Schmuck liefern Attribute. Achte auf passende Attributkombinationen für deinen Build. Aufwertungen wie Runen, Sigille und Infusionen haben eigene Plätze und Voraussetzungen. Für eine konkrete Empfehlung braucht IQ MATRIX Profession, Spielmodus und gewünschte Rolle.",
     "source": "https://wiki.guildwars2.com/wiki/Equipment | https://wiki.guildwars2.com/wiki/Attribute",
     "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "gw2-mastery-regions",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "beherrschungsregionen",
+      "beherrschung regionen",
+      "welche beherrschungsregionen gibt es",
+      "zentrale tyria beherrschung",
+      "heart of thorns beherrschung",
+      "path of fire beherrschung",
+      "icebrood saga beherrschung",
+      "end of dragons beherrschung",
+      "secrets of the obscure beherrschung",
+      "janthir wilds beherrschung",
+      "visions of eternity beherrschung"
+    ],
+    "answer": "Die Beherrschungen sind nach Regionen beziehungsweise Erweiterungen getrennt: **Zentrales Tyria**, **Heart of Thorns**, **Path of Fire**, **Die Eisbrut-Saga**, **End of Dragons**, **Secrets of the Obscure**, **Janthir Wilds** und **Visions of Eternity**. Jede Region besitzt eigene Beherrschungslinien und eigene Beherrschungspunkte. Punkte einer Region können nicht für eine andere Region ausgegeben werden. Welche Bereiche sichtbar und trainierbar sind, hängt von den freigeschalteten Erweiterungen und Inhalten ab.",
+    "source": "https://wiki.guildwars2.com/wiki/Mastery",
+    "source_type": "Guild Wars 2 Wiki (Community-Wiki)"
+  },
+  {
+    "id": "gw2-mastery-training-experience",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "beherrschung erfahrung sammeln",
+      "beherrschung trainieren erfahrung",
+      "beherrschungsbalken füllen",
+      "wie level ich eine beherrschung",
+      "beherrschung xp",
+      "beherrschung fortschritt erfahrung",
+      "beherrschung wechseln ohne fortschritt zu verlieren"
+    ],
+    "answer": "Um eine Beherrschung zu trainieren, öffnest du im Heldenfenster den Bereich **Beherrschungen** und wählst eine freigeschaltete Linie beziehungsweise Stufe zum Training aus. Danach sammelst du in der zugehörigen Region normale Spielerfahrung, bis der Trainingsbalken voll ist. Du kannst die gerade trainierte Beherrschung wechseln; bereits gesammelter Fortschritt bleibt erhalten. In einer anderen Region wird automatisch die dort passende Trainingsauswahl verwendet.",
+    "source": "https://wiki.guildwars2.com/wiki/Mastery",
+    "source_type": "Guild Wars 2 Wiki (Community-Wiki)"
+  },
+  {
+    "id": "gw2-mastery-points-uses",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "wofür beherrschungspunkte",
+      "beherrschungspunkte ausgeben",
+      "beherrschung fertig trainiert punkte",
+      "beherrschung freischalten punkte",
+      "beherrschungspunkte fehlen",
+      "beherrschungspunkte verwenden"
+    ],
+    "answer": "**Beherrschungspunkte** gibst du erst aus, wenn die betreffende Beherrschungsstufe vollständig mit Erfahrung trainiert wurde. Öffne dann die Beherrschungslinie und schalte die Stufe mit der angezeigten Anzahl passender Punkte frei. Achte auf die Region: Zum Beispiel können Heart-of-Thorns-Punkte nur für Beherrschungen aus Heart of Thorns verwendet werden. Ein voller Erfahrungsbalken allein schaltet die Stufe noch nicht frei.",
+    "source": "https://wiki.guildwars2.com/wiki/Mastery",
+    "source_type": "Guild Wars 2 Wiki (Community-Wiki)"
+  },
+  {
+    "id": "gw2-mastery-points-sources",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "beherrschungspunkte bekommen",
+      "beherrschungspunkte verdienen",
+      "beherrschungspunkte fundorte",
+      "wo finde ich beherrschungspunkte",
+      "beherrschungspunkte erfolge",
+      "mastery points sammeln"
+    ],
+    "answer": "Beherrschungspunkte erhältst du vor allem über **Beherrschungseinblicke** auf Karten und über bestimmte Erfolge. Weitere Quellen sind je nach Inhalt Storyfortschritte, Abenteuer und besondere Herausforderungen. Im Erfolgsfenster kannst du Erfolge nach Belohnungen mit Beherrschungspunkten filtern. Die Punkte werden accountweit gesammelt, bleiben dauerhaft erhalten und sind jeweils einer bestimmten Region zugeordnet.",
+    "source": "https://wiki.guildwars2.com/wiki/Mastery_point",
+    "source_type": "Guild Wars 2 Wiki (Community-Wiki)"
+  },
+  {
+    "id": "gw2-mastery-insights",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "beherrschungseinblick",
+      "beherrschungseinblicke",
+      "mastery insight",
+      "mastery insights",
+      "lila stern beherrschung",
+      "roter stern beherrschung",
+      "beherrschungspunkt auf karte",
+      "mit beherrschungseinblick interagieren"
+    ],
+    "answer": "**Beherrschungseinblicke** sind besondere Punkte in der offenen Welt, die auf Karten als auffällige Symbole markiert sind. Erreichst du einen Einblick, interagierst du damit und erhältst den zugehörigen Beherrschungspunkt. Manche Einblicke liegen an schwer erreichbaren Orten oder erfordern bereits freigeschaltete Bewegungsfähigkeiten wie Gleiten oder Reittiere. Ein Punkt kann pro Account nur einmal verdient werden.",
+    "source": "https://wiki.guildwars2.com/wiki/Mastery_point",
+    "source_type": "Guild Wars 2 Wiki (Community-Wiki)"
+  },
+  {
+    "id": "gw2-mastery-accountwide",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "beherrschung accountweit",
+      "beherrschungen für alle charaktere",
+      "muss ich beherrschung mit jedem charakter machen",
+      "beherrschung freischaltung account",
+      "beherrschung auf twink",
+      "beherrschung gilt für alle"
+    ],
+    "answer": "Freigeschaltete **Beherrschungen gelten accountweit**. Du musst dieselbe Beherrschung nicht mit jedem Charakter erneut trainieren oder freischalten. Die Beherrschungspunkte werden ebenfalls auf Account-Ebene gesammelt. Beachte aber: Das Beherrschungssystem selbst ist an Stufe 80 und den Zugang zu Erweiterungsinhalten gebunden; einzelne Linien können zusätzliche Story- oder Inhaltsvoraussetzungen haben.",
+    "source": "https://wiki.guildwars2.com/wiki/Mastery",
+    "source_type": "Guild Wars 2 Wiki (Community-Wiki)"
   }
 ]
