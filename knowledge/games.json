@@ -2369,10 +2369,72 @@
       "gildenhalle aufwerten materialien",
       "materialien für gildenupgrades",
       "erz für handwerk",
-      "erz zu barren verarbeiten"
+      "erz zu barren verarbeiten",
+      "wo finde ich materialien",
+      "wo bekomme ich materialien",
+      "materialien sammeln gw2",
+      "rohstoffe sammeln",
+      "ressourcen sammeln",
+      "erz für gildenhalle",
+      "gildenhalle materialien spenden"
     ],
-    "answer": "Erz findest du an Erzadern in den Gebieten Tyrias. Sie erscheinen als Erzsymbol auf deinem Kompass, nicht auf der großen Karte. Zum Abbau brauchst du eine Spitzhacke der passenden Stufe; höherstufige Gebiete enthalten entsprechend höherwertige Erze. Das Erz kannst du an einer Handwerksstation zu Barren verarbeiten oder für Rezepte verwenden. Für Gildenhallen-Aufwertungen werden je nach Upgrade bestimmte Materialien benötigt: Spende sie beim Gildenschatzmeister in die Gildenschatzkammer. Nicht jedes Upgrade braucht Erz; oft kommen auch Gunst, Ätherium oder Gold dazu. Wenn du eine bestimmte Erzart oder ein bestimmtes Gildenhallen-Upgrade suchst, nenne den Namen – dann lässt sich der Fundort oder Bedarf genauer eingrenzen.",
+    "answer": "Erz findest du an Erzadern in den Gebieten Tyrias. Die Adern werden auf dem Kompass angezeigt; zum Abbau brauchst du eine Spitzhacke. Die Erzstufe hängt vom Gebiet ab. An einer Handwerksstation verarbeitest du Erz zu Barren. Für Gildenhallen-Aufwertungen wird nicht pauschal Erz gebraucht: Die benötigten Gegenstände stehen beim jeweiligen Upgrade und können von Mitgliedern beim Gildenschatzmeister in die Gildenschatzkammer gespendet werden. Nenne die Erzart oder das konkrete Upgrade, wenn du einen genauen Fundort oder Bedarf suchst.",
     "source": "https://wiki.guildwars2.com/wiki/Gathering | https://wiki.guildwars2.com/wiki/Ore | https://wiki.guildwars2.com/wiki/Guild_upgrade",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "gw2-crafting-materials",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "materialien für herstellung",
+      "materialien fürs crafting",
+      "wo bekomme ich handwerksmaterialien",
+      "wo finde ich handwerksmaterialien",
+      "rohstoffe für handwerk",
+      "leder stoff holz erz sammeln",
+      "wie bekomme ich holz",
+      "wie bekomme ich leder",
+      "wie bekomme ich stoff",
+      "materialien herstellen",
+      "rohstoffe verarbeiten",
+      "barren herstellen",
+      "bretter herstellen",
+      "crafting material farmen"
+    ],
+    "answer": "Handwerksmaterialien bekommst du auf mehreren Wegen: **Erz** durch Abbauen von Erzadern mit einer Spitzhacke, **Holz** durch Fällen von Bäumen mit einer Axt und **Pflanzen** durch Ernten mit einer Sichel. **Leder und Trophäen** lassen Gegner fallen; **Stoffe** und weitere Materialien erhältst du unter anderem durch Beute und das Zerlegen geeigneter Ausrüstung mit Wiederverwertungskits. An Handwerksstationen verarbeitest du Rohstoffe weiter, zum Beispiel Erz zu Barren und Holz zu Brettern. Welche Materialien du brauchst, hängt vom Rezept und der Handwerksdisziplin ab. Für einen genauen Farmort nenne den Materialnamen.",
+    "source": "https://wiki.guildwars2.com/wiki/Crafting_material",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "gw2-guild-hall-upgrades",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "gildenhalle ausbauen",
+      "gildenhalle aufwerten",
+      "was braucht man für gildenhallen upgrades",
+      "materialien für gildenhalle",
+      "gildenhalle materialien",
+      "gildenschatzkammer",
+      "gildenschatzmeister",
+      "materialien in gilde einzahlen",
+      "gildenupgrade kosten",
+      "gunst ätherium",
+      "wie bekomme ich gunst",
+      "wie bekomme ich ätherium",
+      "gildenmine"
+    ],
+    "answer": "Die Kosten einer Gildenhallen-Aufwertung unterscheiden sich je nach Upgrade. Sie können bestimmte Gegenstände für die **Gildenschatzkammer**, **Gunst**, **Ätherium** und **Gold** verlangen. Mitglieder können die geforderten Gegenstände beim Gildenschatzmeister in die Gildenschatzkammer einzahlen; sie müssen nicht von einer Person stammen. **Gunst** erhält die Gilde durch Gildenmissionen. **Ätherium** wird in der Gildenhalle erzeugt, sobald die Gildenmine mit Mine Excavation 1 freigeschaltet wurde. Die konkrete Materialliste und Voraussetzungen siehst du beim jeweiligen Upgrade-NPC. Für den exakten Bedarf muss man wissen, welches Gebäude oder Upgrade ausgebaut werden soll.",
+    "source": "https://wiki.guildwars2.com/wiki/Guild_upgrades | https://wiki.guildwars2.com/wiki/Favor | https://wiki.guildwars2.com/wiki/Aetherium",
     "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
   }
 ]
