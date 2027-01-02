@@ -1801,9 +1801,13 @@
       "wie stelle ich sachen her",
       "handwerk leveln",
       "handwerksstation",
-      "handwerk"
+      "handwerk",
+      "handwerk rezepte",
+      "produktion handwerk",
+      "entdeckung handwerk",
+      "handwerk bank materiallager"
     ],
-    "answer": "Handwerk betreibst du an passenden Handwerksstationen in Städten und Außenposten. Es gibt neun Handwerksdisziplinen: Rüstungsschmied, Lederer, Schneider, Waffenschmied, Kunsthandwerker, Juwelier, Konstrukteur, Koch und Waidmann. Ein Charakter kann gleichzeitig zwei Disziplinen aktiv haben; gegen eine Gebühr kannst du wechseln und den bisherigen Fortschritt später wieder aufnehmen. Rezepte und Materialien bestimmen, was du herstellen kannst.",
+    "answer": "Handwerk betreibst du an passenden Handwerksstationen. Es gibt neun klassische Disziplinen: Rüstungsschmied, Lederer, Schneider, Waffenschmied, Kunsthandwerker, Juwelier, Konstrukteur, Koch und Waidmann. Pro Charakter können zunächst zwei Disziplinen gleichzeitig aktiv sein; weitere Lizenzen können das Limit erhöhen. Gelernte Disziplinen und ihr Fortschritt bleiben erhalten, auch wenn du wechselst. Im Handwerksfenster gibt es unter anderem **Entdeckung** für neue Rezepte und **Produktion** für bekannte Rezepte. Bank und Materiallager sind dort ebenfalls zugänglich. Zusätzlich gibt es den accountweiten Handiwerker für Homestead-Dekorationen.",
     "source": "https://wiki.guildwars2.com/wiki/Crafting",
     "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
   },
@@ -2471,9 +2475,10 @@
       "wo finde ich handwerk",
       "wo finde ich beherrschungen",
       "heldenfenster menüs",
-      "heldenmenü"
+      "heldenmenü",
+      "heldenfenster unterpunkte"
     ],
-    "answer": "Das Heldenfenster öffnest du standardmäßig mit H. **Ausrüstung** verwaltet Rüstung, Waffen, Schmuck und weitere Charakter-Ausrüstung. **Mode** verwaltet Garderobe, Reisevorlagen und Werkzeugskins. **Build** enthält Waffenfertigkeiten, Heil-, Hilfs- und Elitefertigkeiten, Eigenschaften und Build-Vorlagen. **Training** schaltet Fertigkeiten und Eigenschaften mit Heldenpunkten frei. **Chronik** zeigt persönliche Geschichte und Lebendige Welt. **Handwerk** zeigt Berufe und Rezepte. **Erfolge** enthält Kategorien, Sammlungen, Titel und Belohnungen. **Beherrschungen** verwaltet accountweite Beherrschungslinien und deren Training. In Ausrüstung gibt es außerdem Unterbereiche wie Angeln, Neuheiten, Jade-Bot, Miniaturen, Finisher und Postboten.",
+    "answer": "Das **Heldenfenster** öffnest du standardmäßig mit H. Es bündelt Charakter- und Accountfunktionen: **Ausrüstung** verwaltet Waffen, Rüstung, Schmuck und weitere Ausrüstungsplätze. **Mode** verwaltet Garderobe, Farbstoffe, Reisevorlagen und Werkzeugskins. **Build** enthält Waffenfertigkeiten, Heil-, Hilfs- und Elitefertigkeiten, Eigenschaften und Build-Vorlagen. **Training** schaltet Fertigkeiten und Eigenschaften mit Heldenpunkten frei. **Chronik** zeigt persönliche Geschichte und Lebendige Welt. **Handwerk** zeigt aktive Handwerksberufe und erlernte Rezepte. **Erfolge** zeigt Erfolgskategorien, Belohnungen, Titel und Accountboni. **Beherrschungen** zeigt Beherrschungslinien und deren Training. Unter Ausrüstung findest du außerdem Funktionen wie Angeln, Neuheiten, Jade-Bot, Miniaturen, Finisher und Postboten.",
     "source": "https://wiki.guildwars2.com/wiki/Hero_panel",
     "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
   },
@@ -2666,6 +2671,148 @@
     ],
     "answer": "Dein **Inventar** öffnest du mit I. Zusätzliche Taschen erhöhen die freien Inventarplätze; weitere Taschenplätze können über eine Inventarplatz-Erweiterung freigeschaltet werden. Die **Bank** ist accountweit und über Bankiers oder Handwerksstationen erreichbar. Handwerksmaterialien kannst du über „Alle Materialien einlagern“ direkt aus dem Inventar ins Materiallager schicken. Bankfächer und die Kapazität des Materiallagers lassen sich separat erweitern. Prüfe vor einem Kauf, ob du wirklich Inventar-, Bank- oder Materiallagerplatz brauchst.",
     "source": "https://wiki.guildwars2.com/wiki/Inventory | https://wiki.guildwars2.com/wiki/Bank | https://wiki.guildwars2.com/wiki/Material_Storage",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "gw2-fashion-tab",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "mode",
+      "mode fenster",
+      "mode tab",
+      "garderobe",
+      "farbstoffe",
+      "farben rüstung",
+      "skins ändern",
+      "aussehen ändern",
+      "outfit",
+      "fashion templates",
+      "reisevorlagen",
+      "werkzeugskins"
+    ],
+    "answer": "Der Bereich **Mode** ist für das Aussehen zuständig und verändert nicht die Werte deiner Ausrüstung. **Garderobe** verwaltet Rüstungs-, Waffen- und Outfit-Skins sowie Farbstoffe; gespeicherte Modevorlagen wechseln komplette Looks. **Reisen** verwaltet kosmetische Vorlagen für Gleiter, Reittiere, Skiff und beschworene Durchgänge. **Werkzeuge** ändert das Aussehen von Sammelwerkzeugen, Angelrute und Jade-Bot. Das Anwenden einer gespeicherten Modevorlage ist kostenlos; das Speichern neuer Skin-Änderungen kann Transmutations-Ladungen kosten.",
+    "source": "https://wiki.guildwars2.com/wiki/Hero_panel | https://wiki.guildwars2.com/wiki/Wardrobe | https://wiki.guildwars2.com/wiki/Game_updates/February_2026",
+    "source_type": "Guild Wars 2 Wiki (Community-Wiki; aktuelle Modeoberfläche)"
+  },
+  {
+    "id": "gw2-build-panel",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "build fenster",
+      "builds",
+      "build vorlage",
+      "waffenfertigkeiten",
+      "slotfertigkeiten",
+      "heilfertigkeit",
+      "hilfsfertigkeit",
+      "elitefertigkeit",
+      "eigenschaften build",
+      "traits",
+      "land wasser fertigkeiten"
+    ],
+    "answer": "Im Bereich **Build** stellst du deinen Kampfstil ein: **Waffenfertigkeiten** hängen von Profession, Waffe und Spezialisierung ab. **Slotfertigkeiten** enthalten Heil-, Hilfs- und Elitefertigkeit; Land- und Wasserfertigkeiten können getrennt angezeigt werden. **Eigenschaften** legen passive Boni und zusätzliche Effekte fest. **Build-Vorlagen** speichern Fertigkeiten und Eigenschaften, damit du zwischen Spielweisen wechseln kannst. Ein Build ist nicht dasselbe wie deine Ausrüstung oder deine Modevorlage.",
+    "source": "https://wiki.guildwars2.com/wiki/Build",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "gw2-training-hero-points",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "training",
+      "heldenpunkte",
+      "fertigkeiten freischalten",
+      "eigenschaften freischalten",
+      "spezialisierung freischalten",
+      "elite spezialisierung trainieren",
+      "wofür heldenpunkte",
+      "trainingsfenster"
+    ],
+    "answer": "Im Bereich **Training** schaltest du mit **Heldenpunkten** Fertigkeiten und Eigenschaften deiner Profession sowie Spezialisierungen frei. Heldenpunkte erhältst du durch Levelaufstiege und Heldenherausforderungen auf den Karten. Die Trainingsreihenfolge kannst du selbst wählen. Nicht verwechseln: Heldenpunkte schalten Charakterfertigkeiten frei; Beherrschungspunkte gehören zum accountweiten Beherrschungssystem.",
+    "source": "https://wiki.guildwars2.com/wiki/Hero_point | https://wiki.guildwars2.com/wiki/Training",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "gw2-achievements-panel",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "erfolge",
+      "erfolge fenster",
+      "erfolgspunkte",
+      "titel freischalten",
+      "accountbonus",
+      "erfolgsbelohnungen",
+      "erfolgskategorien",
+      "achievement points",
+      "ap"
+    ],
+    "answer": "Im Bereich **Erfolge** siehst du deinen accountweiten Fortschritt in vielen Spielinhalten. Kategorien sortieren Ziele nach Themen und Spielbereichen. Erfolge können unter anderem Gegenstände, Skins, Währungen und Titel freischalten. **Titel** kannst du nach dem Freischalten anzeigen lassen. **Erfolgsbelohnungen** geben zusätzliche Belohnungen bei erreichten Erfolgspunkteschwellen; **Accountboni** verbessern bestimmte accountweite Werte.",
+    "source": "https://wiki.guildwars2.com/wiki/Achievement",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "gw2-story-journal",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "chronik",
+      "story journal",
+      "persönliche geschichte",
+      "lebendige welt",
+      "story kapitel",
+      "story fortsetzen",
+      "geschichte starten",
+      "story episoden",
+      "wo sehe ich storyfortschritt"
+    ],
+    "answer": "Die **Chronik** zeigt deine freigeschalteten Geschichten und deinen Fortschritt. Dazu gehören die persönliche Geschichte und Episoden der Lebendigen Welt sowie Erweiterungs- und Kapitelgeschichten. Wähle eine Geschichte und aktiviere das gewünschte Kapitel, um es als aktuelles Ziel zu verfolgen. Manche Episoden müssen erst über den Account freigeschaltet werden; Erweiterungs- und Episodenbesitz bestimmt, welche Inhalte verfügbar sind.",
+    "source": "https://wiki.guildwars2.com/wiki/Story_Journal",
+    "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
+  },
+  {
+    "id": "gw2-equipment-slots-and-stats",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "ausrüstung slots",
+      "rüstungsteile",
+      "ausrüstungsplätze",
+      "welche ausrüstung",
+      "werte ausrüstung",
+      "attribute wählen",
+      "runen sigille infusionen",
+      "rüstung schmuck waffen",
+      "ausrüstung verbessern"
+    ],
+    "answer": "Zur Ausrüstung gehören **Waffen**, sechs Rüstungsteile, Schmuckstücke und je nach Inhalt weitere Plätze wie Rücken, Atemgerät oder Unterwasserwaffen. Waffen bestimmen deine Waffenfertigkeiten; Rüstung und Schmuck liefern Attribute. Achte auf passende Attributkombinationen für deinen Build. Aufwertungen wie Runen, Sigille und Infusionen haben eigene Plätze und Voraussetzungen. Für eine konkrete Empfehlung braucht IQ MATRIX Profession, Spielmodus und gewünschte Rolle.",
+    "source": "https://wiki.guildwars2.com/wiki/Equipment | https://wiki.guildwars2.com/wiki/Attribute",
     "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
   }
 ]
