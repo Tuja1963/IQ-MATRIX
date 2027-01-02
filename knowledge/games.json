@@ -3373,5 +3373,104 @@
     "answer": "**Ausrüstungsvorlagen** speichern Waffen, Rüstung, Schmuck und deren Aufwertungen als eigenes Set. Du kannst damit schnell zwischen Ausrüstungssets wechseln, etwa für unterschiedliche Rollen oder Spielmodi. Ausrüstungsvorlagen sind von Build-Vorlagen getrennt: Eine speichert deine Gegenstände, die andere Fertigkeiten und Eigenschaften. Neue Ausrüstungsvorlagen können pro Charakter erweitert werden.",
     "source": "https://wiki.guildwars2.com/wiki/Template",
     "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-specializations-core-trait-lines",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "spezialisierungen",
+      "traitlinien",
+      "eigenschaften auswählen",
+      "drei spezialisierungen",
+      "traits wechseln",
+      "kern spezialisation"
+    ],
+    "answer": "**Spezialisierungen** – auch Traitlinien genannt – verändern deinen Spielstil durch passive Eigenschaften. Auf Stufe 80 kannst du bis zu drei Linien gleichzeitig ausrüsten. In jeder Linie wählst du die passenden großen Eigenschaften aus den Stufen Adept, Meister und Großmeister. Außerhalb des Kampfes kannst du Linien und Eigenschaften frei wechseln. Freigeschaltet werden sie im Reiter **Training** mit Heldenpunkten.",
+    "source": "https://wiki.guildwars2.com/wiki/Specialization",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-elite-specializations-unlock",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "elite spezialisierung freischalten",
+      "elite spec 250 heldenpunkte",
+      "spezialisierung level 80",
+      "elite spec voraussetzungen",
+      "elite spezialisierung ausrüsten"
+    ],
+    "answer": "Eine **Elite-Spezialisierung** setzt Stufe 80, die passende Erweiterung und vollständig freigeschaltete Kernfertigkeiten sowie Kern-Spezialisierungen voraus. Das vollständige Training kostet 250 Heldenpunkte. Du kannst sie im Build-Fenster nur im dritten Spezialisierungsplatz ausrüsten und pro Build nur eine Elite-Spezialisierung gleichzeitig verwenden. Sie verändert die Klassenmechanik und schaltet eigene Fertigkeiten frei.",
+    "source": "https://help.guildwars2.com/hc/en-us/articles/4417183530387-Using-Elite-Specializations",
+    "source_type": "Offizieller Guild-Wars-2-Support"
+  },
+  {
+    "id": "gw2-elite-specialization-weapons",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "elite waffe benutzen",
+      "spezialisierungswaffe gesperrt",
+      "waffe elite spec",
+      "waffenmeister training",
+      "weaponmaster training"
+    ],
+    "answer": "Viele Elite-Spezialisierungen schalten eine zusätzliche Waffenart für ihre Profession frei. Normalerweise kannst du diese Waffe nur benutzen, wenn die zugehörige Elite-Spezialisierung ausgerüstet ist. **Waffenmeister-Training** aus Secrets of the Obscure ist die Ausnahme: Es erlaubt accountweit, freigeschaltete Elite-Waffen auch ohne die jeweilige Elite-Spezialisierung zu verwenden. Visions of Eternity-Elite-Spezialisierungen schalten keine neue Waffenart frei.",
+    "source": "https://wiki.guildwars2.com/wiki/Elite_specialization",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-build-roles-and-boons",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "build rollen",
+      "dps build",
+      "heiler build",
+      "support build",
+      "boon support",
+      "quickness alacrity build",
+      "tank rolle"
+    ],
+    "answer": "Builds erfüllen je nach Gruppe unterschiedliche Aufgaben: **DPS** verursacht Schaden, **Boon-DPS** verursacht Schaden und hält wichtige Gruppen-Segen aufrecht, **Heil-Support** heilt und unterstützt die Gruppe. Häufig wichtige Segen sind **Macht**, **Wut**, **Schnelligkeit** und **Tatendrang**. Ein Tank wird vor allem in bestimmten Begegnungen benötigt und ist nicht automatisch eine feste Gruppenrolle in jedem Spielmodus. Achte bei Builds auf Spielmodus und Gruppengröße.",
+    "source": "https://wiki.guildwars2.com/wiki/Build",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-build-template-management",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "build vorlage speichern",
+      "builds wechseln",
+      "build slots",
+      "build kopieren",
+      "build code importieren",
+      "build template code"
+    ],
+    "answer": "Mit **Build-Vorlagen** speicherst du Fertigkeiten und Eigenschaften getrennt von deiner Ausrüstung. Du kannst Vorlagen umbenennen, wechseln und über einen Build-Code teilen oder importieren. Prüfe nach dem Wechsel, ob Waffen und Ausrüstung zur Vorlage passen: Ein Build-Code speichert nicht dein komplettes Ausrüstungsset. Zusätzliche Build-Vorlagenplätze sind separat erhältlich.",
+    "source": "https://wiki.guildwars2.com/wiki/Template",
+    "source_type": "Guild Wars 2 Wiki"
   }
 ]
