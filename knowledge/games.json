@@ -3472,5 +3472,164 @@
     "answer": "Mit **Build-Vorlagen** speicherst du Fertigkeiten und Eigenschaften getrennt von deiner Ausrüstung. Du kannst Vorlagen umbenennen, wechseln und über einen Build-Code teilen oder importieren. Prüfe nach dem Wechsel, ob Waffen und Ausrüstung zur Vorlage passen: Ein Build-Code speichert nicht dein komplettes Ausrüstungsset. Zusätzliche Build-Vorlagenplätze sind separat erhältlich.",
     "source": "https://wiki.guildwars2.com/wiki/Template",
     "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-dungeons-basics",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "dungeons",
+      "verliese",
+      "verlies story modus",
+      "explorierbarer modus",
+      "dungeon gruppe",
+      "verlies tokens"
+    ],
+    "answer": "**Dungeons/Verliese** sind instanzierte PvE-Inhalte für Gruppen von bis zu fünf Spielern. Es gibt acht Verliese. Der Story-Modus erzählt Teile der Geschichte von Destiny’s Edge; nach dessen Abschluss wird normalerweise der Erkundungsmodus mit verschiedenen Wegen freigeschaltet. Wege belohnen mit Verliesmarken, die bei Händlern gegen thematische Ausrüstung und Skins getauscht werden. Arah ist eine Ausnahme: Sein Story-Modus ist Teil des persönlichen Story-Finales.",
+    "source": "https://wiki.guildwars2.com/wiki/Dungeon",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-fractals-basics-and-tiers",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "fraktale anfangen",
+      "fraktale stufen",
+      "fraktal level",
+      "t1 t2 t3 t4",
+      "mistlock observatorium",
+      "fraktal gruppe fünf"
+    ],
+    "answer": "**Fraktale der Nebel** sind kurze, wiederholbare Instanzen für fünf Stufe-80-Spieler. Es gibt 100 Fraktalstufen in vier Schwierigkeitsbereichen: T1 (1–25), T2 (26–50), T3 (51–75) und T4 (76–100). Der persönliche Fraktalrang steigt durch das Abschließen passender Stufen. Höhere Stufen bringen stärkere Qual-Mechaniken und bessere Belohnungen. Zugang: Fraktalportal in Löwenstein beim Fort Marriner oder über passende Rückkehr-Portale.",
+    "source": "https://wiki.guildwars2.com/wiki/Fractals_of_the_Mists",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-fractals-daily-rewards-and-agony",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "fraktal daily",
+      "tägliche fraktale",
+      "fraktal belohnungen",
+      "qual widerstand wie viel",
+      "agony infusions fraktale",
+      "fraktal daily empfohlen"
+    ],
+    "answer": "Fraktale haben tägliche und empfohlene Aufgaben mit zusätzlichen Belohnungen. Für höhere Stufen brauchst du **Qual-Widerstand** durch passende Infusionen in geeigneter Ausrüstung. Ohne ausreichenden Widerstand verursacht Qual schnell hohen Schaden. Steigere Fraktalrang und Qual-Widerstand schrittweise, statt direkt in hohe Stufen einzusteigen. Die benötigte Menge hängt von der gewählten Fraktalstufe ab.",
+    "source": "https://wiki.guildwars2.com/wiki/Fractals_of_the_Mists",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-raids-basics",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "raids anfangen",
+      "raid gruppe zehn",
+      "raid flügel",
+      "raid boss",
+      "aerodrom löwenstein",
+      "raid belohnungen"
+    ],
+    "answer": "**Raids** sind anspruchsvolle instanzierte Gruppeninhalte für zehn Spieler. Sie bestehen aus Raid-Flügeln mit mehreren Begegnungen, Bossen und Gruppenmechaniken. Gute Abstimmung, Rollenverteilung und das Verstehen der Bossmechaniken sind wichtiger als nur hoher Schaden. Der zentrale Treffpunkt ist das **Löwensteiner Aerodrom**. Für manche Inhalte ist die passende Erweiterung erforderlich; Trainingsgruppen und der Gruppenbrowser helfen beim Einstieg.",
+    "source": "https://wiki.guildwars2.com/wiki/Raid",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-strike-missions-and-raid-transition",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "strike mission",
+      "strike missions",
+      "angriffsmissionen",
+      "strike bosse",
+      "strike normal challenge",
+      "raid encounters strikes"
+    ],
+    "answer": "**Strike-Missionen** waren kurze, meist einzelne Bosskämpfe für Gruppen von bis zu zehn Spielern und dienten als Einstieg in anspruchsvolleres Gruppen-PvE. ArenaNet hat angekündigt, Strike-Missionen und Raids 2027 in einem gemeinsamen Spielmodus **Raids** zusammenzuführen; Strike-Kämpfe sollen dann als Raid-Begegnungen geführt werden. Falls die Spieloberfläche bereits umgestellt wurde, gelten die neuen Raid-Bezeichnungen.",
+    "source": "https://www.guildwars2.com/en-gb/news/raids-and-strike-missions-in-2026/",
+    "source_type": "Offizielle ArenaNet-Ankündigung; Stand Januar 2027"
+  },
+  {
+    "id": "gw2-dragon-response-missions",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "drachenhilfe missionen",
+      "dragon response missions",
+      "drachenreaktionsmissionen",
+      "eisbrut saga missionen",
+      "solo instanz fünf spieler"
+    ],
+    "answer": "**Drachenhilfe-Missionen** aus der Eisbrut-Saga sind instanzierte Einsätze, die allein oder mit bis zu fünf Spielern gespielt werden können. Die Schwierigkeit passt sich an die Gruppengröße an. Zusätzliche Herausforderungen können aktiviert werden und erhöhen bei erfolgreichem Abschluss die Belohnungen. Sie verbinden Story-Inhalte mit wiederholbaren Kämpfen gegen Gegner und Bosse.",
+    "source": "https://wiki.guildwars2.com/wiki/Dragon_Response_Mission",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-convergences-basics",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "konvergenzen",
+      "convergences",
+      "riss boss event",
+      "konvergenz gruppe",
+      "konvergenz belohnungen",
+      "soto öffentliche instanz"
+    ],
+    "answer": "**Konvergenzen** sind größere öffentliche PvE-Instanzen, in denen viele Spieler gemeinsam Risse schließen, Ereignisse bewältigen und einen mächtigen Endgegner besiegen. Sie gehören zu Secrets of the Obscure und sind auf Zusammenarbeit ausgelegt. Achte auf Gruppenmechaniken und die Aufgaben während des Events; nicht nur der Endboss zählt. Zugang und Varianten hängen von den freigeschalteten SotO-Inhalten ab.",
+    "source": "https://wiki.guildwars2.com/wiki/Convergence",
+    "source_type": "Guild Wars 2 Wiki"
+  },
+  {
+    "id": "gw2-lfg-instanced-pve",
+    "game": "Guild Wars 2",
+    "aliases": [
+      "gw2",
+      "guild wars 2",
+      "guildwars2"
+    ],
+    "keywords": [
+      "gruppe suchen fraktal",
+      "lfg raid",
+      "gruppe dungeon finden",
+      "gruppenbrowser pve",
+      "lfg instanzen",
+      "gruppe für strike finden"
+    ],
+    "answer": "Für Gruppeninhalte nutzt du das **Gruppensuche-Fenster (Y)**. Dort wählst du den passenden Bereich für Verliese, Fraktale, Raids oder andere Gruppenaktivitäten und kannst einer offenen Gruppe beitreten oder selbst eine Anzeige erstellen. Schreib klar hinein, welchen Boss, Flügel, Schwierigkeitsgrad oder welche Trainingsrunde du suchst. Für anspruchsvolle Inhalte sind Trainingsgruppen ein guter Einstieg.",
+    "source": "https://wiki.guildwars2.com/wiki/Looking_For_Group",
+    "source_type": "Guild Wars 2 Wiki"
   }
 ]
