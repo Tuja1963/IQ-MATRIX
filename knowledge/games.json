@@ -2376,10 +2376,23 @@
       "rohstoffe sammeln",
       "ressourcen sammeln",
       "erz für gildenhalle",
-      "gildenhalle materialien spenden"
+      "gildenhalle materialien spenden",
+      "sammelwerkzeuge gw2",
+      "sammelwerkzeug",
+      "spitzhacke",
+      "bergbauwerkzeug",
+      "hacke für erz",
+      "axt zum holzfällen",
+      "sichel zum ernten",
+      "sammelsichel",
+      "werkzeuge zum sammeln",
+      "werkzeuge für rohstoffe",
+      "werkzeug ladungen",
+      "werkzeug geht kaputt",
+      "schaufel gw2"
     ],
-    "answer": "Erz findest du an Erzadern in den Gebieten Tyrias. Die Adern werden auf dem Kompass angezeigt; zum Abbau brauchst du eine Spitzhacke. Die Erzstufe hängt vom Gebiet ab. An einer Handwerksstation verarbeitest du Erz zu Barren. Für Gildenhallen-Aufwertungen wird nicht pauschal Erz gebraucht: Die benötigten Gegenstände stehen beim jeweiligen Upgrade und können von Mitgliedern beim Gildenschatzmeister in die Gildenschatzkammer gespendet werden. Nenne die Erzart oder das konkrete Upgrade, wenn du einen genauen Fundort oder Bedarf suchst.",
-    "source": "https://wiki.guildwars2.com/wiki/Gathering | https://wiki.guildwars2.com/wiki/Ore | https://wiki.guildwars2.com/wiki/Guild_upgrade",
+    "answer": "Fürs Sammeln in Guild Wars 2 brauchst du drei ausgerüstete Sammelwerkzeuge: **Bergbau-Spitzhacke** für Erz, **Holzfäller-Axt** für Bäume und **Erntesichel** für Pflanzen. Du legst sie im Heldenmenü in die drei Sammelwerkzeugplätze. Normale Werkzeuge haben begrenzte Ladungen und gehen danach auf; kaufe Ersatz bei Händlern. Die Werkzeugstufe muss zum Gebiet beziehungsweise Rohstoffknoten passen – eine zu niedrige Stufe liefert beschädigte Materialien. Höherstufige Werkzeuge funktionieren auch bei niedrigeren Rohstoffstufen. Schaufeln gehören nicht zu den drei Sammelwerkzeugen. Für die Herstellung verarbeitest du gesammelte Rohstoffe an Handwerksstationen, zum Beispiel Erz zu Barren und Holz zu Brettern.",
+    "source": "https://wiki.guildwars2.com/wiki/Gathering | https://wiki.guildwars2.com/wiki/Gathering_tools",
     "source_type": "Community-Wiki (Guild Wars 2 Wiki)"
   },
   {
