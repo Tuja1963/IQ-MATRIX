@@ -1431,9 +1431,9 @@
       "reitier guild wars 2",
       "mount freischalten gw2"
     ],
-    "answer": "Den **Raptor** kannst du auf zwei Wegen bekommen: Wenn dein Account eine passende Erweiterung freigeschaltet hat, erhältst du den einfachen Raptor dauerhaft, sobald ein Charakter **Stufe 10** erreicht. Ein kostenloser Free-to-Play-Account bekommt auf Stufe 10 zunächst eine **zehnstündige Testversion**. Für die Raptor-Beherrschung (Mastery) brauchst du **Stufe 80 und Path of Fire**. Der Raptor ist accountweit freigeschaltet und kann danach von deinen Charakteren genutzt werden.",
-    "source": "https://de-forum.guildwars2.com/topic/9083-update-notes-zum-spiel-2-august-2022/",
-    "source_type": "Offizielle ArenaNet-Spielupdate-Notizen (deutsch)"
+    "answer": "Den **Raptor** erhältst du dauerhaft, sobald ein Charakter Stufe 10 erreicht und dein Account mindestens eine Erweiterung besitzt. In *End of Dragons* kannst du ihn alternativ bei Strigidae in Neu-Kaineng freischalten. Free-to-Play-Accounts erhalten ab Stufe 10 zunächst eine zehnstündige Testversion. Für die Raptor-Beherrschung brauchst du Stufe 80 und *Path of Fire*. Das Reittier ist accountweit nutzbar.",
+    "source": "https://wiki.guildwars2.com/wiki/Raptor",
+    "source_type": "Guild Wars 2 Wiki (Community-Wiki; aktuelle Freischaltwege)"
   },
   {
     "id": "gw2-mounts-overview",
@@ -1471,7 +1471,7 @@
       "wie bekomme ich den schakal",
       "reittiere path of fire"
     ],
-    "answer": "**Path of Fire** schaltet vier Wüsten-Reittiere frei: **Raptor** – im ersten Storyabschnitt; mit Erweiterungsaccount ist der Basis-Raptor ab Stufe 10 verfügbar. **Springer** – Hochsprungranch nach der Raptor-Beherrschung *Canyon Jumping* (50 Handelsverträge, 1 Gold). **Skimmer** – Skimmer-Ranch in den Elon-Flusslanden nach der Herz-Aufgabe (50 Handelsverträge, 4 Gold). **Schakal** – Djinn-Enklave in der Ödnis; benötigt die Bewegungs-Beherrschung von Springer oder Skimmer (200 Handelsverträge, 30 Gold). Die Reittier-Beherrschungen trainierst du über Path-of-Fire-Meisterschaften.",
+    "answer": "**Path of Fire** bietet vier Wüsten-Reittiere: **Raptor** – im ersten Storykapitel; **Springer** – Hochsprungranch nach der Raptor-Beherrschung *Canyon Jumping* (50 Handelsverträge, 1 Gold); **Skimmer** – Skimmer-Ranch nach der Herz-Aufgabe (50 Handelsverträge, 4 Gold); **Schakal** – Djinn-Enklave in der Ödnis nach der Bewegungs-Beherrschung von Springer oder Skimmer (200 Handelsverträge, bis zu 30 Gold). Mit *End of Dragons* lassen sich Raptor und Springer alternativ in Neu-Kaineng freischalten. Skimmer und Schakal benötigen weiterhin *Path of Fire*.",
     "source": "https://www.guildwars2.com/en/news/introduction-to-mounts-in-guild-wars-2/",
     "source_type": "Offizieller ArenaNet-Reittierleitfaden"
   },
